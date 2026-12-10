@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "generate:posts": "node scripts/generate-posts.mjs"
+    "generate:posts": "node scripts/generate-posts.mjs",
+    "check-links": "node scripts/check-internal-links.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.1",

@@ -28,6 +28,8 @@ howToSteps:
   - "Check all physical connections — ensure the USB cable is firmly plugged in or verify the printer is connected to the correct Wi-Fi network via its display panel or settings page."
   - "Update or reinstall the printer drivers by visiting the manufacturer's official website and downloading the latest driver package for your operating system."
   - "Clear the print spooler queue by stopping the Print Spooler service in Windows, deleting stuck jobs from the spool folder, and restarting the service before attempting to print again."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Fix Common Printer Connection Problems
@@ -195,10 +197,3 @@ Printer connection problems are almost always solvable with a methodical approac
 
 Remember that keeping your drivers up to date, assigning a static IP to your wireless printer, and periodically clearing your print queue are simple habits that prevent most problems before they start. If you have worked through every step in this guide and your printer still refuses to connect, contacting the manufacturer's support line is your best next step — most offer free phone and chat support for hardware issues.
 
----
-
-## Internal Links
-
-- [How to Set Up a Wireless Printer at Home](/blog/how-to-set-up-wireless-printer-at-home/)
-- [Best Ways to Speed Up a Slow Home Network](/blog/speed-up-slow-home-network/)
-- [How to Update Device Drivers on Windows and Mac](/blog/how-to-update-device-drivers/)

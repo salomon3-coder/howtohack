@@ -28,6 +28,8 @@ howToSteps:
   - "Remove the tank lid, unhook the old flapper from the overflow tube pegs, and disconnect the chain from the flush handle arm."
   - "Take the old flapper to a hardware store to match the size, or purchase a universal flapper; snap the new flapper onto the overflow tube pegs and attach the chain with about half an inch of slack."
   - "Turn the water supply back on, let the tank refill, and flush several times to confirm the toilet no longer runs; repeat the food-coloring test to verify the seal is watertight."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Fix a Running Toilet with a Faulty Flapper in 30 Minutes
@@ -179,10 +181,3 @@ Regular maintenance matters too. Check your toilet's internal components every y
 
 Don't let a small rubber valve cost you more than it should. Fix it today, and enjoy the silence.
 
----
-
-## Internal Links
-
-- [How to Fix a Leaky Faucet Without Calling a Plumber](/blog/fix-leaky-faucet-diy/)
-- [Common Toilet Problems and How to Diagnose Them](/blog/common-toilet-problems-diagnosis/)
-- [How to Lower Your Water Bill with Simple Home Repairs](/blog/lower-water-bill-home-repairs/)

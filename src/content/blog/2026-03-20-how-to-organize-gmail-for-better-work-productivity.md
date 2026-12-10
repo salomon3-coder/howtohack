@@ -28,6 +28,8 @@ howToSteps:
   - "Create color-coded labels for key projects, clients, or departments, and apply them consistently so every email is easy to locate at a glance."
   - "Set up filters under Settings > Filters and Blocked Addresses to automatically label, archive, star, or forward incoming emails based on sender, subject, or keywords."
   - "Enable keyboard shortcuts in Gmail Settings and use the Schedule Send and Snooze features to batch-process emails at set times, keeping your inbox under control throughout the workday."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Organize Gmail for Better Work Productivity
@@ -229,10 +231,3 @@ The investment upfront is real: setting up labels, filters, and shortcuts takes 
 
 Start small, iterate often, and remember that the goal is not a perfect inbox. The goal is an inbox that works for you.
 
----
-
-## Internal Links
-
-- [How to Use Google Workspace for Team Collaboration](/blog/google-workspace-team-collaboration/)
-- [Best Productivity Apps for Remote Workers in 2024](/blog/best-productivity-apps-remote-workers/)
-- [How to Manage Your Calendar in Google Calendar for Maximum Efficiency](/blog/organize-google-calendar-productivity/)

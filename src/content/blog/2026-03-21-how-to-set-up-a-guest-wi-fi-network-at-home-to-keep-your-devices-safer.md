@@ -30,6 +30,8 @@ howToSteps:
   - "Navigate to the Wireless or Wi-Fi settings section and look for a 'Guest Network' or 'Guest Access' option, then enable it."
   - "Give the guest network a unique name (SSID) that does not reveal your identity or main network name, and set a strong, separate password for it."
   - "Enable the 'Client Isolation' or 'AP Isolation' option if available, which prevents guest devices from communicating with each other or with devices on your main network, then save your settings."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Set Up a Guest Wi-Fi Network at Home to Keep Your Devices Safer
@@ -205,10 +207,3 @@ The key steps are simple: log into your router, enable the guest network, set a 
 
 Don't wait for a security incident to prompt action. Take 20 minutes today, follow the steps above, and give your home network the layer of protection it deserves.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Router for Home Network Security](/blog/best-router-for-home-network-security/)
-- [What Is Network Isolation and Why Does It Matter for Smart Homes](/blog/network-isolation-smart-home-guide/)
-- [How to Secure Your Smart Home Devices from Common Threats](/blog/secure-smart-home-devices/)

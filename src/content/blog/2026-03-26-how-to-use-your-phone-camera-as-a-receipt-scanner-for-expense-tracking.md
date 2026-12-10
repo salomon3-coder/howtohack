@@ -26,6 +26,8 @@ howToSteps:
   - "Place the receipt flat on a dark-colored surface in a well-lit area, then open the app and select Document or Receipt scan mode."
   - "Hold your phone directly above the receipt until the app auto-detects the edges, then tap the shutter button to capture the scan."
   - "Apply the auto-enhance or black-and-white filter to improve legibility, then save or export the scan as a PDF or JPEG to your cloud storage or expense app."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Use Your Phone Camera as a Receipt Scanner for Expense Tracking
@@ -207,10 +209,3 @@ Using your phone as a receipt scanner is one of the simplest, highest-impact hab
 
 Start with one app — Microsoft Lens or Google Drive are great zero-friction starting points — and build the habit before worrying about advanced integrations. Once scanning feels automatic, you can layer in expense report exports, accounting software connections, and category-based folder structures. By the time tax season arrives, you will have a complete, searchable, organized archive of every expense — and that shoebox will finally be retired for good.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Accounting Software for Freelancers](/blog/best-accounting-software-freelancers/)
-- [How to Create an Expense Report Template in Google Sheets](/blog/expense-report-template-google-sheets/)
-- [Top Free Tools for Small Business Bookkeeping](/blog/free-small-business-bookkeeping-tools/)

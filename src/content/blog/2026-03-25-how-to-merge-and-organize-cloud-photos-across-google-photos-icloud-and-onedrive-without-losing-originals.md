@@ -32,6 +32,8 @@ howToSteps:
   - "Run a deduplication tool such as dupeGuru on the combined local folder to identify and safely quarantine identical or near-identical images before you upload anything to your chosen primary cloud service."
   - "Choose one primary cloud service as your single source of truth (Google Photos is recommended for cross-platform use), then upload your deduplicated, organized local photo collection using that service's official desktop uploader to preserve metadata like dates and GPS locations."
   - "Set up automatic backup on all your devices to point only to your chosen primary service, then disable or downgrade the competing cloud photo backup services to avoid future fragmentation and redundant storage costs."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Merge and Organize Cloud Photos Across Google Photos, iCloud, and OneDrive Without Losing Originals
@@ -236,10 +238,3 @@ Merging your photo libraries across Google Photos, iCloud, and OneDrive is a pro
 
 Take it one step at a time. Start with the audit, then the downloads, then the deduplication. You do not have to do it all in one sitting. The most important thing is that you never delete from the cloud until you are certain your local copy is safe and complete. Follow that rule and you will not lose a single photo in the process.
 
----
-
-## Internal Links
-
-- [How to Free Up Storage on Google Photos Without Deleting Your Memories](/blog/free-up-google-photos-storage/)
-- [Best External Hard Drives for Photo Backup in 2024](/blog/best-external-hard-drives-photo-backup/)
-- [How to Organize Your iPhone Photos Library From Scratch](/blog/organize-iphone-photos-library/)

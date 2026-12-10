@@ -1150,3 +1150,146 @@ code {
 	}
 }
 
+/* Author card (About page) */
+.author-card {
+	display: flex;
+	gap: 1.25rem;
+	align-items: flex-start;
+	background: var(--bg-elevated);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-sm);
+	padding: 1.25rem 1.5rem;
+	margin: 1rem 0 1.5rem;
+}
+
+.author-card__name {
+	display: block;
+	font-family: var(--font-display);
+	font-size: 1.1rem;
+	margin-bottom: 0.4rem;
+}
+
+.author-card__bio {
+	margin: 0 0 0.6rem;
+	color: var(--muted);
+	font-size: 0.95rem;
+	line-height: 1.6;
+}
+
+.author-card__contact {
+	margin: 0;
+	font-size: 0.9rem;
+	color: var(--muted);
+}
+
+/* Author byline */
+.author-byline {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.35rem;
+	font-size: 0.88rem;
+	color: var(--muted);
+	border-top: 1px solid var(--line);
+	border-bottom: 1px solid var(--line);
+	padding: 0.65rem 0;
+	margin: 0.75rem 0 1.4rem;
+}
+
+.author-byline__label {
+	font-weight: 600;
+	color: var(--text);
+}
+
+.author-byline__name {
+	font-weight: 700;
+	color: var(--brand);
+	text-decoration: none;
+}
+
+.author-byline__name:hover {
+	color: var(--brand-hover);
+	text-decoration: underline;
+}
+
+.author-byline__sep {
+	color: var(--line);
+}
+
+.author-byline__bio {
+	font-style: italic;
+}
+
+
+/* ----- Breadcrumb ----- */
+.breadcrumb {
+	font-size: 0.875rem;
+	color: var(--muted);
+	margin-bottom: 0.75rem;
+}
+
+.breadcrumb a {
+	color: var(--muted);
+}
+
+.breadcrumb a:hover {
+	color: var(--brand);
+}
+
+/* ----- Hero figure (LCP / CLS fix) ----- */
+.hero-figure {
+	margin: 1.5rem 0;
+}
+
+.hero-figure img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border-radius: var(--radius-sm);
+	object-fit: cover;
+}
+
+/* ----- Related guides ----- */
+.related-guides {
+	margin-top: 3rem;
+	padding-top: 1.5rem;
+	border-top: 2px solid var(--line);
+}
+
+.related-guides h2 {
+	font-size: 1.25rem;
+	margin: 0 0 1rem;
+}
+
+.related-guides__list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 1rem;
+}
+
+.related-guides__list li {
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-sm);
+	padding: 1rem;
+}
+
+.related-guides__list a {
+	font-weight: 600;
+	display: block;
+	margin-bottom: 0.4rem;
+}
+
+.related-guides__list p {
+	font-size: 0.875rem;
+	margin: 0;
+}
+
+/* ----- Meta updated ----- */
+.meta-updated {
+	font-size: 0.875rem;
+	color: var(--muted);
+}

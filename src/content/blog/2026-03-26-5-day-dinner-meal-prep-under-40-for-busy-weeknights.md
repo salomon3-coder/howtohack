@@ -30,6 +30,8 @@ howToSteps:
   - "Shop with a strict list using store-brand staples, frozen vegetables, and loss-leader proteins; aim to spend no more than $40 by checking weekly circulars or apps like Flipp before you go."
   - "On prep day, cook all proteins and grains simultaneously using your oven, stovetop, and a slow cooker or Instant Pot to cut total active cooking time to under 90 minutes."
   - "Portion meals into labeled airtight containers — refrigerate the first three nights and freeze the last two — then prepare two or three different sauces to keep flavors varied throughout the week."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # 5-Day Dinner Meal Prep Under $40 for Busy Weeknights
@@ -186,10 +188,3 @@ Eating well on a tight budget during a busy week is absolutely achievable — it
 
 Start with this plan exactly as written, then adjust it to fit your family's tastes and dietary needs over time. Once you see how much easier your weeknights become — and how much money stays in your wallet — budget meal prep will stop feeling like a chore and start feeling like one of the smartest habits you have ever built.
 
----
-
-## Internal Links
-
-- [How to Build a Pantry on a Budget: The Beginner's Guide](/blog/budget-pantry-essentials/)
-- [10 High-Protein Meals You Can Make for Under $2 Per Serving](/blog/high-protein-budget-meals/)
-- [The Complete Guide to Freezer Meal Prep for Beginners](/blog/freezer-meal-prep-guide/)

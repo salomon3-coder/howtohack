@@ -26,6 +26,8 @@ howToSteps:
   - "Call your provider's customer retention line, state that you're considering canceling due to cost, and ask what current promotions or loyalty discounts are available."
   - "Reference the competitor offers you researched and ask the agent to match or beat the price, then request a supervisor or the retention department if the first agent declines."
   - "Confirm any agreed discount in writing via email or chat transcript, and set a calendar reminder to renegotiate again before the promotional period expires."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Call Your ISP and Actually Get a Lower Internet Bill This Month
@@ -198,10 +200,3 @@ Your action plan is simple: research competitor pricing, call the retention depa
 
 Pick up the phone this week. The worst they can say is no, and the best case is a meaningfully lower bill starting next month.
 
----
-
-## Internal Links
-
-- [How to Lower Your Monthly Utility Bills Without Sacrificing Comfort](/blog/lower-monthly-utility-bills/)
-- [Best Budget-Friendly Internet Plans for Remote Workers in 2024](/blog/budget-internet-plans-remote-workers/)
-- [How to Audit Your Subscriptions and Cut What You're Not Using](/blog/audit-and-cut-subscriptions/)

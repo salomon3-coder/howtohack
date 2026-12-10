@@ -32,6 +32,8 @@ howToSteps:
   - "Search for 'Adjust the appearance and performance of Windows' in the Start menu, select 'Adjust for best performance' to disable resource-heavy visual animations and free up CPU and RAM."
   - "Run a full malware scan using Windows Defender or a trusted third-party tool to detect and remove any malicious software silently consuming your system resources."
   - "If your laptop still uses a mechanical HDD, consider upgrading to an SSD, or add more RAM if slots are available, as these hardware upgrades deliver the most dramatic speed improvements."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Speed Up a Slow Windows Laptop: 10 Proven Fixes
@@ -235,10 +237,3 @@ A slow Windows laptop does not automatically mean it is time for a replacement. 
 
 Work through these ten fixes in order, testing your laptop's performance after each step. Many users find that the first three or four fixes alone are enough to restore a sluggish machine to a comfortable working speed. If you reach the hardware upgrade stage and your laptop still cannot keep up with your needs, you will at least know you have exhausted the software options and can make an informed decision about your next purchase.
 
----
-
-## Internal Links
-
-- [How to Free Up Disk Space on Windows 10 and 11](/blog/free-up-disk-space-windows/)
-- [Best Free Antivirus Software for Windows in 2024](/blog/best-free-antivirus-windows/)
-- [HDD vs. SSD: Which Storage Drive Should You Choose?](/blog/hdd-vs-ssd-comparison/)

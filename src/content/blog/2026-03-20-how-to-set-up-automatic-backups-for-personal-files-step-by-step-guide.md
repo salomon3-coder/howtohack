@@ -26,6 +26,8 @@ faq:
   - question: "Are free backup solutions reliable?"
     answer: "Yes, several free tools are reliable for personal use. Windows File History, macOS Time Machine, and free tiers of services like Google Drive or Backblaze Personal Backup (free trial) are all solid options. For most home users, free tools are more than adequate."
 howToSteps: []
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 ## Introduction

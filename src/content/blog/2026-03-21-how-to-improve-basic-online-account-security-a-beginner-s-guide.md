@@ -28,6 +28,8 @@ howToSteps:
   - "Enable two-factor authentication (2FA) on every account that supports it, preferring an authenticator app over SMS codes for stronger protection."
   - "Use a reputable password manager such as Bitwarden or 1Password to securely store and autofill your credentials, reducing the risk of phishing."
   - "Regularly review your account activity and connected apps, remove any unused third-party app permissions, and update your recovery email and phone number to ensure they are current."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Improve Basic Online Account Security: A Beginner's Guide
@@ -197,10 +199,3 @@ Improving your basic online account security doesn't have to be overwhelming. By
 
 Think of it like locking your front door. You don't need a fortress; you just need to make sure the basics are in place. Start with your most important accounts today, and build from there. Security is a habit, not a one-time fix.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Password Manager for Your Needs](/blog/best-password-managers-guide/)
-- [What Is Two-Factor Authentication and How Does It Work?](/blog/two-factor-authentication-explained/)
-- [How to Spot and Avoid Phishing Scams Online](/blog/how-to-avoid-phishing-scams/)

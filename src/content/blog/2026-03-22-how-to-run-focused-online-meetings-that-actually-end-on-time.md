@@ -26,6 +26,8 @@ howToSteps:
   - "Assign explicit roles before the call starts: a facilitator to guide discussion, a timekeeper to flag when an item is running long, and a note-taker to capture decisions and action items in a shared document."
   - "Open the meeting by stating the objective and ground rules, use screen sharing or a collaborative whiteboard for visual focus, and park off-topic points in a visible 'parking lot' list to address after the main agenda."
   - "Close five minutes early by summarising every decision made, confirming each action item with a named owner and a due date, then send the written summary to all attendees and relevant stakeholders within one hour of the call ending."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Run Focused Online Meetings That Actually End on Time
@@ -181,10 +183,3 @@ Effective online meetings don't happen by accident — they are the result of in
 
 The goal isn't to eliminate meetings. It's to make the meetings you do hold genuinely worth everyone's time. Start with one recurring meeting this week. Apply the agenda template, assign the three roles, and end on time no matter what. The results will speak for themselves.
 
----
-
-## Internal Links
-
-- [How to Build an Async-First Communication Culture for Remote Teams](/blog/async-first-communication-remote-teams/)
-- [The Best Project Management Tools for Small and Mid-Size Teams in 2024](/blog/best-project-management-tools-teams/)
-- [How to Write a Meeting Agenda That People Actually Read](/blog/how-to-write-effective-meeting-agenda/)

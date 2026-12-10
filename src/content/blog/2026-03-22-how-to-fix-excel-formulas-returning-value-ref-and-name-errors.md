@@ -30,6 +30,8 @@ howToSteps:
   - "Use the small warning icon that appears next to the cell to open the error tooltip, which explains the likely cause and offers quick fix options."
   - "Inspect the formula in the formula bar and trace its precedents using Formulas > Trace Precedents to visually identify which referenced cells may contain bad data or broken links."
   - "Apply a corrective fix such as correcting a misspelled function name, restoring a deleted cell reference, changing a text value to a number, or wrapping the formula in IFERROR to handle edge cases gracefully."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Fix Excel Formulas Returning #VALUE, #REF, and #NAME Errors
@@ -213,10 +215,3 @@ Excel formula errors are not failures — they are diagnostic messages. Once you
 
 The most important habits to develop are: using `IFERROR()` as a safety net for user-facing spreadsheets, converting your data ranges to Excel Tables for more resilient references, and regularly using the Formula Auditing tools to catch problems early. With these strategies in place, you will spend far less time debugging and far more time actually using your data.
 
----
-
-## Internal Links
-
-- [How to Use VLOOKUP and XLOOKUP in Excel](/blog/vlookup-xlookup-guide/)
-- [Excel Data Validation: Preventing Bad Data at the Source](/blog/excel-data-validation/)
-- [Beginner's Guide to Excel Named Ranges](/blog/excel-named-ranges-guide/)

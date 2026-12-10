@@ -30,6 +30,8 @@ howToSteps:
   - "Register a secondary 2FA method where the service allows it, such as adding both an authenticator app and a backup phone number, so you have a fallback if one method fails."
   - "Set up your authenticator app with cloud backup or multi-device sync enabled (for example, enable Authy multi-device or export Google Authenticator accounts) before you ever need to switch phones."
   - "Test your recovery path right away by logging out and signing back in using a backup code or secondary method to confirm everything works before an emergency arises."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Set Up Two-Factor Authentication Backup Codes Before You Get Locked Out
@@ -207,10 +209,3 @@ The few minutes it takes to set this up properly can save you hours — or perma
 
 Start today with your most important accounts: your primary email, your password manager, and any financial or work accounts. Work outward from there. Security does not have to mean inconvenience — with the right preparation, it means peace of mind.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Password Manager for Your Needs](/blog/best-password-manager-guide/)
-- [What Is a Hardware Security Key and Do You Need One?](/blog/hardware-security-key-explained/)
-- [How to Recover a Hacked Email Account Step by Step](/blog/recover-hacked-email-account/)

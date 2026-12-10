@@ -30,6 +30,8 @@ howToSteps:
   - "Use the time blocking method by creating focused work events for specific tasks each day, treating them like unmovable meetings to protect your deep work time."
   - "Enable Google Calendar's Goals and Reminders features to automatically schedule recurring habits and get notified before important events so nothing slips through the cracks."
   - "Integrate Google Calendar with tools like Zoom, Slack, or Google Meet to automatically attach meeting links to events and sync your schedule across all your productivity apps."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Use Google Calendar to Organize Your Work Week Like a Pro
@@ -237,10 +239,3 @@ The professionals who consistently get the most important work done aren't neces
 
 Start small: this week, try blocking just two 90-minute focus sessions and see what changes. Once you experience the difference, you'll never go back to a reactive calendar again.
 
----
-
-## Internal Links
-
-- [How to Use Google Workspace to Boost Team Productivity](/blog/google-workspace-team-productivity/)
-- [The Best Free Productivity Tools for Remote Workers in 2024](/blog/free-productivity-tools-remote-workers/)
-- [How to Create a Digital Morning Routine That Sets You Up for Success](/blog/digital-morning-routine-productivity/)

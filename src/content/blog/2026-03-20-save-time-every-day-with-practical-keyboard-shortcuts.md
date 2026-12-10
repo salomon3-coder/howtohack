@@ -20,6 +20,8 @@ faq:
   - question: "Do keyboard shortcuts work the same on Windows and Mac?"
     answer: "Not always. Many shortcuts share the same logic but swap the Ctrl key for the Command (⌘) key on Mac. For example, Ctrl+C on Windows becomes ⌘+C on Mac. Some shortcuts are platform-specific, so it helps to learn both sets if you switch between systems."
 howToSteps: []
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 ## Introduction

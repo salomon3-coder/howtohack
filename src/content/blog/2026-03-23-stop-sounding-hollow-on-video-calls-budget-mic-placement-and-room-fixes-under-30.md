@@ -28,6 +28,8 @@ howToSteps:
   - "Position the mic 6–10 inches from your mouth — clip a lapel mic to your shirt collar or place a desktop mic just below chin height — to capture clear, close-up voice audio."
   - "Reduce room echo by adding soft materials behind and beside you: hang a thick blanket on the wall, place a bookshelf filled with books in the background, or drape a duvet over a clothes rack."
   - "Open your video call app's audio settings, select your new mic as the input device, enable built-in noise suppression, and do a test recording to confirm the hollow sound is gone before your next call."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # Stop Sounding Hollow on Video Calls: Budget Mic Placement and Room Fixes Under $30
@@ -162,10 +164,3 @@ Yes. Smaller rooms with hard surfaces tend to have more pronounced echo because 
 
 Sounding hollow and echoey on video calls is a solvable problem, and the solution almost never requires expensive equipment. The combination of **getting your mic closer to your mouth**, **adding soft materials to your room**, and **spending $10–$25 on a basic lavalier or desk mic** will produce a transformation that surprises most people. Start with placement and room treatment — both of which are free — and only spend money if you still need improvement after that. Your colleagues, clients, and collaborators will notice the difference, even if they can't quite explain why you suddenly sound so much more professional.
 
----
-
-## Internal Links
-
-- [How to Set Up a Home Office That Actually Works for Focus and Productivity](/blog/home-office-setup-guide/)
-- [Best Budget Webcam and Lighting Upgrades for Video Calls Under $50](/blog/budget-webcam-lighting-video-calls/)
-- [Simple Soundproofing Ideas for Home Offices and Apartments](/blog/simple-soundproofing-home-office/)

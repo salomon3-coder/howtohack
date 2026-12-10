@@ -30,6 +30,8 @@ howToSteps:
   - "Mount the camera on the windshield behind the rear-view mirror to minimise obstruction, then plan your cable route along the headliner and A-pillar before attaching anything permanently."
   - "Use a plastic pry tool to lift the A-pillar trim and door-seal rubber, tuck the power cable fully inside, and press all trim pieces firmly back into their retaining clips so no wire is visible."
   - "Connect the power lead to a fused ignition-switched circuit using an add-a-fuse tap in the fuse box (or plug into the 12 V socket as a simpler alternative), confirm the camera powers on and off with the ignition, then format a high-endurance microSD card and test a recording before driving."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Choose a Dash Cam and Hide the Wiring for a Clean Factory Look
@@ -177,10 +179,3 @@ Choosing a dash cam comes down to matching the right features — resolution, fi
 
 The installation itself is well within the reach of any careful DIYer. The key is patience: plan your cable route before you start, use the right tools to avoid breaking trim clips, and take the time to identify the correct fuse slots with a multimeter. Done properly, the result looks indistinguishable from a factory-fitted system — no dangling cables, no cluttered dashboard, just a small camera quietly recording every journey.
 
----
-
-## Internal Links
-
-- [How to Read Your Car's Fuse Box and Safely Add Accessories](/blog/car-fuse-box-guide/)
-- [Best Practices for Organizing Cables in Your Vehicle Interior](/blog/vehicle-cable-management/)
-- [How to Remove and Reinstall Interior Trim Panels Without Breaking Clips](/blog/interior-trim-removal-guide/)

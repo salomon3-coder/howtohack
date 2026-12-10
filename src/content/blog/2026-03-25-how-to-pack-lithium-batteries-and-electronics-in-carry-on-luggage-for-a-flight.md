@@ -30,6 +30,8 @@ howToSteps:
   - "Place all spare batteries (power banks, camera batteries, AA lithium cells) in individual hard-shell battery cases or wrap each terminal end with electrical tape, then store them together in a single accessible pouch in your carry-on."
   - "Wrap fragile devices such as laptops, tablets, and cameras in padded sleeves or microfiber cloths, position them flat in the main compartment away from heavy items, and ensure no metal objects can press against screens or ports."
   - "At the security checkpoint, pull your laptop and any large electronics out of your bag into a separate bin, keep your battery pouch easily reachable for inspection, and power off devices with swollen batteries entirely to minimize heat generation during the flight."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Pack Lithium Batteries and Electronics in Carry-On Luggage for a Flight
@@ -186,10 +188,3 @@ Packing electronics and batteries for a flight does not have to be complicated, 
 
 A few minutes of thoughtful packing before you leave for the airport can save you from a confiscated power bank, a cracked screen, or a swollen battery that ruins your trip. Travel smart, pack intentionally, and your electronics will arrive just as ready to work as you are.
 
----
-
-## Internal Links
-
-- [How to Pack a Carry-On Bag Efficiently for Any Trip](/blog/how-to-pack-carry-on-bag-efficiently/)
-- [Best Travel Accessories for Protecting Your Gadgets](/blog/best-travel-accessories-for-gadgets/)
-- [What to Do If Your Luggage Is Lost or Delayed](/blog/what-to-do-if-luggage-is-lost-or-delayed/)

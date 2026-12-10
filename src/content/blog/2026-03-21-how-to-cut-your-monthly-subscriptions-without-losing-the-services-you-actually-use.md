@@ -30,6 +30,8 @@ howToSteps:
   - "Categorize each subscription as essential, occasional, or unused, and immediately cancel anything in the unused category to stop the bleeding."
   - "For occasional-use services, look for free tiers, ad-supported alternatives, or family and group plans you can share with trusted friends or family members to split the cost."
   - "Contact customer support for your most expensive remaining subscriptions to negotiate a lower rate, request a loyalty discount, or switch to a cheaper annual billing plan."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Cut Your Monthly Subscriptions Without Losing the Services You Actually Use
@@ -187,10 +189,3 @@ Start with the audit. Get everything on paper (or in a spreadsheet) so you can s
 
 The services you love and use regularly are worth paying for. Everything else is just noise — and now you have the tools to cut through it.
 
----
-
-## Internal Links
-
-- [How to Build a Monthly Budget That Actually Works](/blog/how-to-build-a-monthly-budget/)
-- [Best Free Tools for Managing Your Personal Finances](/blog/best-free-personal-finance-tools/)
-- [How to Negotiate Your Bills and Save Money Every Month](/blog/how-to-negotiate-bills-and-save-money/)

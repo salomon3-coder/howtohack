@@ -21,7 +21,29 @@ const formattedDate = new Intl.DateTimeFormat("en-US", {
 	month: "short",
 	year: "numeric",
 }).format(post.data.pubDate);
+const updatedDate = post.data.updatedDate
+	? new Intl.DateTimeFormat("en-US", { day: "2-digit", month: "short", year: "numeric" }).format(post.data.updatedDate)
+	: null;
 
+const authorName = post.data.author ?? "HowToHack Editorial Team";
+const authorBio = post.data.authorBio ?? "Practical guide writer at HowToHack covering home, tech, and productivity topics.";
+
+// Related guides: same category first, then same tags, up to 4, excluding current post
+const allPosts = await getCollection("blog", ({ data }) => !data.draft);
+const currentTags = new Set(post.data.tags);
+const related = allPosts
+	.filter((p) => (p.slug ?? p.id).replace(/\.md$/, "") !== postSlug)
+	.map((p) => {
+		const tagOverlap = p.data.tags.filter((t) => currentTags.has(t)).length;
+		const sameCategory = p.data.category === post.data.category ? 2 : 0;
+		return { post: p, score: sameCategory + tagOverlap };
+	})
+	.filter((x) => x.score > 0)
+	.sort((a, b) => b.score - a.score)
+	.slice(0, 4)
+	.map((x) => x.post);
+
+// Article structured data (HowTo removed — no longer shown as rich result)
 const articleSchema = {
 	"@context": "https://schema.org",
 	"@type": "Article",
@@ -31,8 +53,21 @@ const articleSchema = {
 	dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
 	mainEntityOfPage: postUrl,
 	image: imageUrl ? [imageUrl] : undefined,
-	author: { "@type": "Organization", name: "HowToHack" },
-	publisher: { "@type": "Organization", name: "HowToHack" },
+	author: {
+		"@type": "Person",
+		name: authorName,
+		description: authorBio,
+		url: "https://howtohack.net/about/",
+	},
+	publisher: {
+		"@type": "Organization",
+		name: "HowToHack",
+		url: "https://howtohack.net",
+		logo: {
+			"@type": "ImageObject",
+			url: "https://howtohack.net/brand/logo-mark.svg",
+		},
+	},
 };
 
 const faqSchema =
@@ -51,24 +86,21 @@ const faqSchema =
 			}
 		: null;
 
-const howToSchema =
-	post.data.howToSteps.length > 0
-		? {
-				"@context": "https://schema.org",
-				"@type": "HowTo",
-				name: post.data.title,
-				description: post.data.description,
-				step: post.data.howToSteps.map((step) => ({
-					"@type": "HowToStep",
-					text: step,
-				})),
-			}
-		: null;
+const breadcrumbSchema = {
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	itemListElement: [
+		{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
+		{ "@type": "ListItem", position: 2, name: "Blog", item: "https://howtohack.net/blog/" },
+		{ "@type": "ListItem", position: 3, name: post.data.category, item: `https://howtohack.net/blog/?category=${encodeURIComponent(post.data.category)}` },
+		{ "@type": "ListItem", position: 4, name: post.data.title, item: postUrl },
+	],
+};
 
-const schema = [articleSchema, faqSchema, howToSchema].filter(Boolean);
+const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 ---
 
-<Layout title={post.data.title} description={post.data.description} schema={schema}>
+<Layout title={post.data.title} description={post.data.description} schema={schema} image={imageUrl} type="article">
 	<main>
 		<div class="post-layout">
 			{
@@ -82,18 +114,35 @@ const schema = [articleSchema, faqSchema, howToSchema].filter(Boolean);
 				)
 			}
 			<article class="post">
-				<p><a href="/blog/">Back to blog</a></p>
+				<nav class="breadcrumb" aria-label="Breadcrumb">
+					<a href="/">Home</a> › <a href="/blog/">Blog</a> › <span>{post.data.category}</span>
+				</nav>
 				<p class="meta-line">
 					<span class="badge">{post.data.category}</span>
-					<span>{formattedDate}</span>
+					<time datetime={post.data.pubDate.toISOString()}>{formattedDate}</time>
+					{updatedDate && <span class="meta-updated">· Updated <time datetime={post.data.updatedDate!.toISOString()}>{updatedDate}</time></span>}
 					<span>{readingMinutes} min read</span>
 				</p>
 				<h1>{post.data.title}</h1>
 				<p class="muted">{post.data.description}</p>
+				<div class="author-byline">
+					<span class="author-byline__label">By</span>
+					<a class="author-byline__name" href="/about/">{authorName}</a>
+					<span class="author-byline__sep">·</span>
+					<span class="author-byline__bio">{authorBio}</span>
+				</div>
 				{
 					post.data.image && (
-						<figure>
-							<img src={post.data.image.url} alt={post.data.image.alt} loading="lazy" />
+						<figure class="hero-figure">
+							<img
+								src={post.data.image.url}
+								alt={post.data.image.alt}
+								width="1200"
+								height="675"
+								loading="eager"
+								fetchpriority="high"
+								decoding="async"
+							/>
 							<figcaption>
 								Image: {post.data.image.license ?? "Open license"}{" "}
 								{post.data.image.source && <a href={post.data.image.source}>source</a>}
@@ -104,6 +153,22 @@ const schema = [articleSchema, faqSchema, howToSchema].filter(Boolean);
 				<article>
 					<Content />
 				</article>
+				{related.length > 0 && (
+					<aside class="related-guides">
+						<h2>Related guides</h2>
+						<ul class="related-guides__list">
+							{related.map((p) => {
+								const rSlug = (p.slug ?? p.id).replace(/\.md$/, "");
+								return (
+									<li>
+										<a href={`/blog/${rSlug}/`}>{p.data.title}</a>
+										<p class="muted">{p.data.description}</p>
+									</li>
+								);
+							})}
+						</ul>
+					</aside>
+				)}
 			</article>
 		</div>
 	</main>

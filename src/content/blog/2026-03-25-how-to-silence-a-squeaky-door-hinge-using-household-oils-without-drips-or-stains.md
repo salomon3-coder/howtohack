@@ -31,6 +31,8 @@ howToSteps:
   - "Tap the hinge pin upward from the bottom using a flathead screwdriver and hammer until it is halfway out, giving you access to the pin shaft without fully removing it."
   - "Coat the exposed portion of the hinge pin thoroughly with petroleum jelly using a cotton swab, then tap the pin back down into place."
   - "Open and close the door several times to work the lubricant into all moving parts of the hinge, then wipe away any excess lubricant with a clean dry cloth."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 # How to Silence a Squeaky Door Hinge Using Household Oils Without Drips or Stains
@@ -176,10 +178,3 @@ Silencing a squeaky door hinge is one of the simplest home maintenance tasks you
 
 Once you have done it once, the process becomes second nature. Add it to your annual home maintenance checklist, and you may never be woken up by a creaking door again.
 
----
-
-## Internal Links
-
-- [How to Fix a Sticking Door Without Removing It](/blog/fix-sticking-door/)
-- [10 Home Maintenance Tasks You Can Do in Under 10 Minutes](/blog/quick-home-maintenance-tasks/)
-- [Best Lubricants to Keep Around the House for Everyday Repairs](/blog/household-lubricants-guide/)
