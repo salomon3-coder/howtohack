@@ -3,6 +3,9 @@ http://www.howtohack.net/* https://howtohack.net/:splat 301
 https://www.howtohack.net/* https://howtohack.net/:splat 301
 http://howtohack.net/* https://howtohack.net/:splat 301
 
+# Sitemap alias (robots.txt references sitemap-index.xml)
+/sitemap.xml /sitemap-index.xml 301
+
 # Legacy URL cleanup
 /index.php https://howtohack.net/ 301
 
