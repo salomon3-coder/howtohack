@@ -15,6 +15,19 @@ const postSlug = (post.slug ?? post.id).replace(/\.md$/, "");
 const { Content, headings } = await render(post);
 const postUrl = new URL(`/blog/${postSlug}/`, Astro.site ?? Astro.url.origin).toString();
 const imageUrl = post.data.image?.url;
+
+const unsplashSized = (url: string, w: number) => {
+	const u = new URL(url);
+	u.searchParams.set("w", String(w));
+	u.searchParams.set("auto", "format");
+	u.searchParams.set("q", "70");
+	return u.toString();
+};
+const isUnsplash = imageUrl?.includes("images.unsplash.com") ?? false;
+const heroSrc = imageUrl && isUnsplash ? unsplashSized(imageUrl, 1200) : imageUrl;
+const heroSrcset = imageUrl && isUnsplash
+	? [480, 800, 1200].map((w) => `${unsplashSized(imageUrl, w)} ${w}w`).join(", ")
+	: undefined;
 const readingMinutes = Math.max(1, Math.ceil((post.body ?? "").trim().split(/\s+/).filter(Boolean).length / 220));
 const formattedDate = new Intl.DateTimeFormat("en-US", {
 	day: "2-digit",
@@ -135,7 +148,9 @@ const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 					post.data.image && (
 						<figure class="hero-figure">
 							<img
-								src={post.data.image.url}
+								src={heroSrc}
+								srcset={heroSrcset}
+								sizes="(max-width: 900px) 100vw, 800px"
 								alt={post.data.image.alt}
 								width="1200"
 								height="675"

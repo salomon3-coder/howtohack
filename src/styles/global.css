@@ -7,8 +7,8 @@
 	--text: #0c1222;
 	--muted: #5c6578;
 	--line: #e4dfd6;
-	--brand: #0d9488;
-	--brand-hover: #0f766e;
+	--brand: #0f766e;
+	--brand-hover: #115e59;
 	--accent-warm: #ea580c;
 	--accent-soft: #ccfbf1;
 	--radius: 18px;
@@ -1292,4 +1292,20 @@ code {
 .meta-updated {
 	font-size: 0.875rem;
 	color: var(--muted);
+}
+
+/* ----- AdSense: reserve space so late-loading ads don't shift content ----- */
+.ad-slot {
+	display: block;
+	min-height: 280px;
+	margin: 1.5rem 0;
+}
+
+ins.adsbygoogle {
+	display: block;
+	min-height: 280px;
+}
+
+ins.adsbygoogle[data-ad-status="unfilled"] {
+	min-height: 0;
 }
