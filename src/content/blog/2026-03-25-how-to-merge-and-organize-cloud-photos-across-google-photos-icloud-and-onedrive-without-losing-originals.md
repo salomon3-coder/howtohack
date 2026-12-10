@@ -36,8 +36,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Merge and Organize Cloud Photos Across Google Photos, iCloud, and OneDrive Without Losing Originals
-
 If you have been using multiple devices over the years — an iPhone here, an Android there, a Windows laptop in between — there is a good chance your photos are scattered across Google Photos, iCloud, and OneDrive all at once. You might have the same vacation album split across two services, duplicates eating up storage, and no clear idea of what lives where. It is a frustrating situation that millions of people find themselves in.
 
 The good news is that consolidating your cloud photo libraries is entirely doable without losing a single original file. With the right approach, you can bring everything together into one organized system, eliminate duplicates, and still keep backups in multiple places if that is what you prefer. This guide walks you through every step, from downloading your originals safely to building a long-term organization strategy that actually sticks.

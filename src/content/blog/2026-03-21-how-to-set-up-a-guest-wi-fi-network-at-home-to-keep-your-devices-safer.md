@@ -34,8 +34,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Set Up a Guest Wi-Fi Network at Home to Keep Your Devices Safer
-
 If you've ever handed your Wi-Fi password to a visiting friend, a repair technician, or a house guest, you may have unknowingly opened a door to your most sensitive devices. Your smart TV, laptop, home security cameras, and work computer all share the same network — and anyone connected to that network can potentially interact with them. That's a risk most people don't think about until something goes wrong.
 
 Setting up a guest Wi-Fi network is one of the simplest and most effective steps you can take to improve your home network security. It creates a separate lane of internet access for visitors and less-trusted devices, keeping your primary network — and everything on it — isolated and protected. The best part? Most modern routers already support this feature, and you can have it running in under 30 minutes.

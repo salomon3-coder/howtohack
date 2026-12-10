@@ -30,12 +30,12 @@ for (const file of files) {
   const content = await readFile(join(CONTENT_DIR, file), "utf-8");
   const slug = file.replace(/\.md$/, "");
 
-  // ----- H1 count check (outside frontmatter) -----
+  // ----- H1 check: the layout renders the only H1, so the markdown body must have none -----
   const bodyStart = content.indexOf("---", 3) + 3;
-  const body = content.slice(bodyStart);
-  const h1s = (body.match(/^#{1}[^#]/gm) ?? []).filter((l) => l.startsWith("# "));
-  if (h1s.length > 1) {
-    errors.push(`MULTI-H1  ${file}  (${h1s.length} H1 headings)`);
+  const body = content.slice(bodyStart).replace(/```[\s\S]*?```/g, "");
+  const h1s = body.match(/^# .+/gm) ?? [];
+  if (h1s.length > 0) {
+    errors.push(`MULTI-H1  ${file}  (layout H1 + ${h1s.length} in markdown)`);
     multiH1Articles++;
   }
 

@@ -32,8 +32,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Improve Basic Online Account Security: A Beginner's Guide
-
 Most people don't think about their online account security until something goes wrong — a hacked email, a drained account, or a suspicious login alert from the other side of the world. The truth is, improving your basic online security doesn't require a computer science degree or expensive software. A few consistent habits can dramatically reduce your risk.
 
 This guide is designed for everyday internet users who want practical, no-nonsense steps to protect their accounts. Whether you're managing a personal email, a social media profile, or an online banking account, the principles here apply across the board. Let's get started.

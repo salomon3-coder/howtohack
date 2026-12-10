@@ -32,8 +32,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Fix a Running Toilet with a Faulty Flapper in 30 Minutes
-
 A running toilet is one of those household annoyances that starts as a minor background noise and quickly becomes a source of real concern — both for your sanity and your water bill. That constant hissing or trickling sound coming from your bathroom is your toilet telling you something is wrong, and in most cases, the culprit is surprisingly simple to fix.
 
 The good news is that the most common cause of a running toilet is a faulty flapper valve — a small rubber component inside the tank that costs just a few dollars to replace. You don't need to be a plumber, and you don't need specialized tools. With a basic understanding of how your toilet works and about 30 minutes of your time, you can stop the waste and restore quiet to your bathroom.

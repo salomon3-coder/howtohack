@@ -30,8 +30,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Run Focused Online Meetings That Actually End on Time
-
 Remote work has made meetings more frequent, not less. Without the natural friction of booking a conference room or walking across an office, it has become far too easy to schedule a 60-minute call for something that could have been a five-sentence email. The result is calendar overload, decision fatigue, and a creeping sense that your team is always in meetings but never actually moving forward.
 
 The good news is that unfocused, overlong online meetings are almost always a process problem, not a people problem. With a few structural changes — a tighter agenda, clearly assigned roles, and a reliable follow-up system — you can transform your virtual meetings from time sinks into genuine productivity engines. This guide walks you through exactly how to do that.

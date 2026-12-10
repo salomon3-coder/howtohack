@@ -35,8 +35,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Silence a Squeaky Door Hinge Using Household Oils Without Drips or Stains
-
 Few household annoyances are as persistent as a squeaky door hinge. Whether it wakes you up at night, interrupts a sleeping baby, or simply grinds on your nerves every single time you walk through a doorway, that high-pitched squeak demands attention. The good news is that you almost certainly already own everything you need to fix it.
 
 Most people assume silencing a squeaky hinge requires a trip to the hardware store or a can of WD-40 that inevitably leaves an oily mess on the floor. In reality, several common household oils work just as well — sometimes better — and with the right application technique, you can get the job done without a single drip, stain, or greasy footprint. This guide walks you through every step, from diagnosing the squeak to applying your chosen lubricant cleanly and effectively.

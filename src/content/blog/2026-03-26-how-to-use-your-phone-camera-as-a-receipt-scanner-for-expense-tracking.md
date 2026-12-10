@@ -30,8 +30,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Use Your Phone Camera as a Receipt Scanner for Expense Tracking
-
 Managing receipts used to mean stuffing paper slips into envelopes, shoeboxes, or wallet pockets — only to dig through them in a panic at tax time. Today, your smartphone can replace that entire chaotic system. With the right approach, you can capture, organize, and export receipts in seconds, keeping your expense records clean and audit-ready all year long.
 
 Whether you are a freelancer tracking business expenses, a small business owner managing employee reimbursements, or simply someone who wants to stay on top of personal budgets, using your phone as a document scanner is one of the most practical habits you can build. The best part? You likely already have everything you need in your pocket.

@@ -32,8 +32,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# Stop Sounding Hollow on Video Calls: Budget Mic Placement and Room Fixes Under $30
-
 If you've ever hopped off a video call and had someone message you afterward saying "hey, your audio sounded a little weird today," you know the particular sting of hollow, echoey sound. It's distracting, it makes you seem less professional, and — most frustratingly — it's almost entirely fixable without spending a fortune. The problem isn't usually your microphone. It's your room.
 
 Most people assume that sounding bad on calls is a hardware problem, so they go shopping for expensive USB microphones or podcast-grade gear. But even a $200 microphone will sound hollow and distant if you're sitting in an untreated room with hard walls and no soft furnishings. The good news is that you can dramatically improve your audio quality with a few smart placement tricks and some cheap materials you might already have at home.

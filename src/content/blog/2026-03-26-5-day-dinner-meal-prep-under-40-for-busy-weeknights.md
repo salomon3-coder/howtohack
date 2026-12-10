@@ -34,8 +34,6 @@ author: "HowToHack Editorial Team"
 authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# 5-Day Dinner Meal Prep Under $40 for Busy Weeknights
-
 Getting a hot, satisfying dinner on the table after a long workday can feel nearly impossible — especially when your budget is tight and your energy is even tighter. Between juggling work, family, and everything else life throws at you, the last thing you want to do is stand over a stove for an hour every single evening.
 
 The good news is that a little planning on the weekend can completely transform your weeknights. With the right strategy, you can prep five filling, delicious dinners for under $40 — and spend less than two hours doing it. This guide walks you through exactly how to make that happen, from the grocery list to the final reheated plate.

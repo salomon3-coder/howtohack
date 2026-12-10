@@ -3,7 +3,7 @@ import path from "node:path";
 import { jsonrepair } from "jsonrepair";
 
 function resolvePostsPerRun(rawValue) {
-	const fallback = 3;
+	const fallback = 1;
 	if (!rawValue || rawValue.trim() === "") {
 		return fallback;
 	}
@@ -576,7 +576,6 @@ function hasRequiredSections(markdown) {
 		/##\s+Pro Tip/i,
 		/##\s+FAQ/i,
 		/##\s+Conclusion/i,
-		/##\s+Internal Links/i,
 	];
 	return required.every((pattern) => pattern.test(markdown));
 }
@@ -625,7 +624,7 @@ function validatePostQuality(rawPost) {
 			issues.push(`body too short (${words} words, needs ${MIN_WORDS}+)`);
 		}
 		if (!hasRequiredSections(post.bodyMarkdown)) {
-			issues.push("missing required sections (Quick Answer, Pro Tip, FAQ, Conclusion, Internal Links)");
+			issues.push("missing required sections (Quick Answer, Pro Tip, FAQ, Conclusion)");
 		}
 	}
 
@@ -749,13 +748,14 @@ Rules: English only; no illegal hacking; image must be real stock photo URL; at 
 Requirements:
 - English only, practical and ethical.
 - Length: at least ${MIN_WORDS} words.
-- Required H2 headings (exact titles): Quick Answer, Pro Tip, FAQ, Conclusion, Internal Links
+- Do NOT start with an H1 / "# Title" line: the page template already renders the title as the only H1. Start directly with the intro paragraph.
+- Required H2 headings (exact titles): Quick Answer, Pro Tip, FAQ, Conclusion
 - Before Quick Answer: a short intro (2-3 paragraphs max).
 - Quick Answer: bullet list TL;DR (3-5 bullets).
 - Use more H2/H3 sections for the main content; mirror "People also ask" style questions where natural.
 - Include at least one markdown table if the topic compares options.
 - FAQ section: reuse the same questions/answers as in frontmatter is OK but expand slightly if needed.
-- Internal Links: list 2-3 related article titles as bullet links using placeholder paths like /blog/related-topic/
+- Do NOT add an "Internal Links" or "Related" section (the template generates related guides automatically) and never invent /blog/ URLs.
 - No illegal hacking or harmful instructions. Do not invent statistics.`;
 
 	const maxAttempts = 3;
@@ -918,6 +918,16 @@ async function ensureOutputDir() {
 	await fs.mkdir(OUTPUT_DIR, { recursive: true });
 }
 
+/** Enforce what check-internal-links.mjs checks: no H1 in body, no hand-written link section, no links to missing posts. */
+function sanitizeBody(markdown, realSlugs) {
+	let body = markdown.trim();
+	body = body.replace(/^# .+\r?\n+/, "");
+	body = body.replace(/^# (.+)$/gm, "## $1");
+	body = body.replace(/\n(---\s*\n+)?##\s+(Internal Links|Related (Guides|Articles|Posts))\s*\n[\s\S]*?(?=\n## |$)/i, "\n");
+	body = body.replace(/\[([^\]]+)\]\(\/blog\/([^)/]+)\/?\)/g, (full, text, slug) => (realSlugs.has(slug) ? full : text));
+	return body.trim();
+}
+
 async function writePostFile(post) {
 	const safePost = normalizePost(post);
 	const datePart = new Date().toISOString().slice(0, 10);
@@ -932,7 +942,11 @@ async function writePostFile(post) {
 		filePath = path.join(OUTPUT_DIR, `${slug}.md`);
 	}
 
-	const content = `${buildFrontmatter(safePost)}${safePost.bodyMarkdown.trim()}\n`;
+	const realSlugs = new Set(
+		(await fs.readdir(OUTPUT_DIR)).filter((f) => f.endsWith(".md")).map((f) => f.replace(/\.md$/, "")),
+	);
+	const body = sanitizeBody(safePost.bodyMarkdown, realSlugs);
+	const content = `${buildFrontmatter(safePost)}${body}\n`;
 	await fs.writeFile(filePath, content, "utf8");
 	return filePath;
 }
