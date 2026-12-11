@@ -1,9 +1,18 @@
-name: Daily Content Generator
+name: Content Generator
 
 on:
+  # Three monthly slots; the random skip step below publishes in ~2 of them,
+  # i.e. about 2 articles per month (quality over volume while the site earns indexing).
   schedule:
-    - cron: "15 9 * * *"
+    - cron: "47 10 4 * *"   # 4th  10:47 UTC
+    - cron: "23 14 14 * *"  # 14th 14:23 UTC
+    - cron: "11 9 24 * *"   # 24th  9:11 UTC
   workflow_dispatch:
+    inputs:
+      force_publish:
+        description: "Skip the random-skip gate and always publish (manual runs)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -12,36 +21,70 @@ jobs:
   generate-and-publish:
     runs-on: ubuntu-latest
     steps:
+      - name: Random skip gate (35% chance of skipping scheduled runs)
+        # On manual triggers with force_publish=true, always continue.
+        # On scheduled triggers, roll a 0–99 die and exit early 35% of the time.
+        # This produces ~2 published slots out of every 3 scheduled runs.
+        if: github.event_name == 'schedule' || github.event.inputs.force_publish != 'true'
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            ROLL=$(( RANDOM % 100 ))
+            echo "Random roll: $ROLL (skip if < 35)"
+            if [ "$ROLL" -lt 35 ]; then
+              echo "SKIP=true" >> "$GITHUB_ENV"
+              echo "Skipping this slot — keeping publish pace natural."
+            else
+              echo "SKIP=false" >> "$GITHUB_ENV"
+              echo "Proceeding with content generation."
+            fi
+          else
+            echo "SKIP=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Random publish-time delay (0–90 min jitter)
+        if: env.SKIP != 'true'
+        run: |
+          DELAY=$(( RANDOM % 5401 ))
+          echo "Sleeping ${DELAY}s before generating content (publish-time jitter)."
+          sleep "$DELAY"
+
       - name: Checkout repository
+        if: env.SKIP != 'true'
         uses: actions/checkout@v4
 
       - name: Setup Node.js
+        if: env.SKIP != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: "npm"
 
       - name: Install dependencies
+        if: env.SKIP != 'true'
         run: npm ci
 
-      - name: Generate daily posts
+      - name: Generate post
+        if: env.SKIP != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
-          POSTS_PER_RUN: ${{ vars.POSTS_PER_RUN }}
+          # Always 1 article per run. Max cadence is controlled by the schedule above.
+          POSTS_PER_RUN: "1"
         run: npm run generate:posts
 
       - name: Verify site build (catch broken frontmatter before push)
+        if: env.SKIP != 'true'
         run: npm run build
 
       - name: Commit and push new content
+        if: env.SKIP != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/blog
+          git add src/content/blog src/assets/heroes
           if git diff --staged --quiet; then
             echo "No content changes to commit."
             exit 0
           fi
-          git commit -m "chore(content): publish daily generated posts"
+          git commit -m "chore(content): publish new post"
           git push
