@@ -56,7 +56,8 @@ const SEO_TITLES = {
 for (const [slug, seoTitle] of Object.entries(SEO_TITLES)) {
 	if (seoTitle.length > 60) throw new Error(`seoTitle >60 chars for ${slug}`);
 	const file = join(DIR, `${slug}.md`);
-	let content = await readFile(file, "utf-8");
+	let content = await readFile(file, "utf-8").catch(() => null);
+	if (content === null) continue; // article merged/removed
 	if (/^seoTitle:/m.test(content)) continue;
 	content = content.replace(/^(title: .*)$/m, `$1\nseoTitle: ${JSON.stringify(seoTitle)}`);
 	await writeFile(file, content, "utf-8");

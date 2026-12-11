@@ -3,6 +3,7 @@ title: "Switch to a Password Manager and Import All Your Logins in One Evening"
 seoTitle: "How to Switch to a Password Manager (Import All Logins)"
 description: "Stop reusing weak passwords. Pick the right password manager, export your browser logins, and finish migrating every account before bedtime."
 pubDate: "2026-04-05T10:02:17.783Z"
+updatedDate: "2026-12-11"
 category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1200&q=80"
@@ -79,7 +80,7 @@ The three managers below cover the vast majority of personal and small-business 
 | Self-hosting option | Yes | No | No |
 | Best for | Budget-conscious users | Families & teams | Simplicity seekers |
 
-**Recommendation for most people:** Start with **[Bitwarden](/blog/2026-04-03-switch-to-bitwarden-tonight-export-import-and-delete-your-old-passwords-in-90-minutes/) Free**. It is open source, independently audited, works on unlimited devices at no cost, and the import process is straightforward. If you want a more polished interface and travel-mode features, go with **1Password**. If you want the simplest possible onboarding, **Dashlane** is the friendliest for non-technical users.
+**Recommendation for most people:** Start with **Bitwarden Free**. It is open source, independently audited, works on unlimited devices at no cost, and the import process is straightforward. If you want a more polished interface and travel-mode features, go with **1Password**. If you want the simplest possible onboarding, **Dashlane** is the friendliest for non-technical users.
 
 ### What to Look for Beyond Price
 
@@ -177,6 +178,46 @@ For each account, use your password manager's built-in generator. Aim for at lea
 ### Clean Up Duplicates and Dead Accounts
 
 After importing, you will likely find duplicate entries and logins for sites you no longer use. Spend ten minutes deleting obvious duplicates. For old accounts you no longer need, consider actually deleting those accounts at the source — fewer accounts means a smaller attack surface.
+
+---
+
+## Switching From LastPass or 1Password Instead of a Browser
+
+If your passwords already live in another password manager, the process is the same idea: export, import, verify, then delete the export file. These are the exports that trip people up most often.
+
+### Export From LastPass
+
+#### Using the LastPass Web Vault
+
+1. Log in to your LastPass vault at lastpass.com.
+2. Click your email address in the top-right corner and select **Account Options**.
+3. Navigate to **Advanced** → **Export**.
+4. Enter your master password when prompted.
+5. LastPass will either open a new tab with plain-text CSV data or download a `.csv` file directly, depending on your browser.
+6. If it opens as a tab, select all the text, paste it into a plain text editor (Notepad on Windows, TextEdit in plain-text mode on Mac), and save it as `lastpass_export.csv`.
+
+#### Important Warning
+
+The exported file is **completely unencrypted**. Every username, password, and URL is readable as plain text. Keep this file only as long as it takes to complete the import — ideally less than 30 minutes.
+
+### Export From 1Password
+
+#### Using 1Password 7 or 1Password 8 (Desktop App)
+
+1. Open the 1Password desktop app and unlock your vault.
+2. Go to **File** → **Export** → **All Items** (or select a specific vault if you have multiple).
+3. Choose **1Password Interchange Format (.1pif)** for 1Password 7, or **CSV** for 1Password 8.
+4. Select a save location and confirm with your master password.
+
+#### A Note on 1PIF vs. CSV
+
+Bitwarden's import tool supports the 1PIF format natively, which preserves more metadata (notes, custom fields, card details) than a plain CSV export. If you are on 1Password 7, prefer the 1PIF option. If you are on 1Password 8 and only have CSV available, most login items will import correctly; custom fields may need manual cleanup afterward.
+
+### What May Not Import Perfectly
+
+- File attachments (these need to be re-uploaded manually)
+- TOTP seeds stored in 1Password (these need to be re-added manually or scanned from the original QR codes)
+- Highly customized item templates
 
 ---
 

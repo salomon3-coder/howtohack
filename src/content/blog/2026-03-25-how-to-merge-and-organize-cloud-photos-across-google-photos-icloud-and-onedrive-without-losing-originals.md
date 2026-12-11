@@ -117,7 +117,7 @@ Once everything is downloaded, you have a single opportunity to clean house befo
 
 ### Folder Naming Conventions That Actually Work
 
-A consistent [folder structure](/blog/2026-03-29-stop-losing-files-a-folder-structure-system-that-actually-sticks/) saves enormous headaches later. A widely recommended approach is:
+A consistent [folder structure](/blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/) saves enormous headaches later. A widely recommended approach is:
 
 ```
 Photos/
