@@ -53,68 +53,34 @@ All 45 are in the frontmatter. The generator now emits `seoTitle` for new posts.
 | How to Block Bedroom Light and Noise for Deeper Sleep Without Expensive Renovations (83) | Block Bedroom Light and Noise for Deeper Sleep (46) |
 | Switch to a Password Manager and Import All Your Logins in One Evening (70) | How to Switch to a Password Manager (Import All Logins) (55) |
 
-### 2. Real author (E-E-A-T)
-`src/data/authors.ts` drives bylines, `/author/<slug>/` and Article JSON-LD. Today it is an honest
-`Organization` ("HowToHack Editorial Team"). To get a `Person` author: fill in a real name, bio,
-credentials and profile links (`sameAs`) and set `type: "Person"`. Do not invent a persona.
+### 2. Real author (E-E-A-T): DECIDED — keep the Organization
+`src/data/authors.ts` keeps the honest `Organization` ("HowToHack Editorial Team"). If a real person
+later writes or reviews guides, add them there with `type: "Person"`, credentials and `sameAs` links.
 
-### 3. About / editorial claims vs. how content is produced
-Articles are generated daily by `scripts/generate-posts.mjs` (Claude API via GitHub Actions), but
-`/about/` says every article is "written and reviewed by our editorial team" and "tested where
-possible". Either add a real human review/testing step or rewrite those claims to describe the
-actual process (AI-drafted, human-edited, etc.). Google's scaled-content and site-reputation
-policies make this the largest trust risk on the site, bigger than any technical fix here.
+### 3. About / editorial claims: DONE (2026-12-11)
+`/about/` and `/editorial-policy/` now describe the real process: AI-assisted drafting from an
+editorial brief, automated checks, not hands-on tested unless a guide says so, reader corrections.
 
 ### 4. robots.txt — AI search bots: APPLIED in `public/robots.txt`
-Still required: relax Cloudflare → Security → Bots → "Block AI bots" / "Managed robots.txt", otherwise Cloudflare keeps blocking them.
-The repo's `public/robots.txt` does **not** block AI bots, so the blocking you see in production
-comes from Cloudflare (Security → Bots → "Block AI bots" / "Managed robots.txt"). To allow AI
-*search* (citation) bots while still blocking *training* crawlers, change that setting to
-allow these, or serve:
-
-```
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: *
-Allow: /
-
-Sitemap: https://howtohack.net/sitemap-index.xml
-```
+Still required on your side: Cloudflare → Security → Bots → relax "Block AI bots" / "Managed
+robots.txt", otherwise Cloudflare keeps blocking the search bots the file now allows.
 
 ## Pending technical work
 - [ ] **2–3 contextual links inside each article body: PARTIAL.** 39 in-body links across 25 of 57
       articles (`scripts/add-contextual-links.mjs` + `scripts/link-keywords.mjs`). The other 32 share no
       natural anchor with another article; add links by hand when you revise them. Every article
       already gets ≥2 inbound links from the auto "Related guides" block.
-- [ ] **Self-host hero images** (`src/assets` + `<Image>` from `astro:assets`). Today they're served
-      from Unsplash with a responsive srcset and WebP/AVIF; self-hosting removes the extra origin.
-- [ ] **Self-host fonts** (`@fontsource/fraunces`, `@fontsource/source-sans-3`) to remove the
-      Google Fonts round-trip. Fonts are already non-blocking.
+- [x] Self-hosted fonts (`@fontsource-variable`) and images (`src/assets/heroes`, WebP srcset, local OG crop).
+      Local Lighthouse mobile: article perf 100 / LCP 1.7 s, home 98 / 2.3 s, category 100 / 1.7 s; CLS 0;
+      a11y 100. Measured without AdSense/GA, which only load in production.
+- [ ] New posts: `generate-posts.mjs` downloads the hero via `scripts/fetch-hero-images.mjs`. If a post
+      ever has no local image, run `node scripts/fetch-hero-images.mjs` (Unsplash remains the fallback).
+      The generator invents Unsplash ids/descriptions; check each new post's image matches its `alt`.
 - [ ] **AdSense Auto ads** inject units dynamically, so their space can't be fully reserved. If CLS
       stays above 0.1, switch to manual `<ins class="adsbygoogle">` units inside `.ad-slot` containers
       (CSS already reserves 280px) or turn off in-page Auto ads.
 - [x] Category pages: 5 categories at `/category/<slug>/`, linked from the topic menu; breadcrumb is Home › Category › Article.
-- [ ] Your local `main` was 10 commits behind `origin/main`. This branch is rebased onto `origin/main`
-      (57 articles). Run `git pull` on `main` before future work.
-- [ ] Review uncommitted local work that this branch did NOT touch: `.github/workflows/daily-content.yml`
-      (modified), `public/brand/og-default.png` and `scripts/generate-og-image.mjs` (untracked). The
-      layout's default `og:image` points to `/brand/og-default.png`, which only exists once you commit it.
+- [x] Default OG image committed; workflow rework committed (see below).
 
 ## Content (prioritised)
 - [ ] 65 URLs are "discovered/crawled, not indexed", which signals generic content. Before publishing
@@ -123,12 +89,9 @@ Sitemap: https://howtohack.net/sitemap-index.xml
       materials + cost table, and a real `updatedDate`.
 - [ ] The "wget tutorial" query has no matching article. Write one only if it fits the cluster you choose.
 - [x] Articles grouped into 5 categories (Home & DIY 14, Save Money & Energy 8, Work From Home 13, Tech Fixes 16, Online Security 6).
-- [ ] Pause or slow the daily auto-generation (`.github/workflows/daily-content.yml`). Publish ~2
-      articles/month in the cluster that already earns impressions (Raspberry Pi for the home).
-- [ ] Merge near-duplicates and add a 301 in `public/_redirects`. Candidates:
-      - "Switch to Bitwarden Tonight…" (04-03) vs "Switch to a Password Manager…" (04-05): same task
-      - "Stop Losing Files: Folder Structure…" (03-29) vs "Declutter Digital Files…" (04-04)
-      - "Stop Echo Ruining Your Video Calls" (04-02) vs "Stop Sounding Hollow on Video Calls" (03-23)
+- [x] Publishing slowed to ~2 articles/month (3 monthly slots, random skip gate).
+- [x] Merged 3 near-duplicates with 301s (Bitwarden → password manager, folder structure → declutter,
+      sounding hollow → echo). 54 articles remain.
 
 ## Post-deploy checks (owner)
 - [ ] `curl -s -o /dev/null -w "%{http_code}" https://howtohack.net/nonexistent-xyz/` → `404`
