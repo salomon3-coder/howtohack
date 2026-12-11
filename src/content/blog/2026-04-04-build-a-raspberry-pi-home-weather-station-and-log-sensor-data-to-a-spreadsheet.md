@@ -5,7 +5,7 @@ description: "Learn how to wire a DHT22 sensor to a Raspberry Pi, install the so
 pubDate: "2026-04-04T10:01:30.081Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1504608524841-42584120d238?w=1200&auto=format&fit=crop"
+  url: "https://images.unsplash.com/photo-1487611459768-bd414656ea10?auto=format&fit=crop&w=1200&q=80"
   alt: "Stormy sky with dark clouds representing weather monitoring"
   license: "Unsplash License (free for commercial and personal use)"
   source: "https://unsplash.com/photos/time-lapse-photography-of-brown-clouds-tMI2_-r5Nfo"

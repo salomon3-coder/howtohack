@@ -2,6 +2,11 @@
 import { getCollection } from "astro:content";
 import Layout from "../layouts/Layout.astro";
 import PostCard from "../components/PostCard.astro";
+import { Image } from "astro:assets";
+import { localHero } from "../data/heroImages";
+import collageDesk from "../assets/home/desk.jpg";
+import collageTeam from "../assets/home/team.jpg";
+import collageNotes from "../assets/home/notes.jpg";
 import { CATEGORIES } from "../data/categories";
 
 const latestPosts = (await getCollection("blog", ({ data }) => !data.draft))
@@ -25,21 +30,25 @@ const featuredSlug = featuredPost
 const featuredHref = featuredPost ? `/blog/${featuredSlug}/` : "/blog/";
 const featuredImage = featuredPost?.data.image?.url;
 const featuredAlt = featuredPost?.data.image?.alt ?? "";
+const featuredLocal = featuredSlug ? await localHero(featuredSlug, [480, 960], 960 / 600) : null;
 
-/** Editorial hero collage — real stock photos (Unsplash). */
+/** Editorial hero collage — real stock photos (Unsplash), self-hosted in src/assets/home. */
 const heroCollage = [
 	{
-		src: "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=720&q=80",
+		src: collageDesk,
+		width: 720,
 		alt: "Laptop and coffee on a clean desk",
 		class: "home-collage__img home-collage__img--1",
 	},
 	{
-		src: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=560&q=80",
+		src: collageTeam,
+		width: 560,
 		alt: "Team collaborating around a table",
 		class: "home-collage__img home-collage__img--2",
 	},
 	{
-		src: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=560&q=80",
+		src: collageNotes,
+		width: 560,
 		alt: "People reviewing notes together",
 		class: "home-collage__img home-collage__img--3",
 	},
@@ -112,7 +121,7 @@ const homeSchema = [
 					<div class="home-collage__glow" />
 					{
 						heroCollage.map((img) => (
-							<img class={img.class} src={img.src} alt="" width="360" height="240" loading="eager" />
+							<Image class={img.class} src={img.src} alt="" width={img.width} height={Math.round(img.width / 1.5)} format="webp" quality={72} loading="eager" />
 						))
 					}
 				</div>
@@ -152,7 +161,9 @@ const homeSchema = [
 						<a class="featured-mega__media" href={featuredHref} tabindex="-1" aria-hidden="true">
 							{featuredImage ? (
 								<img
-									src={featuredImage}
+									src={featuredLocal?.src ?? featuredImage}
+									srcset={featuredLocal?.srcset}
+									sizes={featuredLocal ? "(max-width: 900px) 100vw, 640px" : undefined}
 									alt={featuredAlt || featuredPost.data.title}
 									width="960"
 									height="600"

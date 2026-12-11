@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { jsonrepair } from "jsonrepair";
+import { fetchHero } from "./fetch-hero-images.mjs";
 
 function resolvePostsPerRun(rawValue) {
 	const fallback = 1;
@@ -1013,6 +1014,13 @@ async function main() {
 		usedSlugs.push(slugify(safe.title));
 		const filePath = await writePostFile(post);
 		created.push(filePath);
+		// Self-host the hero (and repair invented Unsplash photo ids from the source page).
+		const hero = await fetchHero(path.basename(filePath, ".md"), safe.image?.url, safe.image?.source).catch((e) => ({ status: `fail ${e.message}` }));
+		if (hero.fixedUrl) {
+			const md = await fs.readFile(filePath, "utf8");
+			await fs.writeFile(filePath, md.replace(safe.image.url, hero.fixedUrl));
+		}
+		console.log(`Hero image: ${hero.status}`);
 		generatedViaClaude += 1;
 		if (betweenPostsMs > 0 && t < selectedTopics.length - 1) {
 			console.log(`Waiting ${betweenPostsMs / 1000}s before next article (reduces API bursts)…`);

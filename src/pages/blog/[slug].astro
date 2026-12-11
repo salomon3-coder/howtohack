@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import { getAuthor, authorSchema } from "../../data/authors";
 import { categoryPath } from "../../data/categories";
+import { localHero, localOgImage } from "../../data/heroImages";
 
 export async function getStaticPaths() {
 	const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -26,10 +27,12 @@ const unsplashSized = (url: string, w: number) => {
 	return u.toString();
 };
 const isUnsplash = imageUrl?.includes("images.unsplash.com") ?? false;
-const heroSrc = imageUrl && isUnsplash ? unsplashSized(imageUrl, 1200) : imageUrl;
-const heroSrcset = imageUrl && isUnsplash
+// Prefer the self-hosted copy (scripts/fetch-hero-images.mjs); fall back to Unsplash sizing.
+const localImg = await localHero(postSlug, [480, 800, 1200]);
+const heroSrc = localImg?.src ?? (imageUrl && isUnsplash ? unsplashSized(imageUrl, 1200) : imageUrl);
+const heroSrcset = localImg?.srcset ?? (imageUrl && isUnsplash
 	? [480, 800, 1200].map((w) => `${unsplashSized(imageUrl, w)} ${w}w`).join(", ")
-	: undefined;
+	: undefined);
 const readingMinutes = Math.max(1, Math.ceil((post.body ?? "").trim().split(/\s+/).filter(Boolean).length / 220));
 const formattedDate = new Intl.DateTimeFormat("en-US", {
 	day: "2-digit",
@@ -46,7 +49,8 @@ const authorBio = post.data.authorBio ?? author.bio;
 const authorPath = `/author/${author.slug}/`;
 
 // 1200x630 crop for social cards
-const ogImage = imageUrl && isUnsplash
+const localOg = await localOgImage(postSlug);
+const ogImage = localOg ? new URL(localOg, Astro.site ?? Astro.url.origin).toString() : imageUrl && isUnsplash
 	? (() => { const u = new URL(imageUrl); u.searchParams.set("w", "1200"); u.searchParams.set("h", "630"); u.searchParams.set("fit", "crop"); return u.toString(); })()
 	: imageUrl;
 
