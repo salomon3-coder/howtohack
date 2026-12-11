@@ -1,8 +1,9 @@
 ---
 title: "How to Get Clear Audio on Video Calls Using a $20 Lavalier Mic and Free Software"
+seoTitle: "Clear Video Call Audio With a $20 Lavalier Mic"
 description: "Stop sounding muffled on Zoom. Learn to use a cheap clip-on mic and free tools to record crisp, echo-free audio for video calls."
 pubDate: "2026-04-03T10:08:01.927Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1200"
   alt: "Person wearing a small lavalier microphone clipped to their shirt during a video call"
@@ -30,11 +31,9 @@ howToSteps:
   - "Open your video call app's audio settings, choose the noise-suppression virtual mic as your microphone source, run a test recording, and adjust input gain until your voice reads between -12 dB and -6 dB without clipping."
 draft: false
 ---
-# How to Get Clear Audio on Video Calls Using a $20 Lavalier Mic and Free Software
-
 Most people spend hundreds of dollars upgrading their webcam or ring light, then completely ignore the one thing that matters most on a video call: how they sound. Poor audio is more distracting than a blurry image. If your voice sounds muffled, echoey, or full of background noise, people will tune out — no matter how sharp your video looks.
 
-The good news is that you do not need a professional podcast setup to sound dramatically better. A simple clip-on lavalier microphone that costs around $20, combined with a few free software tools and some smart room placement, can transform your audio quality almost overnight. This guide walks you through everything you need to know, from choosing the right cheap mic to configuring free software settings that eliminate echo and background noise.
+The good news is that you do not need a professional podcast setup to sound dramatically better. A simple clip-on lavalier microphone that costs around $20, combined with a few free software tools and some smart room placement, can transform your audio quality almost overnight. This guide walks you through everything you need to know, from choosing the right cheap mic to configuring free software settings that eliminate [echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/) and background noise.
 
 Whether you are working from home, teaching online classes, or joining weekly team meetings, these practical steps will help you sound clear, confident, and professional — without spending a fortune.
 
@@ -200,10 +199,3 @@ The key takeaways are simple: get the mic close to your mouth, reduce reflective
 
 Start with the mic. That single change will have the biggest impact. Everything else is refinement.
 
----
-
-## Internal Links
-
-- [Best Budget Home Office Upgrades Under $50](/blog/budget-home-office-upgrades/)
-- [How to Set Up a Professional-Looking Video Call Background](/blog/video-call-background-setup/)
-- [Free Tools to Improve Your Work From Home Setup](/blog/free-work-from-home-tools/)

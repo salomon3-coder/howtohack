@@ -2,7 +2,7 @@
 title: "How to Run Focused Online Meetings That Actually End on Time"
 description: "Cut meeting bloat with proven techniques: structured agendas, role assignments, and async follow-ups that keep remote teams aligned."
 pubDate: "2026-03-22T10:04:15.961Z"
-category: "Business"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200"
   alt: "Team members participating in a video call on a laptop screen in a modern office"
@@ -26,10 +26,10 @@ howToSteps:
   - "Assign explicit roles before the call starts: a facilitator to guide discussion, a timekeeper to flag when an item is running long, and a note-taker to capture decisions and action items in a shared document."
   - "Open the meeting by stating the objective and ground rules, use screen sharing or a collaborative whiteboard for visual focus, and park off-topic points in a visible 'parking lot' list to address after the main agenda."
   - "Close five minutes early by summarising every decision made, confirming each action item with a named owner and a due date, then send the written summary to all attendees and relevant stakeholders within one hour of the call ending."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Run Focused Online Meetings That Actually End on Time
-
 Remote work has made meetings more frequent, not less. Without the natural friction of booking a conference room or walking across an office, it has become far too easy to schedule a 60-minute call for something that could have been a five-sentence email. The result is calendar overload, decision fatigue, and a creeping sense that your team is always in meetings but never actually moving forward.
 
 The good news is that unfocused, overlong online meetings are almost always a process problem, not a people problem. With a few structural changes — a tighter agenda, clearly assigned roles, and a reliable follow-up system — you can transform your virtual meetings from time sinks into genuine productivity engines. This guide walks you through exactly how to do that.
@@ -181,10 +181,3 @@ Effective online meetings don't happen by accident — they are the result of in
 
 The goal isn't to eliminate meetings. It's to make the meetings you do hold genuinely worth everyone's time. Start with one recurring meeting this week. Apply the agenda template, assign the three roles, and end on time no matter what. The results will speak for themselves.
 
----
-
-## Internal Links
-
-- [How to Build an Async-First Communication Culture for Remote Teams](/blog/async-first-communication-remote-teams/)
-- [The Best Project Management Tools for Small and Mid-Size Teams in 2024](/blog/best-project-management-tools-teams/)
-- [How to Write a Meeting Agenda That People Actually Read](/blog/how-to-write-effective-meeting-agenda/)

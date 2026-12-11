@@ -1,8 +1,9 @@
 ---
 title: "Fix Laptop Posture Without a Desk Setup: 7 Adjustments That Actually Work"
+seoTitle: "Fix Laptop Posture Without a Desk: 7 Adjustments That Work"
 description: "Stop slouching on your laptop. These 7 practical posture fixes work whether you're on a couch, bed, or makeshift desk."
 pubDate: "2026-03-26T12:04:22.998Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200"
   alt: "Person working on a laptop at a home desk with good posture"
@@ -30,13 +31,13 @@ howToSteps:
   - "Connect an external keyboard and mouse so your arms can rest at a 90-degree angle with wrists straight, eliminating the need to hunch over the built-in keyboard."
   - "Sit with your back fully supported — use a lumbar cushion or rolled towel in the curve of your lower back if your chair lacks built-in support, and keep both feet flat on the floor."
   - "Set a recurring timer every 30 minutes to stand up, stretch your chest and shoulders, and walk briefly to reset your spine and reduce muscle fatigue before returning to work."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# Fix Laptop Posture Without a Desk Setup: 7 Adjustments That Actually Work
-
 Working from a laptop has become the norm for millions of people, whether you're a remote employee, a freelancer, or a student. The freedom to work from anywhere sounds great in theory — until your neck starts aching, your shoulders creep up toward your ears, and you realize you've been hunched over a screen for three hours straight.
 
-The problem is that most posture advice assumes you have a proper ergonomic desk setup: a monitor at eye level, a separate keyboard, an adjustable chair. But what if you're working from a couch, a kitchen table, or even your bed? The good news is that you don't need expensive equipment to make meaningful improvements. Small, practical adjustments can dramatically reduce strain and help you feel better at the end of a long work session.
+The problem is that most posture advice assumes you have a proper [ergonomic desk setup](/blog/2026-04-01-budget-ergonomic-desk-setup-under-300-for-8-hour-workdays/): a monitor at eye level, a separate keyboard, an adjustable chair. But what if you're working from a couch, a kitchen table, or even your bed? The good news is that you don't need expensive equipment to make meaningful improvements. Small, practical adjustments can dramatically reduce strain and help you feel better at the end of a long work session.
 
 This guide walks you through seven adjustments that actually work in real-world, non-ideal environments — no standing desk required.
 
@@ -187,10 +188,3 @@ You don't need a perfect ergonomic office to protect your posture. The seven adj
 
 Start with the two highest-impact changes: raise your screen and add an external keyboard. From there, layer in the other adjustments gradually. Small, consistent improvements add up quickly, and your neck and back will thank you within days. The goal isn't perfection — it's making your current setup meaningfully better than it was yesterday.
 
----
-
-## Internal Links
-
-- [How to Set Up a Productive Home Office on a Budget](/blog/home-office-setup-on-a-budget/)
-- [Best Stretches to Do During Work-From-Home Breaks](/blog/stretches-for-work-from-home-breaks/)
-- [How to Stay Focused When Working From Home](/blog/stay-focused-working-from-home/)

@@ -2,7 +2,7 @@
 title: "How to Speed Up a Slow Windows Laptop: 10 Proven Fixes"
 description: "Is your Windows laptop running slow? Follow these 10 proven tips to boost performance, free up RAM, and make your PC feel like new again."
 pubDate: "2026-03-20T20:26:25.655Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200&auto=format&fit=crop"
   alt: "Person typing on a Windows laptop on a wooden desk"
@@ -32,10 +32,10 @@ howToSteps:
   - "Search for 'Adjust the appearance and performance of Windows' in the Start menu, select 'Adjust for best performance' to disable resource-heavy visual animations and free up CPU and RAM."
   - "Run a full malware scan using Windows Defender or a trusted third-party tool to detect and remove any malicious software silently consuming your system resources."
   - "If your laptop still uses a mechanical HDD, consider upgrading to an SSD, or add more RAM if slots are available, as these hardware upgrades deliver the most dramatic speed improvements."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Speed Up a Slow Windows Laptop: 10 Proven Fixes
-
 There are few things more frustrating than sitting down to get work done and watching your Windows laptop crawl through every task. Whether it takes five minutes to boot, freezes when you open a browser, or stutters during basic file operations, a slow laptop drains your productivity and your patience. The good news is that most performance problems have straightforward solutions you can apply yourself — no technical degree required.
 
 Before you assume your laptop is simply too old and start shopping for a replacement, it is worth understanding what is actually causing the slowdown. In many cases, the culprit is software bloat, background processes, or a clogged hard drive rather than aging hardware. With the right fixes, even a laptop that is several years old can feel significantly faster and more responsive.
@@ -77,7 +77,7 @@ Windows performance degrades noticeably when your drive is nearly full. As a gen
 3. Check boxes for Temporary files, Recycle Bin, Thumbnails, and Delivery Optimization Files.
 4. Click **Clean up system files** for even more space.
 
-You can also go to **Settings > System > Storage** and enable **Storage Sense**, which automatically removes temporary files and empties the Recycle Bin on a schedule.
+You can also go to **Settings > System > Storage** and enable **Storage Sense**, which automatically removes [temporary files](/blog/2026-03-20-how-to-remove-temporary-files-safely-on-windows-and-mac/) and empties the Recycle Bin on a schedule.
 
 ---
 
@@ -120,7 +120,7 @@ If your laptop has limited RAM (4 GB or less), Windows uses a portion of your ha
 
 ## Fix 6: Update Windows and Drivers
 
-Outdated drivers — especially graphics and chipset drivers — can cause significant performance issues. Windows updates also include stability and performance patches.
+Outdated drivers — especially graphics and chipset drivers — can cause significant performance issues. [Windows updates](/blog/2026-03-29-how-to-pause-and-schedule-windows-updates-so-they-never-interrupt-your-workday/) also include stability and performance patches.
 
 **How to do it:**
 1. Go to **Settings > Windows Update** and install all pending updates.
@@ -235,10 +235,3 @@ A slow Windows laptop does not automatically mean it is time for a replacement. 
 
 Work through these ten fixes in order, testing your laptop's performance after each step. Many users find that the first three or four fixes alone are enough to restore a sluggish machine to a comfortable working speed. If you reach the hardware upgrade stage and your laptop still cannot keep up with your needs, you will at least know you have exhausted the software options and can make an informed decision about your next purchase.
 
----
-
-## Internal Links
-
-- [How to Free Up Disk Space on Windows 10 and 11](/blog/free-up-disk-space-windows/)
-- [Best Free Antivirus Software for Windows in 2024](/blog/best-free-antivirus-windows/)
-- [HDD vs. SSD: Which Storage Drive Should You Choose?](/blog/hdd-vs-ssd-comparison/)

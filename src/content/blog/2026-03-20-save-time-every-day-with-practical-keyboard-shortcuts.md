@@ -2,7 +2,7 @@
 title: "Save Time Every Day With Practical Keyboard Shortcuts"
 description: "Discover the most useful keyboard shortcuts for Windows, Mac, and browsers to work faster and smarter every single day."
 pubDate: "2026-03-20T19:18:25.754Z"
-category: "Software"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=1200&auto=format&fit=crop"
   alt: "Close-up of hands typing on a mechanical keyboard"
@@ -20,6 +20,8 @@ faq:
   - question: "Do keyboard shortcuts work the same on Windows and Mac?"
     answer: "Not always. Many shortcuts share the same logic but swap the Ctrl key for the Command (⌘) key on Mac. For example, Ctrl+C on Windows becomes ⌘+C on Mac. Some shortcuts are platform-specific, so it helps to learn both sets if you switch between systems."
 howToSteps: []
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 ## Introduction

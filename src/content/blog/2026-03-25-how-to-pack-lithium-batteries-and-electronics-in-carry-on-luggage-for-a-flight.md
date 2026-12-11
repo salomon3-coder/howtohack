@@ -1,8 +1,9 @@
 ---
 title: "How to Pack Lithium Batteries and Electronics in Carry-On Luggage for a Flight"
+seoTitle: "Lithium Batteries in Carry-On Luggage: How to Pack Them"
 description: "Keep your devices and batteries safe during air travel with these TSA-compliant packing tips that prevent damage, swelling, and short circuits."
 pubDate: "2026-03-25T11:36:32.281Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200"
   alt: "Open travel bag with electronics and cables packed neatly inside"
@@ -30,10 +31,10 @@ howToSteps:
   - "Place all spare batteries (power banks, camera batteries, AA lithium cells) in individual hard-shell battery cases or wrap each terminal end with electrical tape, then store them together in a single accessible pouch in your carry-on."
   - "Wrap fragile devices such as laptops, tablets, and cameras in padded sleeves or microfiber cloths, position them flat in the main compartment away from heavy items, and ensure no metal objects can press against screens or ports."
   - "At the security checkpoint, pull your laptop and any large electronics out of your bag into a separate bin, keep your battery pouch easily reachable for inspection, and power off devices with swollen batteries entirely to minimize heat generation during the flight."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Pack Lithium Batteries and Electronics in Carry-On Luggage for a Flight
-
 Traveling with electronics has become second nature for most of us — laptops, tablets, wireless earbuds, portable chargers, cameras, and more. But packing all of those devices and their batteries correctly for a flight is something many travelers overlook until something goes wrong. A swollen battery, a confiscated power bank, or a damaged screen can turn a smooth trip into a frustrating ordeal before you even reach your destination.
 
 The rules around lithium batteries in particular have become stricter in recent years, and for good reason. Lithium-ion and lithium-metal batteries can pose a fire risk if they are damaged, short-circuited, or improperly stored. Airlines and the TSA have specific guidelines in place to minimize that risk, and understanding those guidelines will not only keep you compliant but also protect your gear.
@@ -186,10 +187,3 @@ Packing electronics and batteries for a flight does not have to be complicated, 
 
 A few minutes of thoughtful packing before you leave for the airport can save you from a confiscated power bank, a cracked screen, or a swollen battery that ruins your trip. Travel smart, pack intentionally, and your electronics will arrive just as ready to work as you are.
 
----
-
-## Internal Links
-
-- [How to Pack a Carry-On Bag Efficiently for Any Trip](/blog/how-to-pack-carry-on-bag-efficiently/)
-- [Best Travel Accessories for Protecting Your Gadgets](/blog/best-travel-accessories-for-gadgets/)
-- [What to Do If Your Luggage Is Lost or Delayed](/blog/what-to-do-if-luggage-is-lost-or-delayed/)

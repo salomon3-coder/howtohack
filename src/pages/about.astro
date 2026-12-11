@@ -5,13 +5,28 @@ const pageTitle = "About HowToHack | Editorial Mission";
 const pageDescription =
 	"HowToHack is an independent magazine with ethical, practical guides for home, software, online safety, and business workflows.";
 
-const schema = {
-	"@context": "https://schema.org",
-	"@type": "AboutPage",
-	name: pageTitle,
-	description: pageDescription,
-	url: "https://howtohack.net/about/",
-};
+const schema = [
+	{
+		"@context": "https://schema.org",
+		"@type": "AboutPage",
+		name: pageTitle,
+		description: pageDescription,
+		url: "https://howtohack.net/about/",
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		name: "HowToHack",
+		url: "https://howtohack.net",
+		logo: "https://howtohack.net/brand/logo-mark.svg",
+		contactPoint: {
+			"@type": "ContactPoint",
+			email: "contact@howtohack.net",
+			contactType: "editorial",
+		},
+		sameAs: [],
+	},
+];
 ---
 
 <Layout title={pageTitle} description={pageDescription} schema={schema}>
@@ -21,34 +36,75 @@ const schema = {
 			<h1>HowToHack: ethical how-to magazine</h1>
 			<p class="muted">
 				HowToHack publishes practical, legal, and easy-to-follow guides for everyday problems. The goal
-				is simple: help non-experts fix things, save time, and make better digital decisions.
+				is simple: help non-experts fix things, save time, and make better digital decisions — without
+				jargon, without fluff, and without harmful shortcuts.
 			</p>
 
 			<h2>What we publish</h2>
 			<ul>
 				<li>Step-by-step tutorials for home, software, online safety, and productivity.</li>
 				<li>Actionable checklists and plain-language explanations.</li>
-				<li>Evergreen guides updated as tools and workflows change.</li>
+				<li>Evergreen guides that we update or remove when tools and workflows change.</li>
+				<li>Budget-focused how-tos that respect your time and your wallet.</li>
 			</ul>
+
+			<h2>How our guides are made</h2>
+			<p>
+				We are open about this: HowToHack guides are drafted with the help of an AI writing assistant,
+				working from an editorial brief that sets the topic, structure and rules (practical steps, safety
+				notes, no invented statistics, nothing illegal). Every draft then passes automated checks for
+				structure, length and links before it is published.
+			</p>
+			<p>
+				Unless a guide says otherwise, the steps have not been tested hands-on by us. Check the
+				manufacturer's instructions for your specific device, and when a guide involves electricity, gas
+				or structural work, follow local rules and call a professional if you are unsure. Details are in
+				our <a href="/editorial-policy/">editorial policy</a>.
+			</p>
+			<div class="author-card">
+				<div class="author-card__info">
+					<strong class="author-card__name"><a href="/author/howtohack-editorial/">HowToHack Editorial Team</a></strong>
+					<p class="author-card__bio">
+						We cover practical technology, home maintenance, and everyday productivity for
+						non-technical readers. Guides are AI-assisted and checked automatically before publishing;
+						when a reader reports a mistake, we verify it and correct the guide.
+					</p>
+					<p class="author-card__contact">
+						Reach us at <a href="mailto:contact@howtohack.net">contact@howtohack.net</a> for
+						corrections, feedback, or collaboration inquiries.
+					</p>
+				</div>
+			</div>
 
 			<h2>Editorial values</h2>
 			<ul>
-				<li>Ethical and legal content only. No harmful or abusive instructions.</li>
-				<li>Reader-first writing: clear structure, examples, and realistic outcomes.</li>
-				<li>Transparency: we separate informational content from monetization elements.</li>
+				<li><strong>Ethical and legal content only.</strong> No harmful, abusive, or legally questionable instructions.</li>
+				<li><strong>Reader-first writing.</strong> Clear structure, realistic outcomes, and honest caveats when something might not work for everyone.</li>
+				<li><strong>Transparency.</strong> We clearly separate informational content from monetization elements like ads. We disclose when affiliate links are used.</li>
+				<li><strong>No invented statistics.</strong> Our brief forbids made-up numbers and sensational or unverifiable claims; report any you find and we will fix it.</li>
+				<li><strong>Corrections policy.</strong> If something is wrong, we fix it. Contact us and we will respond within 48 hours.</li>
 			</ul>
 
 			<h2>Image and source policy</h2>
 			<p>
-				We use real, non-AI stock photos and include source/license metadata when available. We avoid
-				sensational claims and do not invent statistics.
+				We use real, non-AI stock photography from licensed sources such as Unsplash. Every image
+				includes attribution and license metadata. We do not publish images without knowing their
+				origin and licensing terms.
+			</p>
+
+			<h2>Why "HowToHack"?</h2>
+			<p>
+				The word "hack" here is used in its original, positive sense: finding clever, efficient
+				solutions to everyday problems. None of our content involves unauthorized access, illegal
+				activity, or security exploitation. Our guides are practical, ethical, and designed for
+				everyday people — not hackers in any negative sense.
 			</p>
 
 			<h2>Contact</h2>
 			<p>
 				Questions, corrections, or collaboration requests: <a href="mailto:contact@howtohack.net"
 					>contact@howtohack.net</a
-				>.
+				>. We aim to respond within 48 hours on business days.
 			</p>
 		</article>
 	</main>

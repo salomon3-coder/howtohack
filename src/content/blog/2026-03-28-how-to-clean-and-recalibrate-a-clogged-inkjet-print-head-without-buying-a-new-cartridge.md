@@ -1,8 +1,9 @@
 ---
 title: "How to Clean and Recalibrate a Clogged Inkjet Print Head Without Buying a New Cartridge"
+seoTitle: "Clean a Clogged Inkjet Print Head Without a New Cartridge"
 description: "Fix blurry or streaky prints by manually cleaning and recalibrating your inkjet print head using household items — no new cartridge needed."
 pubDate: "2026-03-28T09:55:31.085Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=1200"
   alt: "Close-up of an inkjet printer printing a colorful document on a desk"
@@ -33,8 +34,6 @@ howToSteps:
   - "Reinstall the cartridge, run one final automatic cleaning cycle, print a nozzle check pattern to confirm all channels are clear, then run the print head alignment/calibration tool from your printer utility to restore print accuracy."
 draft: false
 ---
-# How to Clean and Recalibrate a Clogged Inkjet Print Head Without Buying a New Cartridge
-
 If you've ever hit "print" and watched your printer spit out a page full of streaks, missing lines, or washed-out colors, you already know the frustration. Most people assume the cartridge is dead and head straight to the store — but that's often an expensive mistake. The real culprit is almost always a clogged print head, and the good news is that it's usually fixable at home.
 
 Inkjet printers work by pushing tiny droplets of ink through microscopic nozzles. When those nozzles dry out or get gunked up with dried ink, the results are immediately visible in your print quality. Whether your printer has been sitting unused for a few weeks or you've just noticed a gradual decline in output, a thorough cleaning and recalibration can restore it to near-factory condition — without spending a dime on new cartridges.
@@ -223,10 +222,3 @@ A clogged inkjet print head is one of the most common — and most fixable — p
 
 The key is patience and using the right materials. Distilled water, a lint-free cloth, and a bit of time are usually all it takes. And once you've restored your print head, a simple habit of printing regularly will keep clogs from forming in the first place.
 
----
-
-## Internal Links
-
-- [How to Extend the Life of Your Inkjet Cartridges](/blog/extend-inkjet-cartridge-life/)
-- [Best Practices for Storing Your Printer When Not in Use](/blog/storing-printer-long-term/)
-- [How to Fix Common Paper Jam Problems at Home](/blog/fix-printer-paper-jams/)

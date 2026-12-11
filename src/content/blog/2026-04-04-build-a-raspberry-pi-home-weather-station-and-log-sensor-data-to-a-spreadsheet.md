@@ -1,11 +1,12 @@
 ---
 title: "Build a Raspberry Pi Home Weather Station and Log Sensor Data to a Spreadsheet"
+seoTitle: "Raspberry Pi Weather Station: Log Sensor Data to a Sheet"
 description: "Learn how to wire a DHT22 sensor to a Raspberry Pi, install the software, and automatically log temperature and humidity data to a CSV file."
 pubDate: "2026-04-04T10:01:30.081Z"
-category: "Home"
+category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1504608524841-42584120d238?w=1200&auto=format&fit=crop"
-  alt: "Stormy sky with dark clouds representing weather monitoring"
+  url: "https://images.unsplash.com/photo-1487611459768-bd414656ea10?auto=format&fit=crop&w=1200&q=80"
+  alt: "Hands typing on a laptop on a white desk next to a potted plant"
   license: "Unsplash License (free for commercial and personal use)"
   source: "https://unsplash.com/photos/time-lapse-photography-of-brown-clouds-tMI2_-r5Nfo"
 tags:
@@ -30,8 +31,6 @@ howToSteps:
   - "Schedule the script to run automatically every 10 minutes using cron by editing your crontab with 'crontab -e' and adding the appropriate cron expression pointing to your script path."
 draft: false
 ---
-# Build a Raspberry Pi Home Weather Station and Log Sensor Data to a Spreadsheet
-
 Setting up your own home weather station is one of the most satisfying beginner electronics projects you can tackle with a Raspberry Pi. Instead of relying on a generic forecast that covers a wide geographic area, you get hyper-local readings from your own backyard, garage, or living room. The data is yours, the hardware is inexpensive, and the skills you pick up transfer directly to dozens of other Pi projects.
 
 In this guide you will wire a DHT22 temperature and humidity sensor to a Raspberry Pi, install the necessary Python libraries, write a short script that polls the sensor on a schedule, and save every reading to a CSV file you can open in any spreadsheet application. No soldering is required, and the total cost of components is typically under twenty dollars.
@@ -299,10 +298,3 @@ Each row is roughly 40–50 bytes. Logging once per minute produces about 21 MB 
 
 Building a Raspberry Pi home weather station is a project that pays dividends long after the afternoon you spend setting it up. You end up with a continuously growing dataset of real conditions in your home or garden, a working knowledge of GPIO wiring and Python file I/O, and a foundation you can extend in almost any direction — dashboards, alerts, machine learning, or integration with smart home platforms. The DHT22 sensor is reliable, the code is simple enough to modify confidently, and the CSV format means your data is never locked into a proprietary system. Start with the basics here, get comfortable reading the numbers, and then let your curiosity guide the next upgrade.
 
----
-
-## Internal Links
-
-- [Getting Started with Raspberry Pi GPIO and Python](/blog/raspberry-pi-gpio-python-beginners/)
-- [How to Set Up a Raspberry Pi Headlessly with SSH](/blog/raspberry-pi-headless-ssh-setup/)
-- [Visualize Sensor Data with Grafana and InfluxDB on a Raspberry Pi](/blog/grafana-influxdb-raspberry-pi-sensor-dashboard/)

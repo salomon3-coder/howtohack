@@ -3,6 +3,9 @@ http://www.howtohack.net/* https://howtohack.net/:splat 301
 https://www.howtohack.net/* https://howtohack.net/:splat 301
 http://howtohack.net/* https://howtohack.net/:splat 301
 
+# Sitemap alias (robots.txt references sitemap-index.xml)
+/sitemap.xml /sitemap-index.xml 301
+
 # Legacy URL cleanup
 /index.php https://howtohack.net/ 301
 
@@ -10,3 +13,11 @@ http://howtohack.net/* https://howtohack.net/:splat 301
 /article-demo https://howtohack.net/blog/ 301
 /faq-demo https://howtohack.net/blog/ 301
 /howto-demo https://howtohack.net/blog/ 301
+
+# Merged duplicate articles (2026-12-11)
+/blog/2026-04-03-switch-to-bitwarden-tonight-export-import-and-delete-your-old-passwords-in-90-minutes/ /blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/ 301
+/blog/2026-04-03-switch-to-bitwarden-tonight-export-import-and-delete-your-old-passwords-in-90-minutes /blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/ 301
+/blog/2026-03-29-stop-losing-files-a-folder-structure-system-that-actually-sticks/ /blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/ 301
+/blog/2026-03-29-stop-losing-files-a-folder-structure-system-that-actually-sticks /blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/ 301
+/blog/2026-03-23-stop-sounding-hollow-on-video-calls-budget-mic-placement-and-room-fixes-under-30/ /blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/ 301
+/blog/2026-03-23-stop-sounding-hollow-on-video-calls-budget-mic-placement-and-room-fixes-under-30 /blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/ 301

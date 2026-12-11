@@ -1,8 +1,9 @@
 ---
 title: "How to Fix a Running Toilet with a Faulty Flapper in 30 Minutes"
+seoTitle: "Fix a Running Toilet Flapper in 30 Minutes (DIY Guide)"
 description: "Stop a constantly running toilet by replacing a worn flapper valve. Save water and lower your bill with this step-by-step DIY repair guide."
 pubDate: "2026-03-24T11:59:45.774Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1200"
   alt: "White ceramic toilet in a clean bathroom"
@@ -28,10 +29,10 @@ howToSteps:
   - "Remove the tank lid, unhook the old flapper from the overflow tube pegs, and disconnect the chain from the flush handle arm."
   - "Take the old flapper to a hardware store to match the size, or purchase a universal flapper; snap the new flapper onto the overflow tube pegs and attach the chain with about half an inch of slack."
   - "Turn the water supply back on, let the tank refill, and flush several times to confirm the toilet no longer runs; repeat the food-coloring test to verify the seal is watertight."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Fix a Running Toilet with a Faulty Flapper in 30 Minutes
-
 A running toilet is one of those household annoyances that starts as a minor background noise and quickly becomes a source of real concern — both for your sanity and your water bill. That constant hissing or trickling sound coming from your bathroom is your toilet telling you something is wrong, and in most cases, the culprit is surprisingly simple to fix.
 
 The good news is that the most common cause of a running toilet is a faulty flapper valve — a small rubber component inside the tank that costs just a few dollars to replace. You don't need to be a plumber, and you don't need specialized tools. With a basic understanding of how your toilet works and about 30 minutes of your time, you can stop the waste and restore quiet to your bathroom.
@@ -179,10 +180,3 @@ Regular maintenance matters too. Check your toilet's internal components every y
 
 Don't let a small rubber valve cost you more than it should. Fix it today, and enjoy the silence.
 
----
-
-## Internal Links
-
-- [How to Fix a Leaky Faucet Without Calling a Plumber](/blog/fix-leaky-faucet-diy/)
-- [Common Toilet Problems and How to Diagnose Them](/blog/common-toilet-problems-diagnosis/)
-- [How to Lower Your Water Bill with Simple Home Repairs](/blog/lower-water-bill-home-repairs/)

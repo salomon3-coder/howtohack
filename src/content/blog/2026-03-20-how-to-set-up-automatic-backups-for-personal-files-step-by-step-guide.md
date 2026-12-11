@@ -1,8 +1,9 @@
 ---
 title: "How to Set Up Automatic Backups for Personal Files (Step-by-Step Guide)"
+seoTitle: "Automatic Backups for Personal Files: Step-by-Step Setup"
 description: "Learn how to set up automatic backups for your personal files on Windows, Mac, and cloud services to keep your data safe."
 pubDate: "2026-03-20T19:16:57.816Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200"
   alt: "External hard drive connected to a laptop for file backup"
@@ -26,6 +27,8 @@ faq:
   - question: "Are free backup solutions reliable?"
     answer: "Yes, several free tools are reliable for personal use. Windows File History, macOS Time Machine, and free tiers of services like Google Drive or Backblaze Personal Backup (free trial) are all solid options. For most home users, free tools are more than adequate."
 howToSteps: []
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
 ## Introduction

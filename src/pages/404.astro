@@ -1,0 +1,54 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../layouts/Layout.astro";
+
+const posts = await getCollection("blog", ({ data }) => !data.draft);
+const recent = posts
+	.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
+	.slice(0, 6);
+---
+
+<Layout
+	title="Page not found — HowToHack"
+	description="This page doesn't exist. Browse our practical guides on home, tech, and productivity."
+	noindex
+>
+	<main class="not-found">
+		<h1>Page not found</h1>
+		<p class="muted">That URL doesn't exist. Try one of these guides instead:</p>
+
+		<ul class="not-found__list">
+			{recent.map((post) => {
+				const slug = (post.slug ?? post.id).replace(/\.md$/, "");
+				return (
+					<li>
+						<a href={`/blog/${slug}/`}>{post.data.title}</a>
+					</li>
+				);
+			})}
+		</ul>
+
+		<p><a href="/blog/" class="btn">Browse all guides →</a></p>
+		<p><a href="/">Return to home</a></p>
+	</main>
+</Layout>
+
+<style>
+.not-found {
+	max-width: 640px;
+	margin: 4rem auto;
+	padding: 0 1.25rem;
+}
+
+.not-found h1 {
+	font-size: 2rem;
+	margin-bottom: 0.5rem;
+}
+
+.not-found__list {
+	margin: 1.5rem 0;
+	padding-left: 1.25rem;
+	display: grid;
+	gap: 0.5rem;
+}
+</style>

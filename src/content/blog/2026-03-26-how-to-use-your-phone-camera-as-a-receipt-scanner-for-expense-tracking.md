@@ -1,8 +1,9 @@
 ---
 title: "How to Use Your Phone Camera as a Receipt Scanner for Expense Tracking"
+seoTitle: "Phone Receipt Scanner: Track Expenses With Your Camera"
 description: "Turn your smartphone into a receipt scanner using free apps. Capture, organize, and export receipts for expenses in minutes."
 pubDate: "2026-03-26T12:00:59.842Z"
-category: "Business"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200"
   alt: "Person holding a smartphone over a paper receipt on a desk"
@@ -26,10 +27,10 @@ howToSteps:
   - "Place the receipt flat on a dark-colored surface in a well-lit area, then open the app and select Document or Receipt scan mode."
   - "Hold your phone directly above the receipt until the app auto-detects the edges, then tap the shutter button to capture the scan."
   - "Apply the auto-enhance or black-and-white filter to improve legibility, then save or export the scan as a PDF or JPEG to your cloud storage or expense app."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Use Your Phone Camera as a Receipt Scanner for Expense Tracking
-
 Managing receipts used to mean stuffing paper slips into envelopes, shoeboxes, or wallet pockets — only to dig through them in a panic at tax time. Today, your smartphone can replace that entire chaotic system. With the right approach, you can capture, organize, and export receipts in seconds, keeping your expense records clean and audit-ready all year long.
 
 Whether you are a freelancer tracking business expenses, a small business owner managing employee reimbursements, or simply someone who wants to stay on top of personal budgets, using your phone as a document scanner is one of the most practical habits you can build. The best part? You likely already have everything you need in your pocket.
@@ -207,10 +208,3 @@ Using your phone as a receipt scanner is one of the simplest, highest-impact hab
 
 Start with one app — Microsoft Lens or Google Drive are great zero-friction starting points — and build the habit before worrying about advanced integrations. Once scanning feels automatic, you can layer in expense report exports, accounting software connections, and category-based folder structures. By the time tax season arrives, you will have a complete, searchable, organized archive of every expense — and that shoebox will finally be retired for good.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Accounting Software for Freelancers](/blog/best-accounting-software-freelancers/)
-- [How to Create an Expense Report Template in Google Sheets](/blog/expense-report-template-google-sheets/)
-- [Top Free Tools for Small Business Bookkeeping](/blog/free-small-business-bookkeeping-tools/)

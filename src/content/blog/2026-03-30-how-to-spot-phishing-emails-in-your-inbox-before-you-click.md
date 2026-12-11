@@ -2,7 +2,7 @@
 title: "How to Spot Phishing Emails in Your Inbox Before You Click"
 description: "Learn the exact warning signs that reveal phishing emails before you click a single link — protect your accounts and data today."
 pubDate: "2026-03-30T10:45:06.516Z"
-category: "Online"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200"
   alt: "Person looking suspiciously at a laptop screen showing an email inbox"
@@ -28,8 +28,6 @@ howToSteps:
   - "Inspect attachments carefully — never open unexpected files ending in .exe, .zip, .docm, or .xlsm, and verify with the sender through a separate communication channel before opening anything suspicious."
 draft: false
 ---
-# How to Spot Phishing Emails in Your Inbox Before You Click
-
 Phishing emails are one of the oldest tricks in the cybercriminal playbook — and they're still working. Every day, millions of people receive carefully crafted messages designed to look like they come from banks, tech companies, government agencies, or even coworkers. The goal is always the same: get you to click a link, hand over credentials, or download something dangerous.
 
 The good news is that phishing emails almost always leave clues. Once you know what to look for, you can catch the vast majority of these attacks before they do any damage. This guide walks you through every major warning sign, practical verification steps, and the habits that keep your accounts and personal data safe.
@@ -202,10 +200,3 @@ Phishing emails succeed when they catch you off guard. The moment you slow down,
 
 Build these habits now: verify senders, inspect links, enable MFA on your accounts, and always go directly to official websites when something feels off. Cybersecurity isn't just about software and firewalls — it's about the choices you make in your inbox every single day.
 
----
-
-## Internal Links
-
-- [How to Create Strong Passwords You Can Actually Remember](/blog/how-to-create-strong-passwords/)
-- [What Is Two-Factor Authentication and Why You Need It](/blog/what-is-two-factor-authentication/)
-- [How to Secure Your Email Account in 10 Minutes](/blog/how-to-secure-your-email-account/)

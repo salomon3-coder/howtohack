@@ -1,8 +1,9 @@
 ---
 title: "How to Deep Clean a Mechanical Keyboard Without Damaging the Switches"
+seoTitle: "Deep Clean a Mechanical Keyboard Without Damaging Switches"
 description: "Step-by-step guide to safely disassemble, soak keycaps, and clean mechanical keyboard switches without voiding performance."
 pubDate: "2026-03-30T10:42:27.786Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=1200"
   alt: "Mechanical keyboard with keycaps removed on a wooden desk"
@@ -28,8 +29,6 @@ howToSteps:
   - "Dampen a cotton swab with 90%+ isopropyl alcohol and gently clean around each switch housing, the plate, and the case interior, then allow everything to dry fully before reassembling."
 draft: false
 ---
-# How to Deep Clean a Mechanical Keyboard Without Damaging the Switches
-
 If you use a mechanical keyboard daily, chances are it has accumulated more dust, crumbs, and skin oils than you would care to admit. Over time, this buildup does not just look unpleasant — it can affect the feel of your keystrokes, cause keys to stick, and even shorten the lifespan of your switches. A thorough deep clean is one of the best things you can do to restore that satisfying tactile response and keep your board performing like new.
 
 The good news is that cleaning a mechanical keyboard is entirely doable at home, even if you have never taken one apart before. The process requires a bit of patience, a few inexpensive tools, and a clear understanding of what you can and cannot safely expose to water or cleaning solutions. Follow the steps in this guide and you will be able to clean your keyboard confidently without risking damage to the switches or voiding the performance of your board.
@@ -178,10 +177,3 @@ After rinsing, shake off excess water and lay keycaps on a dry towel in a single
 
 Deep cleaning a mechanical keyboard is a straightforward process when you approach it methodically and respect the boundaries of what should and should not get wet. The key principles are simple: soak the keycaps, use compressed air and isopropyl alcohol for the board itself, never submerge electronics, and always allow everything to dry completely before reassembling. Done right, a deep clean can make an older keyboard feel almost brand new and extend its useful life by years. Building a regular light-cleaning habit between deep cleans will make the whole process faster and easier every time.
 
----
-
-## Internal Links
-
-- [How to Choose the Right Mechanical Keyboard Switches for Your Typing Style](/blog/mechanical-keyboard-switch-guide/)
-- [Best Desk Setup Accessories to Keep Your Workspace Clean and Organized](/blog/desk-setup-accessories/)
-- [How to Lubricate Mechanical Keyboard Switches for a Smoother Feel](/blog/how-to-lube-keyboard-switches/)

@@ -1,8 +1,9 @@
 ---
 title: "How to Silence a Squeaky Door Hinge Using Household Oils Without Drips or Stains"
+seoTitle: "Squeaky Door Hinge: Fix It With Olive Oil (No Drips)"
 description: "Stop door hinge squeaks fast using common household oils. Learn mess-free application tricks that keep floors and paint spotless."
 pubDate: "2026-03-25T11:35:10.587Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
   alt: "Close-up of a brass door hinge on a white interior door"
@@ -31,10 +32,10 @@ howToSteps:
   - "Tap the hinge pin upward from the bottom using a flathead screwdriver and hammer until it is halfway out, giving you access to the pin shaft without fully removing it."
   - "Coat the exposed portion of the hinge pin thoroughly with petroleum jelly using a cotton swab, then tap the pin back down into place."
   - "Open and close the door several times to work the lubricant into all moving parts of the hinge, then wipe away any excess lubricant with a clean dry cloth."
+author: "HowToHack Editorial Team"
+authorBio: "Practical guide writer covering home, tech, and productivity topics at HowToHack."
 draft: false
 ---
-# How to Silence a Squeaky Door Hinge Using Household Oils Without Drips or Stains
-
 Few household annoyances are as persistent as a squeaky door hinge. Whether it wakes you up at night, interrupts a sleeping baby, or simply grinds on your nerves every single time you walk through a doorway, that high-pitched squeak demands attention. The good news is that you almost certainly already own everything you need to fix it.
 
 Most people assume silencing a squeaky hinge requires a trip to the hardware store or a can of WD-40 that inevitably leaves an oily mess on the floor. In reality, several common household oils work just as well — sometimes better — and with the right application technique, you can get the job done without a single drip, stain, or greasy footprint. This guide walks you through every step, from diagnosing the squeak to applying your chosen lubricant cleanly and effectively.
@@ -176,10 +177,3 @@ Silencing a squeaky door hinge is one of the simplest home maintenance tasks you
 
 Once you have done it once, the process becomes second nature. Add it to your annual home maintenance checklist, and you may never be woken up by a creaking door again.
 
----
-
-## Internal Links
-
-- [How to Fix a Sticking Door Without Removing It](/blog/fix-sticking-door/)
-- [10 Home Maintenance Tasks You Can Do in Under 10 Minutes](/blog/quick-home-maintenance-tasks/)
-- [Best Lubricants to Keep Around the House for Everyday Repairs](/blog/household-lubricants-guide/)

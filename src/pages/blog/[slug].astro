@@ -1,6 +1,9 @@
 ---
 import { getCollection, render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
+import { getAuthor, authorSchema } from "../../data/authors";
+import { categoryPath } from "../../data/categories";
+import { localHero, localOgImage } from "../../data/heroImages";
 
 export async function getStaticPaths() {
 	const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -15,13 +18,63 @@ const postSlug = (post.slug ?? post.id).replace(/\.md$/, "");
 const { Content, headings } = await render(post);
 const postUrl = new URL(`/blog/${postSlug}/`, Astro.site ?? Astro.url.origin).toString();
 const imageUrl = post.data.image?.url;
+
+const unsplashSized = (url: string, w: number) => {
+	const u = new URL(url);
+	u.searchParams.set("w", String(w));
+	u.searchParams.set("auto", "format");
+	u.searchParams.set("q", "70");
+	return u.toString();
+};
+const isUnsplash = imageUrl?.includes("images.unsplash.com") ?? false;
+// Prefer the self-hosted copy (scripts/fetch-hero-images.mjs); fall back to Unsplash sizing.
+const localImg = await localHero(postSlug, [480, 800, 1200]);
+const heroSrc = localImg?.src ?? (imageUrl && isUnsplash ? unsplashSized(imageUrl, 1200) : imageUrl);
+const heroSrcset = localImg?.srcset ?? (imageUrl && isUnsplash
+	? [480, 800, 1200].map((w) => `${unsplashSized(imageUrl, w)} ${w}w`).join(", ")
+	: undefined);
 const readingMinutes = Math.max(1, Math.ceil((post.body ?? "").trim().split(/\s+/).filter(Boolean).length / 220));
 const formattedDate = new Intl.DateTimeFormat("en-US", {
 	day: "2-digit",
 	month: "short",
 	year: "numeric",
 }).format(post.data.pubDate);
+const updatedDate = post.data.updatedDate
+	? new Intl.DateTimeFormat("en-US", { day: "2-digit", month: "short", year: "numeric" }).format(post.data.updatedDate)
+	: null;
 
+const author = getAuthor(post.data.author);
+const authorName = author.name;
+const authorBio = post.data.authorBio ?? author.bio;
+const authorPath = `/author/${author.slug}/`;
+
+// 1200x630 crop for social cards
+const localOg = await localOgImage(postSlug);
+const ogImage = localOg ? new URL(localOg, Astro.site ?? Astro.url.origin).toString() : imageUrl && isUnsplash
+	? (() => { const u = new URL(imageUrl); u.searchParams.set("w", "1200"); u.searchParams.set("h", "630"); u.searchParams.set("fit", "crop"); return u.toString(); })()
+	: imageUrl;
+
+// Related guides: same-category posts that follow this one (circularly, by date) so every post
+// receives inbound links; then fill from other categories by tag overlap.
+const slugOf = (p: { slug?: string; id: string }) => (p.slug ?? p.id).replace(/\.md$/, "");
+const allPosts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
+	(a, b) => a.data.pubDate.getTime() - b.data.pubDate.getTime() || slugOf(a).localeCompare(slugOf(b)),
+);
+const sameCat = allPosts.filter((p) => p.data.category === post.data.category);
+const myIndex = sameCat.findIndex((p) => slugOf(p) === postSlug);
+const related = Array.from({ length: Math.min(4, sameCat.length - 1) }, (_, k) => sameCat[(myIndex + k + 1) % sameCat.length]);
+if (related.length < 4) {
+	const currentTags = new Set(post.data.tags);
+	const fill = allPosts
+		.filter((p) => p.data.category !== post.data.category)
+		.map((p) => ({ p, overlap: p.data.tags.filter((t) => currentTags.has(t)).length }))
+		.sort((a, b) => b.overlap - a.overlap)
+		.slice(0, 4 - related.length)
+		.map((x) => x.p);
+	related.push(...fill);
+}
+
+// Article structured data (HowTo removed — no longer shown as rich result)
 const articleSchema = {
 	"@context": "https://schema.org",
 	"@type": "Article",
@@ -30,9 +83,17 @@ const articleSchema = {
 	datePublished: post.data.pubDate.toISOString(),
 	dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
 	mainEntityOfPage: postUrl,
-	image: imageUrl ? [imageUrl] : undefined,
-	author: { "@type": "Organization", name: "HowToHack" },
-	publisher: { "@type": "Organization", name: "HowToHack" },
+	image: ogImage ? [ogImage] : undefined,
+	author: authorSchema(author),
+	publisher: {
+		"@type": "Organization",
+		name: "HowToHack",
+		url: "https://howtohack.net",
+		logo: {
+			"@type": "ImageObject",
+			url: "https://howtohack.net/brand/logo-mark.svg",
+		},
+	},
 };
 
 const faqSchema =
@@ -51,24 +112,21 @@ const faqSchema =
 			}
 		: null;
 
-const howToSchema =
-	post.data.howToSteps.length > 0
-		? {
-				"@context": "https://schema.org",
-				"@type": "HowTo",
-				name: post.data.title,
-				description: post.data.description,
-				step: post.data.howToSteps.map((step) => ({
-					"@type": "HowToStep",
-					text: step,
-				})),
-			}
-		: null;
+const catHref = categoryPath(post.data.category);
+const breadcrumbSchema = {
+	"@context": "https://schema.org",
+	"@type": "BreadcrumbList",
+	itemListElement: [
+		{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
+		{ "@type": "ListItem", position: 2, name: post.data.category, item: `https://howtohack.net${catHref}` },
+		{ "@type": "ListItem", position: 3, name: post.data.seoTitle ?? post.data.title, item: postUrl },
+	],
+};
 
-const schema = [articleSchema, faqSchema, howToSchema].filter(Boolean);
+const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 ---
 
-<Layout title={post.data.title} description={post.data.description} schema={schema}>
+<Layout title={post.data.title} seoTitle={post.data.seoTitle} description={post.data.description} schema={schema} image={ogImage} type="article" publishedTime={post.data.pubDate} modifiedTime={post.data.updatedDate}>
 	<main>
 		<div class="post-layout">
 			{
@@ -82,18 +140,37 @@ const schema = [articleSchema, faqSchema, howToSchema].filter(Boolean);
 				)
 			}
 			<article class="post">
-				<p><a href="/blog/">Back to blog</a></p>
+				<nav class="breadcrumb" aria-label="Breadcrumb">
+					<a href="/">Home</a> › <a href={catHref}>{post.data.category}</a> › <span aria-current="page">{post.data.seoTitle ?? post.data.title}</span>
+				</nav>
 				<p class="meta-line">
-					<span class="badge">{post.data.category}</span>
-					<span>{formattedDate}</span>
+					<a class="badge" href={catHref}>{post.data.category}</a>
+					<time datetime={post.data.pubDate.toISOString()}>{formattedDate}</time>
+					{updatedDate && <span class="meta-updated">· Updated <time datetime={post.data.updatedDate!.toISOString()}>{updatedDate}</time></span>}
 					<span>{readingMinutes} min read</span>
 				</p>
 				<h1>{post.data.title}</h1>
 				<p class="muted">{post.data.description}</p>
+				<div class="author-byline">
+					<span class="author-byline__label">By</span>
+					<a class="author-byline__name" href={authorPath} rel="author">{authorName}</a>
+					<span class="author-byline__sep">·</span>
+					<span class="author-byline__bio">{authorBio}</span>
+				</div>
 				{
 					post.data.image && (
-						<figure>
-							<img src={post.data.image.url} alt={post.data.image.alt} loading="lazy" />
+						<figure class="hero-figure">
+							<img
+								src={heroSrc}
+								srcset={heroSrcset}
+								sizes="(max-width: 900px) 100vw, 800px"
+								alt={post.data.image.alt}
+								width="1200"
+								height="675"
+								loading="eager"
+								fetchpriority="high"
+								decoding="async"
+							/>
 							<figcaption>
 								Image: {post.data.image.license ?? "Open license"}{" "}
 								{post.data.image.source && <a href={post.data.image.source}>source</a>}
@@ -104,6 +181,22 @@ const schema = [articleSchema, faqSchema, howToSchema].filter(Boolean);
 				<article>
 					<Content />
 				</article>
+				{related.length > 0 && (
+					<aside class="related-guides">
+						<h2>Related guides</h2>
+						<ul class="related-guides__list">
+							{related.map((p) => {
+								const rSlug = (p.slug ?? p.id).replace(/\.md$/, "");
+								return (
+									<li>
+										<a href={`/blog/${rSlug}/`}>{p.data.title}</a>
+										<p class="muted">{p.data.description}</p>
+									</li>
+								);
+							})}
+						</ul>
+					</aside>
+				)}
 			</article>
 		</div>
 	</main>

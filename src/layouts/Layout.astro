@@ -2,20 +2,45 @@
 import StructuredData from '../components/StructuredData.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import AdSenseLoader from '../components/AdSenseLoader.astro';
+import { CATEGORIES } from '../data/categories';
+import "@fontsource-variable/fraunces/wght.css";
+import "@fontsource-variable/fraunces/wght-italic.css";
+import "@fontsource-variable/source-sans-3/wght.css";
+import "@fontsource-variable/source-sans-3/wght-italic.css";
+import bodyFont from "@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url";
+import displayFont from "@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url";
 import "../styles/global.css";
 
 interface Props {
 	title?: string;
 	description?: string;
+	seoTitle?: string;
 	schema?: Record<string, unknown> | Array<Record<string, unknown>>;
+	image?: string;
+	type?: "website" | "article";
+	publishedTime?: Date;
+	modifiedTime?: Date;
+	noindex?: boolean;
 }
 
 const {
 	title = 'HowToHack | Ethical practical guides',
 	description = 'Practical guides to solve common home, business, and software problems the easy way.',
+	seoTitle,
 	schema,
+	image = 'https://howtohack.net/brand/og-default.png',
+	type = 'website',
+	publishedTime,
+	modifiedTime,
+	noindex = false,
 } = Astro.props;
+
+// seoTitle (≤60 chars, keyword-first) is used in <title> and OG/Twitter;
+// the full title is used in the H1 on article pages.
+const metaTitle = seoTitle ?? title;
+
 const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.site ?? Astro.url.origin).toString();
+
 ---
 
 <!doctype html>
@@ -23,18 +48,37 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
-			rel="stylesheet"
-		/>
+
+		<!-- Self-hosted fonts: preload the two latin files used above the fold -->
+		<link rel="preload" as="font" type="font/woff2" href={bodyFont} crossorigin />
+		<link rel="preload" as="font" type="font/woff2" href={displayFont} crossorigin />
+
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>{title}</title>
+		<title>{metaTitle}</title>
 		<meta name="description" content={description} />
-		<link rel="canonical" href={canonicalHref} />
+		{noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonicalHref} />}
+
+		<!-- Open Graph -->
+		<meta property="og:type" content={type} />
+		<meta property="og:site_name" content="HowToHack" />
+		<meta property="og:title" content={metaTitle} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonicalHref} />
+		<meta property="og:image" content={image} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:locale" content="en_US" />
+		{publishedTime && <meta property="article:published_time" content={publishedTime.toISOString()} />}
+		{(modifiedTime ?? publishedTime) && <meta property="article:modified_time" content={(modifiedTime ?? publishedTime)!.toISOString()} />}
+
+		<!-- Twitter Card -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content={metaTitle} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={image} />
+
 		<StructuredData data={schema} />
 		<GoogleAnalytics />
 		<AdSenseLoader />
@@ -68,6 +112,14 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				</nav>
 			</div>
 		</header>
+		<nav class="topic-nav" aria-label="Topics">
+			<div class="topic-nav__wrap">
+				{CATEGORIES.map((c) => {
+					const href = `/category/${c.slug}/`;
+					return <a class="topic-nav__link" href={href} aria-current={Astro.url.pathname === href ? "page" : undefined}>{c.name}</a>;
+				})}
+			</div>
+		</nav>
 		<div class="container">
 			<slot />
 		</div>
@@ -89,6 +141,9 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 					<a href="/terms/">Terms</a>
 					<a href="/editorial-policy/">Editorial Policy</a>
 				</nav>
+				<nav class="footer-nav footer-nav--topics" aria-label="Topics">
+					{CATEGORIES.map((c) => <a href={`/category/${c.slug}/`}>{c.name}</a>)}
+				</nav>
 				<p class="footer-copy muted">© {new Date().getFullYear()} HowToHack. Practical guides only.</p>
 			</div>
 		</footer>
@@ -97,7 +152,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 			const storageKey = "howtohack-theme";
 			const btn = document.getElementById("theme-toggle");
 			const label = btn?.querySelector(".theme-label");
-			const apply = (theme) => {
+			const apply = (theme: string) => {
 				root.dataset.theme = theme;
 				if (label) label.textContent = theme === "dark" ? "Light mode" : "Dark mode";
 			};

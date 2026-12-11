@@ -1,8 +1,9 @@
 ---
 title: "How to Back Up and Transfer Contacts from an Old Android Phone Before Switching Devices"
+seoTitle: "Transfer Android Contacts Before Switching Phones"
 description: "Step-by-step guide to safely back up and transfer all your Android contacts before switching to a new phone, using Google, SIM, and more."
 pubDate: "2026-03-27T10:12:34.602Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&q=80"
   alt: "Old Android smartphone lying next to a new smartphone on a wooden desk"
@@ -32,8 +33,6 @@ howToSteps:
   - "Step 4 — Verify contacts on the new phone: Sign in to the same Google account on your new device and confirm that all contacts appear correctly. Cross-check a few entries against your old phone to make sure nothing was missed before performing a factory reset."
 draft: false
 ---
-# How to Back Up and Transfer Contacts from an Old Android Phone Before Switching Devices
-
 Switching to a new Android phone is exciting, but the fear of losing years' worth of contacts can quickly dampen the experience. Whether you're upgrading to the latest flagship or simply replacing a broken device, making sure your contacts travel safely to your new phone is one of the most important steps in the transition process.
 
 The good news is that Android offers several reliable methods to back up and transfer contacts, ranging from fully automatic cloud sync to manual exports via SIM card or file transfer. You don't need to be a tech expert to get this right — you just need to know which method suits your situation best. This guide walks you through every major option, step by step, so you can switch devices with complete confidence.
@@ -60,7 +59,7 @@ Taking 10–15 minutes to properly back up your contacts before switching device
 
 ## Method 1: Back Up Contacts Using Your Google Account
 
-This is the most seamless method and works across virtually all Android devices.
+This is the most seamless method and works across virtually all [Android devices](/blog/2026-04-02-fix-bluetooth-pairing-failures-between-windows-11-and-android-devices/).
 
 ### Step 1: Make Sure Contacts Are Syncing to Google
 
@@ -222,10 +221,3 @@ If you're dealing with contacts scattered across your phone, SIM, and Google acc
 
 The key takeaway: **don't assume your contacts are backed up — verify it.** A quick check at contacts.google.com before you hand off your old phone is all it takes to switch devices with complete confidence.
 
----
-
-## Internal Links
-
-- [How to Transfer Photos and Videos from Android to a New Phone](/blog/transfer-photos-videos-android/)
-- [How to Back Up Your Entire Android Phone Before a Factory Reset](/blog/back-up-android-before-factory-reset/)
-- [Best Free Cloud Storage Apps for Android in 2024](/blog/best-free-cloud-storage-android/)

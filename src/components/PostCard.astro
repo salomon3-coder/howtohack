@@ -1,4 +1,6 @@
 ---
+import { localHero } from "../data/heroImages";
+
 interface Props {
 	href: string;
 	title: string;
@@ -26,7 +28,9 @@ const {
 	searchBlob,
 } = Astro.props;
 
-const hasImage = Boolean(imageUrl);
+const slug = href.match(/\/blog\/([^/]+)\/?$/)?.[1];
+const localImg = slug ? await localHero(slug, [400, 640, 800], 640 / 400) : null;
+const hasImage = Boolean(localImg || imageUrl);
 ---
 
 <article
@@ -37,7 +41,9 @@ const hasImage = Boolean(imageUrl);
 		{
 			hasImage ? (
 				<img
-					src={imageUrl}
+					src={localImg?.src ?? imageUrl}
+					srcset={localImg?.srcset}
+					sizes={localImg ? "(max-width: 640px) 100vw, 400px" : undefined}
 					alt={imageAlt || title}
 					width="640"
 					height="400"

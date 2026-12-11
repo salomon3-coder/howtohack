@@ -1,8 +1,9 @@
 ---
 title: "How to Pause and Schedule Windows Updates So They Never Interrupt Your Workday"
+seoTitle: "Pause and Schedule Windows Updates Around Your Workday"
 description: "Take control of Windows Update timing with these practical settings to stop surprise reboots and patches from killing your productivity."
 pubDate: "2026-03-29T10:00:30.504Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=1200&q=80"
   alt: "Person working focused at a desktop computer with multiple windows open"
@@ -28,8 +29,6 @@ howToSteps:
   - "On Windows 11 Pro or Enterprise, open Group Policy Editor (gpedit.msc), navigate to Computer Configuration > Administrative Templates > Windows Components > Windows Update, and set deferral periods for feature updates (up to 365 days) and quality updates (up to 30 days) to keep major changes from landing mid-project."
 draft: false
 ---
-# How to Pause and Schedule Windows Updates So They Never Interrupt Your Workday
-
 If you've ever been mid-presentation, deep in a coding session, or racing to meet a deadline when Windows decides it's the perfect moment to install updates and restart your machine, you know exactly how infuriating that experience can be. Microsoft's automatic update system is designed with good intentions — keeping your system secure and stable — but the default settings treat every moment of your day as equally expendable. They aren't.
 
 The good news is that Windows 10 and Windows 11 both offer a surprisingly robust set of tools to help you take back control of when updates happen. You don't need to be a system administrator or disable updates entirely (which would be a genuine security risk) to protect your workflow. With a few targeted settings changes, you can ensure that patches, feature updates, and mandatory reboots happen on your schedule — not Microsoft's.
@@ -134,7 +133,7 @@ After making changes, run `gpupdate /force` in Command Prompt to apply them imme
 
 ## Method 5: Metered Connection (Use With Caution)
 
-Marking your network connection as **metered** tells Windows to limit background data usage, which includes pausing automatic update downloads.
+Marking your network connection as **metered** tells Windows to limit background [data usage](/blog/2026-03-28-how-to-cut-android-mobile-data-usage-without-disabling-apps-you-actually-use/), which includes pausing automatic update downloads.
 
 1. Go to **Settings → Network & Internet → Wi-Fi** (or Ethernet).
 2. Click your connection name → **Properties**.
@@ -198,10 +197,3 @@ Windows updates don't have to be the productivity-killing surprise they're infam
 
 The key mindset shift is moving from reactive (scrambling when the update notification pops up) to proactive (deciding in advance when updates are allowed to happen). It takes about 15 minutes to configure these settings properly, and the payoff is weeks and months of uninterrupted focus time. That's a trade worth making.
 
----
-
-## Internal Links
-
-- [How to Speed Up a Slow Windows PC Without Reinstalling Windows](/blog/speed-up-slow-windows-pc/)
-- [The Best Free Tools to Monitor Your PC's Performance in Real Time](/blog/free-pc-performance-monitoring-tools/)
-- [How to Create a System Restore Point Before Installing Major Updates](/blog/create-system-restore-point-windows/)

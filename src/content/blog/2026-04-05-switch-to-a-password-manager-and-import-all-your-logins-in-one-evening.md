@@ -1,8 +1,10 @@
 ---
 title: "Switch to a Password Manager and Import All Your Logins in One Evening"
+seoTitle: "How to Switch to a Password Manager (Import All Logins)"
 description: "Stop reusing weak passwords. Pick the right password manager, export your browser logins, and finish migrating every account before bedtime."
 pubDate: "2026-04-05T10:02:17.783Z"
-category: "Software"
+updatedDate: "2026-12-11"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1200&q=80"
   alt: "Laptop screen showing a lock icon representing digital security and password management"
@@ -32,9 +34,7 @@ howToSteps:
   - "Enable two-factor authentication on your password manager account first, then work through your most critical accounts — email, banking, work tools — updating each to a unique generated password and turning on 2FA where available."
 draft: false
 ---
-# Switch to a Password Manager and Import All Your Logins in One Evening
-
-If you are still relying on your browser's built-in save-password feature or, worse, a sticky note on your monitor, you are one data breach away from a very bad week. Password managers solve this problem elegantly: they generate strong, unique passwords for every site, store them in an encrypted vault, and fill them in automatically so you never have to remember anything except one master password. The good news is that switching does not require a weekend project or a computer science degree.
+If you are still relying on your browser's built-in save-password feature or, worse, a sticky note on your monitor, you are one data breach away from a very bad week. Password managers solve this problem elegantly: they generate strong, [unique passwords](/blog/2026-03-21-how-to-improve-basic-online-account-security-a-beginner-s-guide/) for every site, store them in an encrypted vault, and fill them in automatically so you never have to remember anything except one master password. The good news is that switching does not require a weekend project or a computer science degree.
 
 This guide walks you through the entire process in a single evening — choosing the right tool, exporting your existing logins, importing them cleanly, and locking down your most important accounts with fresh, strong passwords. By the time you go to bed, your digital life will be measurably more secure.
 
@@ -181,6 +181,46 @@ After importing, you will likely find duplicate entries and logins for sites you
 
 ---
 
+## Switching From LastPass or 1Password Instead of a Browser
+
+If your passwords already live in another password manager, the process is the same idea: export, import, verify, then delete the export file. These are the exports that trip people up most often.
+
+### Export From LastPass
+
+#### Using the LastPass Web Vault
+
+1. Log in to your LastPass vault at lastpass.com.
+2. Click your email address in the top-right corner and select **Account Options**.
+3. Navigate to **Advanced** → **Export**.
+4. Enter your master password when prompted.
+5. LastPass will either open a new tab with plain-text CSV data or download a `.csv` file directly, depending on your browser.
+6. If it opens as a tab, select all the text, paste it into a plain text editor (Notepad on Windows, TextEdit in plain-text mode on Mac), and save it as `lastpass_export.csv`.
+
+#### Important Warning
+
+The exported file is **completely unencrypted**. Every username, password, and URL is readable as plain text. Keep this file only as long as it takes to complete the import — ideally less than 30 minutes.
+
+### Export From 1Password
+
+#### Using 1Password 7 or 1Password 8 (Desktop App)
+
+1. Open the 1Password desktop app and unlock your vault.
+2. Go to **File** → **Export** → **All Items** (or select a specific vault if you have multiple).
+3. Choose **1Password Interchange Format (.1pif)** for 1Password 7, or **CSV** for 1Password 8.
+4. Select a save location and confirm with your master password.
+
+#### A Note on 1PIF vs. CSV
+
+Bitwarden's import tool supports the 1PIF format natively, which preserves more metadata (notes, custom fields, card details) than a plain CSV export. If you are on 1Password 7, prefer the 1PIF option. If you are on 1Password 8 and only have CSV available, most login items will import correctly; custom fields may need manual cleanup afterward.
+
+### What May Not Import Perfectly
+
+- File attachments (these need to be re-uploaded manually)
+- TOTP seeds stored in 1Password (these need to be re-added manually or scanned from the original QR codes)
+- Highly customized item templates
+
+---
+
 ## Pro Tip
 
 **Use a passphrase as your master password, not a random string.** Something like `correct-horse-battery-staple` (four or more unrelated words separated by hyphens or spaces) is both highly secure and actually memorable. You need to be able to type your master password on a new device without looking it up, so memorability matters here. Write it down on paper and store it somewhere physically secure — not digitally — until you have it memorized.
@@ -213,14 +253,7 @@ Yes. All three managers recommended here have apps for iOS, Android, Windows, ma
 
 ## Conclusion
 
-Switching to a password manager is one of the highest-impact security improvements you can make, and it genuinely takes only one evening. Export your browser logins, pick a manager (Bitwarden is the best free starting point), import the CSV, install the extension and mobile app, enable two-factor authentication on the vault, and then systematically update your most critical passwords using the built-in generator. By tomorrow morning, you will have a stronger security posture than the vast majority of internet users — and you will never have to think up a password again.
+Switching to a password manager is one of the highest-impact security improvements you can make, and it genuinely takes only one evening. Export your browser logins, pick a manager (Bitwarden is the best free starting point), import the CSV, install the extension and mobile app, enable [two-factor authentication](/blog/2026-03-23-how-to-set-up-two-factor-authentication-backup-codes-before-you-get-locked-out/) on the vault, and then systematically update your most critical passwords using the built-in generator. By tomorrow morning, you will have a stronger security posture than the vast majority of internet users — and you will never have to think up a password again.
 
 The hardest part is starting. Everything after that is just clicking a few buttons.
 
----
-
-## Internal Links
-
-- [How to Set Up Two-Factor Authentication on Every Account](/blog/set-up-two-factor-authentication-every-account/)
-- [What to Do After a Data Breach: A Step-by-Step Recovery Guide](/blog/what-to-do-after-data-breach-recovery-guide/)
-- [How to Audit Your Online Accounts and Delete the Ones You No Longer Need](/blog/audit-and-delete-old-online-accounts/)
