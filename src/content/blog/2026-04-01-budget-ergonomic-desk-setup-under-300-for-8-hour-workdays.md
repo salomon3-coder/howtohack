@@ -30,8 +30,6 @@ howToSteps:
   - "Add a wrist-friendly keyboard and mouse combo, place a small wrist rest in front of the keyboard, and route cables cleanly to eliminate desk clutter that forces awkward reaching postures."
 draft: false
 ---
-# Budget Ergonomic Desk Setup Under $300 for 8-Hour Workdays
-
 Spending eight or more hours at a desk every day takes a real toll on your body — especially when your workspace wasn't designed with comfort in mind. Back pain, wrist strain, neck stiffness, and eye fatigue are all common complaints among remote workers, students, and office professionals who haven't invested in proper ergonomic equipment. The good news is that you don't need to spend thousands of dollars to build a workspace that actually supports your body.
 
 Many people assume that ergonomic furniture and accessories are luxury items reserved for corporate offices or high-budget home setups. That's simply not true. With a thoughtful approach and a budget of around $300, you can assemble a desk setup that dramatically reduces physical discomfort and helps you stay focused and productive throughout the entire workday. This guide walks you through every component you need, what to prioritize, and how to make smart trade-offs without sacrificing your health.
@@ -221,10 +219,3 @@ Building a budget ergonomic desk setup under $300 is entirely achievable, and th
 
 You don't need to buy everything at once. Start with the changes that address your most pressing discomfort, and build from there. Even a single well-chosen upgrade can make a meaningful difference in how you feel at the end of a long workday.
 
----
-
-## Internal Links
-
-- [How to Set Up a Home Office in a Small Space](/blog/home-office-small-space-setup/)
-- [Best Affordable Standing Desk Converters for Remote Workers](/blog/affordable-standing-desk-converters/)
-- [How to Reduce Eye Strain When Working from Home](/blog/reduce-eye-strain-home-office/)

@@ -32,8 +32,6 @@ howToSteps:
   - "Confirm all logins, secure notes, and identities transferred correctly, then permanently delete the exported file and cancel or delete your old password manager account."
 draft: false
 ---
-# Switch to Bitwarden Tonight: Export, Import, and Delete Your Old Passwords in 90 Minutes
-
 If you have been putting off switching password managers because it sounds like a weekend project, you are not alone. The mental image of manually re-entering hundreds of logins is enough to make anyone delay indefinitely. The good news is that modern password managers handle the heavy lifting through structured export and import files, and the whole migration can realistically be done in a single evening — often in under 90 minutes.
 
 This guide walks you through the entire process: why Bitwarden is a strong choice for most people, how to safely export your existing vault from LastPass or 1Password, how to import cleanly into Bitwarden, and how to verify everything worked before you delete your old account. No technical background is required, just a little patience and a free hour or two.
@@ -245,10 +243,3 @@ Migrating to Bitwarden is one of those tasks that feels intimidating until you a
 
 The single most important thing to remember: delete that export file the moment your import is confirmed. Everything else is just clicking through menus.
 
----
-
-## Internal Links
-
-- [How to Create a Strong Master Password You Will Actually Remember](/blog/strong-master-password-guide/)
-- [Setting Up Two-Factor Authentication on Every Account That Matters](/blog/two-factor-authentication-setup-guide/)
-- [Bitwarden vs. KeePass: Which Password Manager Is Right for You?](/blog/bitwarden-vs-keepass-comparison/)

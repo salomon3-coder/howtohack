@@ -32,8 +32,6 @@ howToSteps:
   - "Adjust your microphone technique and settings: position a cardioid mic 6–12 inches from your mouth, enable any built-in noise suppression in your video call app, and use headphones instead of speakers to prevent audio feedback loops."
 draft: false
 ---
-# Stop Echo Ruining Your Video Calls: DIY Acoustic Fixes for a Home Office
-
 If you have ever jumped on a video call only to hear your own voice bouncing back at you like a cave, you already know how distracting echo can be. It makes you sound unprofessional, exhausts your listeners, and can even cause the other person to miss important words. The good news is that you do not need to hire an acoustic engineer or spend thousands of dollars on soundproofing to fix the problem.
 
 Most home offices are echo-prone by design. Hard floors, bare walls, glass windows, and minimal furniture all reflect sound waves instead of absorbing them. Understanding why echo happens is the first step toward eliminating it, and once you do, the fixes are surprisingly simple, affordable, and even stylish.
@@ -208,10 +206,3 @@ Start with the free and low-cost options first: rearrange furniture, add soft fu
 
 Your colleagues will notice the difference — even if they cannot quite put their finger on why you suddenly sound so much better.
 
----
-
-## Internal Links
-
-- [How to Set Up the Perfect Home Office on a Budget](/blog/home-office-setup-on-a-budget/)
-- [Best Microphones for Working From Home in 2024](/blog/best-microphones-for-working-from-home/)
-- [How to Improve Your Video Call Background: Lighting and Setup Tips](/blog/video-call-background-lighting-tips/)

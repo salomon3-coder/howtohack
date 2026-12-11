@@ -32,8 +32,6 @@ howToSteps:
   - "Enable payment reminders in Wave under Settings > Invoice Customization, and follow up manually in PayPal by opening the sent invoice and clicking 'Send Reminder' a few days before the due date to reduce late payments."
 draft: false
 ---
-# How to Read Your Freelance Invoice Settings in PayPal and Wave to Get Paid Faster
-
 Getting paid on time is one of the most persistent challenges freelancers face. You deliver excellent work, send an invoice, and then wait — sometimes for weeks — wondering why the payment hasn't arrived. More often than not, the delay isn't about the client's willingness to pay. It's about unclear invoice settings, missing payment details, or a confusing layout that leaves clients unsure what to do next.
 
 Both PayPal and Wave are popular invoicing tools among freelancers, and both offer robust settings that, when properly configured, can dramatically reduce the time between sending an invoice and receiving payment. The problem is that most freelancers set up these tools once and never revisit the settings — leaving money-slowing gaps in their billing workflow.
@@ -243,10 +241,3 @@ Start by auditing your current invoice settings in whichever platform you use. C
 
 Freelancing is hard enough without chasing invoices. Let your invoice settings do that work for you.
 
----
-
-## Internal Links
-
-- [How to Set Up a Freelance Payment Policy That Protects Your Income](/blog/freelance-payment-policy/)
-- [Best Invoicing Tools for Freelancers: A Practical Comparison](/blog/best-invoicing-tools-freelancers/)
-- [How to Write a Professional Freelance Invoice From Scratch](/blog/how-to-write-freelance-invoice/)

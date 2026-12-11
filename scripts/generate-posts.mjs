@@ -922,7 +922,7 @@ async function ensureOutputDir() {
 function sanitizeBody(markdown, realSlugs) {
 	let body = markdown.trim();
 	body = body.replace(/^# .+\r?\n+/, "");
-	body = body.replace(/^# (.+)$/gm, "## $1");
+	body = body.split(/(```[\s\S]*?```)/).map((part, i) => (i % 2 ? part : part.replace(/^# (.+)$/gm, "## $1"))).join("");
 	body = body.replace(/\n(---\s*\n+)?##\s+(Internal Links|Related (Guides|Articles|Posts))\s*\n[\s\S]*?(?=\n## |$)/i, "\n");
 	body = body.replace(/\[([^\]]+)\]\(\/blog\/([^)/]+)\/?\)/g, (full, text, slug) => (realSlugs.has(slug) ? full : text));
 	return body.trim();

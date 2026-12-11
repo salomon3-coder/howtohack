@@ -32,8 +32,6 @@ howToSteps:
   - "Plug the power adapter into a switched outlet or connect it to a smart plug or dimmer switch, then test all sections for even lighting and use cable clips or adhesive cable channels to secure and hide the power wires along the cabinet frame."
 draft: false
 ---
-# How to Choose and Install LED Strip Lights Under Kitchen Cabinets Without an Electrician
-
 Under-cabinet lighting is one of those small upgrades that makes a surprisingly big difference in a kitchen. It brightens your countertops for food prep, adds a warm ambiance for evening cooking, and can even make your kitchen feel larger and more polished. The good news is that modern LED strip lights have made this project genuinely accessible to homeowners with no electrical background.
 
 This guide walks you through everything you need to know — from choosing the right LED strips for your kitchen to mounting them cleanly and connecting them to power — without hiring an electrician. Whether you're working with a tight budget or aiming for a high-end look, there's a setup here that will work for you.
@@ -200,10 +198,3 @@ Yes, but only if both the strip and the power supply are rated as dimmable. Use 
 
 Installing LED strip lights under your kitchen cabinets is one of the most rewarding DIY projects you can tackle in a weekend. The materials are affordable, the tools required are minimal, and the result — bright, even task lighting across your countertops — makes your kitchen genuinely more functional and more beautiful. By choosing strips with a high CRI, the right color temperature, and a proper power supply, and by taking the time to clean surfaces and use aluminum channels, you'll end up with a result that looks professional and lasts for years. No electrician required.
 
----
-
-## Internal Links
-
-- [How to Add a Dimmer Switch to Any Room Without Rewiring](/blog/add-dimmer-switch-without-rewiring/)
-- [Best Smart Plugs for Home Automation on a Budget](/blog/best-smart-plugs-home-automation/)
-- [Kitchen Lighting Ideas: Layering Ambient, Task, and Accent Light](/blog/kitchen-lighting-ideas-layering/)

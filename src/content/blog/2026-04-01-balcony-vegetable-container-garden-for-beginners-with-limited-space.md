@@ -28,8 +28,6 @@ howToSteps:
   - "Plant compact vegetable varieties such as 'Patio' tomatoes, 'Mini Bell' peppers, or cut-and-come-again lettuce, water thoroughly after planting, and set a daily watering and weekly fertilizing routine."
 draft: false
 ---
-# Balcony Vegetable Container Garden for Beginners With Limited Space
-
 Growing your own vegetables does not require a sprawling backyard or years of gardening experience. If you have a balcony — even a small one — you already have enough space to produce fresh tomatoes, crisp lettuce, fragrant herbs, and more. Container gardening has exploded in popularity precisely because it meets people where they are: in apartments, condos, and townhouses where outdoor space is measured in square feet rather than acres.
 
 The good news is that starting a balcony vegetable container garden is genuinely beginner-friendly. You do not need expensive equipment, a green thumb, or a lot of time. What you do need is a basic understanding of how containers, soil, sunlight, and water work together — and that is exactly what this guide covers. Whether your balcony faces south and bakes in afternoon sun or sits in partial shade most of the day, there is a productive setup waiting for you.
@@ -202,10 +200,3 @@ Starting a balcony vegetable container garden is one of the most accessible and 
 
 Begin small and focused. Choose two or three crops you actually enjoy eating, invest in decent containers and potting mix, and give your plants consistent water and occasional feeding. The learning curve is gentle, the rewards are immediate, and the satisfaction of eating something you grew yourself, even on a tiny urban balcony, is genuinely hard to match. Once you experience your first homegrown tomato or a handful of fresh basil snipped from your own pot, expanding your container garden in subsequent seasons will feel like the most natural next step.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Potting Mix for Vegetables](/blog/best-potting-mix-for-vegetables/)
-- [Beginner's Guide to Growing Herbs Indoors and Outdoors](/blog/beginners-guide-growing-herbs/)
-- [Small Space Gardening Ideas for Apartments and Patios](/blog/small-space-gardening-ideas/)

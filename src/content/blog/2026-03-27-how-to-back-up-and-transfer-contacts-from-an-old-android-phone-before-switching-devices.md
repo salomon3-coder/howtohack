@@ -32,8 +32,6 @@ howToSteps:
   - "Step 4 — Verify contacts on the new phone: Sign in to the same Google account on your new device and confirm that all contacts appear correctly. Cross-check a few entries against your old phone to make sure nothing was missed before performing a factory reset."
 draft: false
 ---
-# How to Back Up and Transfer Contacts from an Old Android Phone Before Switching Devices
-
 Switching to a new Android phone is exciting, but the fear of losing years' worth of contacts can quickly dampen the experience. Whether you're upgrading to the latest flagship or simply replacing a broken device, making sure your contacts travel safely to your new phone is one of the most important steps in the transition process.
 
 The good news is that Android offers several reliable methods to back up and transfer contacts, ranging from fully automatic cloud sync to manual exports via SIM card or file transfer. You don't need to be a tech expert to get this right — you just need to know which method suits your situation best. This guide walks you through every major option, step by step, so you can switch devices with complete confidence.
@@ -222,10 +220,3 @@ If you're dealing with contacts scattered across your phone, SIM, and Google acc
 
 The key takeaway: **don't assume your contacts are backed up — verify it.** A quick check at contacts.google.com before you hand off your old phone is all it takes to switch devices with complete confidence.
 
----
-
-## Internal Links
-
-- [How to Transfer Photos and Videos from Android to a New Phone](/blog/transfer-photos-videos-android/)
-- [How to Back Up Your Entire Android Phone Before a Factory Reset](/blog/back-up-android-before-factory-reset/)
-- [Best Free Cloud Storage Apps for Android in 2024](/blog/best-free-cloud-storage-android/)

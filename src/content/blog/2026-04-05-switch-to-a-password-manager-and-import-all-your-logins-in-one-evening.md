@@ -32,8 +32,6 @@ howToSteps:
   - "Enable two-factor authentication on your password manager account first, then work through your most critical accounts — email, banking, work tools — updating each to a unique generated password and turning on 2FA where available."
 draft: false
 ---
-# Switch to a Password Manager and Import All Your Logins in One Evening
-
 If you are still relying on your browser's built-in save-password feature or, worse, a sticky note on your monitor, you are one data breach away from a very bad week. Password managers solve this problem elegantly: they generate strong, unique passwords for every site, store them in an encrypted vault, and fill them in automatically so you never have to remember anything except one master password. The good news is that switching does not require a weekend project or a computer science degree.
 
 This guide walks you through the entire process in a single evening — choosing the right tool, exporting your existing logins, importing them cleanly, and locking down your most important accounts with fresh, strong passwords. By the time you go to bed, your digital life will be measurably more secure.
@@ -217,10 +215,3 @@ Switching to a password manager is one of the highest-impact security improvemen
 
 The hardest part is starting. Everything after that is just clicking a few buttons.
 
----
-
-## Internal Links
-
-- [How to Set Up Two-Factor Authentication on Every Account](/blog/set-up-two-factor-authentication-every-account/)
-- [What to Do After a Data Breach: A Step-by-Step Recovery Guide](/blog/what-to-do-after-data-breach-recovery-guide/)
-- [How to Audit Your Online Accounts and Delete the Ones You No Longer Need](/blog/audit-and-delete-old-online-accounts/)

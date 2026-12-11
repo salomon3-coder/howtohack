@@ -30,8 +30,6 @@ howToSteps:
   - "Cut a panel of mass-loaded vinyl or a pre-made acoustic panel to the door's dimensions and secure it to the room-side face of the door using construction adhesive and finishing nails or a Z-clip hanging system, adding mass to block remaining mid and low-frequency noise."
 draft: false
 ---
-# How to Soundproof a Home Office Door Over a Weekend Using Foam Weatherstripping and Mass-Loaded Vinyl Panels
-
 Working from home sounds like a dream until the kids start arguing in the hallway, the dog decides to bark at the mailman, or your partner cranks up the television during your most important Zoom call of the week. Noise intrusion through interior doors is one of the most frustrating and underappreciated problems in any home office setup. The good news is that you do not need to hire a contractor or gut your walls to fix it.
 
 With a free weekend, a modest budget, and a few key materials, you can dramatically reduce the amount of sound traveling through your home office door. This guide walks you through everything from understanding why doors leak so much sound to installing weatherstripping, door sweeps, and DIY mass-loaded vinyl panels that actually make a measurable difference.
@@ -177,10 +175,3 @@ Soundproofing your home office door is one of the highest-return weekend project
 
 The entire project can be completed for well under $200, requires no specialized skills, and in many cases can be done without any permanent modifications to your home. Start with the weatherstripping and door sweep on Saturday morning, hang your MLV panel in the afternoon, and by Sunday evening you will have a home office door that actually does its job.
 
----
-
-## Internal Links
-
-- [How to Set Up a Productive Home Office on a Budget](/blog/home-office-setup-on-a-budget/)
-- [Best Acoustic Foam Panels for Small Rooms and Home Studios](/blog/best-acoustic-foam-panels-for-small-rooms/)
-- [How to Reduce Echo in a Home Office Without Expensive Treatment](/blog/reduce-echo-home-office/)

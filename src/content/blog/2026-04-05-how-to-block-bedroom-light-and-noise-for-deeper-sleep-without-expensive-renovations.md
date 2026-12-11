@@ -32,8 +32,6 @@ howToSteps:
   - "Reduce noise intrusion by placing a white noise machine or running a fan near the door, adding a thick area rug to absorb impact sound, and rearranging heavy furniture like bookshelves against walls shared with noisy neighbours or hallways."
 draft: false
 ---
-# How to Block Bedroom Light and Noise for Deeper Sleep Without Expensive Renovations
-
 Getting a good night's sleep is one of the most important things you can do for your health, mood, and productivity — yet millions of people lie awake because their bedroom is simply too bright or too loud. Street lights bleeding through thin curtains, a partner's phone screen glowing at 2 a.m., traffic rumbling outside, or a neighbor's TV seeping through the wall can all chip away at the deep, restorative sleep your body needs.
 
 The good news is that you do not need to gut your bedroom or hire a contractor to fix these problems. Most of the best solutions cost less than a dinner out and can be installed on a weekend afternoon. This guide walks you through practical, ethical, and renter-friendly methods to reduce light and noise in your bedroom so you can fall asleep faster and stay asleep longer.
@@ -192,10 +190,3 @@ Improving your sleep environment does not require a renovation budget or a contr
 
 Small, consistent improvements to your sleep environment compound over time. Better sleep means better focus, better mood, and better health — and it starts with making your bedroom as dark and quiet as it can reasonably be.
 
----
-
-## Internal Links
-
-- [How to Choose the Best Blackout Curtains for Any Window Size](/blog/best-blackout-curtains-guide/)
-- [Renter-Friendly Bedroom Upgrades That Require No Drilling](/blog/renter-friendly-bedroom-upgrades/)
-- [The Complete Guide to Building a Better Sleep Routine](/blog/better-sleep-routine-guide/)
