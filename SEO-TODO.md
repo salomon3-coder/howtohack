@@ -2,8 +2,8 @@
 
 ## Pending owner decisions
 
-### 1. Approve `seoTitle` proposals (45 titles over 60 chars)
-Edit if needed in `scripts/apply-seo-titles.mjs`, then run `node scripts/apply-seo-titles.mjs`.
+### 1. ~~Approve `seoTitle` proposals~~ DONE (applied 2026-12-10)
+All 45 are in the frontmatter. The generator now emits `seoTitle` for new posts.
 
 | Current title (chars) | Proposed seoTitle (chars) |
 |---|---|
@@ -65,7 +65,8 @@ possible". Either add a real human review/testing step or rewrite those claims t
 actual process (AI-drafted, human-edited, etc.). Google's scaled-content and site-reputation
 policies make this the largest trust risk on the site, bigger than any technical fix here.
 
-### 4. robots.txt — AI search bots (proposal only, not applied)
+### 4. robots.txt — AI search bots: APPLIED in `public/robots.txt`
+Still required: relax Cloudflare → Security → Bots → "Block AI bots" / "Managed robots.txt", otherwise Cloudflare keeps blocking them.
 The repo's `public/robots.txt` does **not** block AI bots, so the blocking you see in production
 comes from Cloudflare (Security → Bots → "Block AI bots" / "Managed robots.txt"). To allow AI
 *search* (citation) bots while still blocking *training* crawlers, change that setting to
@@ -97,11 +98,10 @@ Sitemap: https://howtohack.net/sitemap-index.xml
 ```
 
 ## Pending technical work
-- [ ] **2–3 contextual links inside each article body: PARTIAL.** 22 in-body links now exist (20 added
-      by `scripts/add-contextual-links.mjs`), but 40 of 57 articles still have none. The old 172 links
-      lived in the removed "Internal Links" sections. They weren't repaired; they were replaced by the
-      auto "Related guides" block. Add the rest by hand while improving each article. The block gives every
-      article ≥2 inbound links (most get 4), but hand-placed contextual links still need editorial judgment.
+- [ ] **2–3 contextual links inside each article body: PARTIAL.** 39 in-body links across 25 of 57
+      articles (`scripts/add-contextual-links.mjs` + `scripts/link-keywords.mjs`). The other 32 share no
+      natural anchor with another article; add links by hand when you revise them. Every article
+      already gets ≥2 inbound links from the auto "Related guides" block.
 - [ ] **Self-host hero images** (`src/assets` + `<Image>` from `astro:assets`). Today they're served
       from Unsplash with a responsive srcset and WebP/AVIF; self-hosting removes the extra origin.
 - [ ] **Self-host fonts** (`@fontsource/fraunces`, `@fontsource/source-sans-3`) to remove the
@@ -109,9 +109,7 @@ Sitemap: https://howtohack.net/sitemap-index.xml
 - [ ] **AdSense Auto ads** inject units dynamically, so their space can't be fully reserved. If CLS
       stays above 0.1, switch to manual `<ins class="adsbygoogle">` units inside `.ad-slot` containers
       (CSS already reserves 280px) or turn off in-page Auto ads.
-- [ ] **Category pages** `/category/<slug>/` with intro text, linked from the menu; then add the
-      category level to BreadcrumbList (currently Home › Blog › Article).
-- [ ] Delete `scripts/fix-internal-links.mjs` (one-time migration, already applied).
+- [x] Category pages: 5 categories at `/category/<slug>/`, linked from the topic menu; breadcrumb is Home › Category › Article.
 - [ ] Your local `main` was 10 commits behind `origin/main`. This branch is rebased onto `origin/main`
       (57 articles). Run `git pull` on `main` before future work.
 - [ ] Review uncommitted local work that this branch did NOT touch: `.github/workflows/daily-content.yml`
@@ -124,11 +122,13 @@ Sitemap: https://howtohack.net/sitemap-index.xml
       guide and the Raspberry Pi weather station: original data, your own photos, tested steps,
       materials + cost table, and a real `updatedDate`.
 - [ ] The "wget tutorial" query has no matching article. Write one only if it fits the cluster you choose.
-- [ ] Group articles into 4–5 real categories (current: Home 35, Software 16, Business 3, Online 3).
-      "Home" is too broad: split it (e.g. Repairs, Energy & Bills, Audio/Home Office, Garden & Outdoors).
+- [x] Articles grouped into 5 categories (Home & DIY 14, Save Money & Energy 8, Work From Home 13, Tech Fixes 16, Online Security 6).
 - [ ] Pause or slow the daily auto-generation (`.github/workflows/daily-content.yml`). Publish ~2
       articles/month in the cluster that already earns impressions (Raspberry Pi for the home).
-- [ ] Merge articles that are too short or duplicate each other, and add a 301 in `public/_redirects`.
+- [ ] Merge near-duplicates and add a 301 in `public/_redirects`. Candidates:
+      - "Switch to Bitwarden Tonight…" (04-03) vs "Switch to a Password Manager…" (04-05): same task
+      - "Stop Losing Files: Folder Structure…" (03-29) vs "Declutter Digital Files…" (04-04)
+      - "Stop Echo Ruining Your Video Calls" (04-02) vs "Stop Sounding Hollow on Video Calls" (03-23)
 
 ## Post-deploy checks (owner)
 - [ ] `curl -s -o /dev/null -w "%{http_code}" https://howtohack.net/nonexistent-xyz/` → `404`
