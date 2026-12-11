@@ -1,8 +1,9 @@
 ---
 title: "International Travel Electronics Checklist: Voltage, Adapters, and Data Safety"
+seoTitle: "Travel Electronics Checklist: Voltage, Adapters, Data Safety"
 description: "Protect your devices abroad with the right voltage converters, plug adapters, and data security habits before and during your trip."
 pubDate: "2026-04-01T10:21:49.473Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1553532434-5ab5b6b84993?w=1200&auto=format&fit=crop"
   alt: "Travel plug adapters and electronics laid out on a wooden surface"

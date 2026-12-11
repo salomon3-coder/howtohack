@@ -2,7 +2,7 @@
 title: "5-Day Dinner Meal Prep Under $40 for Busy Weeknights"
 description: "Prep five filling weeknight dinners for under $40 with this step-by-step budget meal plan that saves time and cuts food waste."
 pubDate: "2026-03-26T12:02:54.608Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1547592180-85f173990554?w=1200&auto=format&fit=crop"
   alt: "Colorful meal prep containers filled with vegetables, grains, and protein on a kitchen counter"

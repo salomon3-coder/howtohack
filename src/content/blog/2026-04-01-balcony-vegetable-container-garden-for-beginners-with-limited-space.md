@@ -1,8 +1,9 @@
 ---
 title: "Balcony Vegetable Container Garden for Beginners With Limited Space"
+seoTitle: "Balcony Vegetable Container Garden: A Beginner's Guide"
 description: "Learn how to grow tomatoes, herbs, and greens in containers on a small balcony with minimal tools and a tight budget."
 pubDate: "2026-04-01T10:18:55.532Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200"
   alt: "Colorful vegetable plants growing in containers on a sunny balcony"

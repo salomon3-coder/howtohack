@@ -2,7 +2,7 @@
 title: "How to Speed Up a Slow Windows Laptop: 10 Proven Fixes"
 description: "Is your Windows laptop running slow? Follow these 10 proven tips to boost performance, free up RAM, and make your PC feel like new again."
 pubDate: "2026-03-20T20:26:25.655Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200&auto=format&fit=crop"
   alt: "Person typing on a Windows laptop on a wooden desk"

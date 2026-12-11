@@ -2,7 +2,7 @@
 title: "How to Fix Common Printer Connection Problems"
 description: "Troubleshoot and fix the most common printer connection issues with these simple step-by-step solutions for USB and wireless printers."
 pubDate: "2026-03-20T20:09:46.481Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=1200"
   alt: "A modern white printer on a desk next to a laptop"

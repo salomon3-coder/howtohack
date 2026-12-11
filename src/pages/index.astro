@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import Layout from "../layouts/Layout.astro";
 import PostCard from "../components/PostCard.astro";
+import { CATEGORIES } from "../data/categories";
 
 const latestPosts = (await getCollection("blog", ({ data }) => !data.draft))
 	.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
@@ -44,12 +45,7 @@ const heroCollage = [
 	},
 ];
 
-const categories = [
-	{ label: "Home", blurb: "Repairs, savings, daily fixes", href: "/blog/" },
-	{ label: "Software", blurb: "Speed, tools, productivity", href: "/blog/" },
-	{ label: "Business", blurb: "Workflows & teamwork", href: "/blog/" },
-	{ label: "Online", blurb: "Security & accounts", href: "/blog/" },
-];
+const categories = CATEGORIES.map((c) => ({ label: c.name, blurb: c.description, href: `/category/${c.slug}/` }));
 
 // No on-site search exists, so no SearchAction is declared.
 const homeSchema = [

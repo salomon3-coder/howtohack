@@ -1,8 +1,9 @@
 ---
 title: "How to Use Google Calendar to Organize Your Work Week Like a Pro"
+seoTitle: "Google Calendar: Organize Your Work Week Like a Pro"
 description: "Master Google Calendar with pro tips to plan your work week, boost productivity, and never miss a deadline again."
 pubDate: "2026-03-21T10:02:36.248Z"
-category: "Software"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=1200"
   alt: "Person planning their week on a calendar at a desk"

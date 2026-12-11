@@ -1,8 +1,9 @@
 ---
 title: "How to Use Your Phone Camera as a Receipt Scanner for Expense Tracking"
+seoTitle: "Phone Receipt Scanner: Track Expenses With Your Camera"
 description: "Turn your smartphone into a receipt scanner using free apps. Capture, organize, and export receipts for expenses in minutes."
 pubDate: "2026-03-26T12:00:59.842Z"
-category: "Business"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200"
   alt: "Person holding a smartphone over a paper receipt on a desk"

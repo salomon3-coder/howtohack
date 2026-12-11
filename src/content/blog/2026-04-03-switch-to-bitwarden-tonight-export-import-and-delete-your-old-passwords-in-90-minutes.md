@@ -1,8 +1,9 @@
 ---
 title: "Switch to Bitwarden Tonight: Export, Import, and Delete Your Old Passwords in 90 Minutes"
+seoTitle: "Switch to Bitwarden: Export, Import and Delete Old Passwords"
 description: "Step-by-step guide to choosing Bitwarden, exporting from LastPass or 1Password, importing cleanly, and retiring your old vault in one evening."
 pubDate: "2026-04-03T10:09:31.498Z"
-category: "Software"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200&auto=format&fit=crop"
   alt: "Laptop on a desk with a padlock icon on screen representing password security"

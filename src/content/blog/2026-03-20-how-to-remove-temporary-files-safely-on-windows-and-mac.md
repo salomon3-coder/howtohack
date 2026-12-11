@@ -2,7 +2,7 @@
 title: "How to Remove Temporary Files Safely on Windows and Mac"
 description: "Learn how to safely delete temporary files on Windows and Mac to free up disk space, boost performance, and protect your privacy."
 pubDate: "2026-03-20T20:27:35.518Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200"
   alt: "Close-up of computer hardware and storage components representing system cleanup"

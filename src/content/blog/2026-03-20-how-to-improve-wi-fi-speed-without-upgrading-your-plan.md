@@ -2,7 +2,7 @@
 title: "How to Improve Wi-Fi Speed Without Upgrading Your Plan"
 description: "Boost your Wi-Fi speed for free with these practical tips — no plan upgrade needed. Optimize your router, settings, and home network today."
 pubDate: "2026-03-20T19:17:46.191Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=1200&auto=format&fit=crop"
   alt: "White Wi-Fi router on a wooden desk in a home office"

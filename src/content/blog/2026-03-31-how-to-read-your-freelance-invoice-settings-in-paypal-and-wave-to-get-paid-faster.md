@@ -1,8 +1,9 @@
 ---
 title: "How to Read Your Freelance Invoice Settings in PayPal and Wave to Get Paid Faster"
+seoTitle: "PayPal and Wave Invoice Settings to Get Paid Faster"
 description: "Learn to configure and understand invoice settings in PayPal and Wave so freelancers can reduce payment delays and get paid on time."
 pubDate: "2026-03-31T10:18:11.950Z"
-category: "Business"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&auto=format&fit=crop"
   alt: "Freelancer reviewing invoice on laptop with coffee on desk"

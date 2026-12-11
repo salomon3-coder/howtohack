@@ -2,7 +2,7 @@
 title: "Budget Ergonomic Desk Setup Under $300 for 8-Hour Workdays"
 description: "Build a pain-free, budget ergonomic desk setup under $300. Chair, monitor, keyboard tips to survive long workdays without back or wrist strain."
 pubDate: "2026-04-01T10:20:29.473Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200&auto=format&fit=crop"
   alt: "Clean home office desk setup with monitor, keyboard, and chair for productive workdays"

@@ -1,8 +1,9 @@
 ---
 title: "How to Pause and Schedule Windows Updates So They Never Interrupt Your Workday"
+seoTitle: "Pause and Schedule Windows Updates Around Your Workday"
 description: "Take control of Windows Update timing with these practical settings to stop surprise reboots and patches from killing your productivity."
 pubDate: "2026-03-29T10:00:30.504Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=1200&q=80"
   alt: "Person working focused at a desktop computer with multiple windows open"

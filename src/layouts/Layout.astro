@@ -2,6 +2,7 @@
 import StructuredData from '../components/StructuredData.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import AdSenseLoader from '../components/AdSenseLoader.astro';
+import { CATEGORIES } from '../data/categories';
 import "../styles/global.css";
 
 interface Props {
@@ -111,6 +112,14 @@ const FONTS_URL = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,w
 				</nav>
 			</div>
 		</header>
+		<nav class="topic-nav" aria-label="Topics">
+			<div class="topic-nav__wrap">
+				{CATEGORIES.map((c) => {
+					const href = `/category/${c.slug}/`;
+					return <a class="topic-nav__link" href={href} aria-current={Astro.url.pathname === href ? "page" : undefined}>{c.name}</a>;
+				})}
+			</div>
+		</nav>
 		<div class="container">
 			<slot />
 		</div>
@@ -131,6 +140,9 @@ const FONTS_URL = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,w
 					<a href="/privacy/">Privacy</a>
 					<a href="/terms/">Terms</a>
 					<a href="/editorial-policy/">Editorial Policy</a>
+				</nav>
+				<nav class="footer-nav footer-nav--topics" aria-label="Topics">
+					{CATEGORIES.map((c) => <a href={`/category/${c.slug}/`}>{c.name}</a>)}
 				</nav>
 				<p class="footer-copy muted">© {new Date().getFullYear()} HowToHack. Practical guides only.</p>
 			</div>

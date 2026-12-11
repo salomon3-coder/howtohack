@@ -1,8 +1,9 @@
 ---
 title: "Stop Sounding Hollow on Video Calls: Budget Mic Placement and Room Fixes Under $30"
+seoTitle: "Fix Hollow Audio on Video Calls: Mic & Room Fixes Under $30"
 description: "Fix hollow, echoey audio on video calls using cheap gear and simple room tweaks — no expensive studio equipment needed."
 pubDate: "2026-03-23T11:58:49.615Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1200&auto=format&fit=crop"
   alt: "Person speaking into a small USB microphone at a home desk during a video call"

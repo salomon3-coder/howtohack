@@ -1,8 +1,9 @@
 ---
 title: "How to Choose a Dash Cam and Hide the Wiring for a Clean Factory Look"
+seoTitle: "Dash Cam Install: How to Choose One and Hide the Wiring"
 description: "Pick the right dash cam for your needs and route the power cable neatly behind trim panels for a professional, wire-free finish."
 pubDate: "2026-03-23T11:57:20.411Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
   alt: "Car dashboard interior with steering wheel and windshield view"

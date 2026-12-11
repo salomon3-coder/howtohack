@@ -1,8 +1,9 @@
 ---
 title: "How to Cut Your Monthly Subscriptions Without Losing the Services You Actually Use"
+seoTitle: "Cut Monthly Subscriptions Without Losing What You Use"
 description: "Learn smart strategies to audit, negotiate, and trim subscription costs while keeping the services that truly matter to you."
 pubDate: "2026-03-21T10:01:12.164Z"
-category: "Home"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200"
   alt: "Person reviewing monthly budget and subscription bills on a laptop"

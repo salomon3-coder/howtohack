@@ -1,8 +1,9 @@
 ---
 title: "Stop Losing Files: A Folder Structure System That Actually Sticks"
+seoTitle: "Folder Structure System: Stop Losing Files for Good"
 description: "Build a simple, repeatable folder system to declutter digital files and find any document in under 30 seconds."
 pubDate: "2026-03-29T09:59:11.529Z"
-category: "Software"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200"
   alt: "Organized desk with laptop and neatly arranged folders representing digital file organization"

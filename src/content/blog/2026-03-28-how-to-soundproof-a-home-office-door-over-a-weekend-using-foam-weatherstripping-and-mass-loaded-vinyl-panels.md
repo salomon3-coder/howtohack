@@ -1,8 +1,9 @@
 ---
 title: "How to Soundproof a Home Office Door Over a Weekend Using Foam Weatherstripping and Mass-Loaded Vinyl Panels"
+seoTitle: "Soundproof a Home Office Door in a Weekend (Foam + MLV)"
 description: "Block noise from your home office door in one weekend using affordable weatherstripping, door sweeps, and DIY mass-loaded vinyl panel tricks."
 pubDate: "2026-03-28T09:56:54.061Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200"
   alt: "Wooden interior door in a home office with natural light"

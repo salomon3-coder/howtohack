@@ -479,6 +479,7 @@ function buildFrontmatter(post) {
 	const lines = [
 		"---",
 		`title: "${escapeYamlDoubleQuoted(safePost.title)}"`,
+		...(safePost.seoTitle ? [`seoTitle: "${escapeYamlDoubleQuoted(safePost.seoTitle)}"`] : []),
 		`description: "${escapeYamlDoubleQuoted(safePost.description)}"`,
 		`pubDate: "${new Date().toISOString()}"`,
 		`category: "${escapeYamlDoubleQuoted(safePost.category)}"`,
@@ -500,6 +501,9 @@ function buildFrontmatter(post) {
 	return lines.join("\n");
 }
 
+// Must match src/data/categories.ts (content schema rejects anything else).
+const CATEGORY_NAMES = ["Home & DIY", "Save Money & Energy", "Work From Home & Productivity", "Tech Fixes", "Online Security"];
+
 function normalizePost(raw) {
 	const post = raw ?? {};
 
@@ -513,10 +517,7 @@ function normalizePost(raw) {
 			? post.description.trim()
 			: "Step-by-step guide to solve everyday problems in a simple and ethical way.";
 
-	const category =
-		typeof post.category === "string" && post.category.trim() !== ""
-			? post.category.trim()
-			: "Software";
+	const category = CATEGORY_NAMES.includes(post.category?.trim?.()) ? post.category.trim() : "Tech Fixes";
 
 	const tags = Array.isArray(post.tags)
 		? post.tags.filter((item) => typeof item === "string" && item.trim() !== "")
@@ -546,7 +547,12 @@ function normalizePost(raw) {
 
 	const image = normalizeImage(post.image, title);
 
-	return { title, description, category, image, tags, faq, howToSteps, bodyMarkdown };
+	const seoTitle =
+		typeof post.seoTitle === "string" && post.seoTitle.trim() && post.seoTitle.trim().length <= 60
+			? post.seoTitle.trim()
+			: undefined;
+
+	return { title, seoTitle, description, category, image, tags, faq, howToSteps, bodyMarkdown };
 }
 
 /** Accept common alternate keys from models that omit bodyMarkdown. */
@@ -728,8 +734,9 @@ The title becomes the blog URL slug (lowercase, hyphenated). Make it specific an
 Return only valid JSON (no markdown fences) with this structure. Do NOT include bodyMarkdown.
 {
   "title": "string",
+  "seoTitle": "string (max 60 characters, main keyword first; shorter version of title for the <title> tag)",
   "description": "string (max 155 characters)",
-  "category": "Home|Business|Software|Online",
+  "category": "${CATEGORY_NAMES.join("|")}",
   "image": {
     "url": "string (direct link to a free non-AI stock photo)",
     "alt": "string",

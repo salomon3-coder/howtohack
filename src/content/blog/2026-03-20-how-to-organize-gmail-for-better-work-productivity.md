@@ -2,7 +2,7 @@
 title: "How to Organize Gmail for Better Work Productivity"
 description: "Learn how to organize Gmail with labels, filters, and inbox settings to boost your work productivity and manage emails efficiently."
 pubDate: "2026-03-20T20:28:49.456Z"
-category: "Software"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=1200"
   alt: "Person working on laptop managing emails at a clean desk"

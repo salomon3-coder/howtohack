@@ -1,8 +1,9 @@
 ---
 title: "Build a Raspberry Pi Home Weather Station and Log Sensor Data to a Spreadsheet"
+seoTitle: "Raspberry Pi Weather Station: Log Sensor Data to a Sheet"
 description: "Learn how to wire a DHT22 sensor to a Raspberry Pi, install the software, and automatically log temperature and humidity data to a CSV file."
 pubDate: "2026-04-04T10:01:30.081Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1504608524841-42584120d238?w=1200&auto=format&fit=crop"
   alt: "Stormy sky with dark clouds representing weather monitoring"

@@ -1,8 +1,9 @@
 ---
 title: "How to Reset and Reprogram a Garage Door Opener After Moving Into a New Home"
+seoTitle: "Reset and Reprogram a Garage Door Opener After Moving"
 description: "Learn how to safely reset and reprogram your garage door opener when moving into a new home to protect your family and property."
 pubDate: "2026-03-31T10:16:42.530Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
   alt: "White residential garage door on a suburban home"

@@ -1,0 +1,72 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import PostCard from "../../components/PostCard.astro";
+import { CATEGORIES, type Category } from "../../data/categories";
+
+export function getStaticPaths() {
+	return CATEGORIES.map((category) => ({ params: { slug: category.slug }, props: { category } }));
+}
+
+const { category } = Astro.props as { category: Category };
+const posts = (await getCollection("blog", ({ data }) => !data.draft && data.category === category.name)).sort(
+	(a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
+);
+const formatDate = (date: Date) =>
+	new Intl.DateTimeFormat("en-US", { day: "2-digit", month: "short", year: "numeric" }).format(date);
+const readMinutes = (body = "") => Math.max(1, Math.ceil(body.trim().split(/\s+/).filter(Boolean).length / 220));
+const pageUrl = `https://howtohack.net/category/${category.slug}/`;
+
+const schema = [
+	{
+		"@context": "https://schema.org",
+		"@type": "CollectionPage",
+		name: category.name,
+		description: category.description,
+		url: pageUrl,
+		mainEntity: {
+			"@type": "ItemList",
+			itemListElement: posts.map((p, i) => ({
+				"@type": "ListItem",
+				position: i + 1,
+				url: `https://howtohack.net/blog/${(p.slug ?? p.id).replace(/\.md$/, "")}/`,
+			})),
+		},
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "BreadcrumbList",
+		itemListElement: [
+			{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
+			{ "@type": "ListItem", position: 2, name: category.name, item: pageUrl },
+		],
+	},
+];
+---
+
+<Layout title={`${category.name} Guides | HowToHack`} description={category.description} schema={schema}>
+	<main>
+		<nav class="breadcrumb" aria-label="Breadcrumb">
+			<a href="/">Home</a> › <span aria-current="page">{category.name}</span>
+		</nav>
+		<header class="category-header">
+			<h1>{category.name}</h1>
+			<p class="category-intro">{category.intro}</p>
+			<p class="muted">{posts.length} guides</p>
+		</header>
+		<div class="blog-grid">
+			{posts.map((post) => (
+				<PostCard
+					href={`/blog/${(post.slug ?? post.id).replace(/\.md$/, "")}/`}
+					title={post.data.title}
+					description={post.data.description}
+					category={post.data.category}
+					dateLabel={formatDate(post.data.pubDate)}
+					readMinutes={readMinutes(post.body)}
+					imageUrl={post.data.image?.url}
+					imageAlt={post.data.image?.alt}
+				/>
+			))}
+		</div>
+	</main>
+</Layout>

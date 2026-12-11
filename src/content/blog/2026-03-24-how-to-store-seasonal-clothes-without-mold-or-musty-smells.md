@@ -2,7 +2,7 @@
 title: "How to Store Seasonal Clothes Without Mold or Musty Smells"
 description: "Keep stored sweaters, coats, and linens fresh all season with these proven methods to block mold, moisture, and odors."
 pubDate: "2026-03-24T11:57:10.188Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=80"
   alt: "Neatly folded seasonal clothes stored in a wooden drawer with lavender sachets"

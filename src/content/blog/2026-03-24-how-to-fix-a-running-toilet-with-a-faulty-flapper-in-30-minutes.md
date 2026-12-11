@@ -1,8 +1,9 @@
 ---
 title: "How to Fix a Running Toilet with a Faulty Flapper in 30 Minutes"
+seoTitle: "Fix a Running Toilet Flapper in 30 Minutes (DIY Guide)"
 description: "Stop a constantly running toilet by replacing a worn flapper valve. Save water and lower your bill with this step-by-step DIY repair guide."
 pubDate: "2026-03-24T11:59:45.774Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1200"
   alt: "White ceramic toilet in a clean bathroom"

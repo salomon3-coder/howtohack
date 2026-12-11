@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import { getAuthor, authorSchema } from "../../data/authors";
+import { categoryPath } from "../../data/categories";
 
 export async function getStaticPaths() {
 	const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -107,13 +108,14 @@ const faqSchema =
 			}
 		: null;
 
+const catHref = categoryPath(post.data.category);
 const breadcrumbSchema = {
 	"@context": "https://schema.org",
 	"@type": "BreadcrumbList",
 	itemListElement: [
 		{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
-		{ "@type": "ListItem", position: 2, name: "Blog", item: "https://howtohack.net/blog/" },
-		{ "@type": "ListItem", position: 3, name: post.data.title, item: postUrl },
+		{ "@type": "ListItem", position: 2, name: post.data.category, item: `https://howtohack.net${catHref}` },
+		{ "@type": "ListItem", position: 3, name: post.data.seoTitle ?? post.data.title, item: postUrl },
 	],
 };
 
@@ -135,10 +137,10 @@ const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 			}
 			<article class="post">
 				<nav class="breadcrumb" aria-label="Breadcrumb">
-					<a href="/">Home</a> › <a href="/blog/">Blog</a> › <span aria-current="page">{post.data.seoTitle ?? post.data.title}</span>
+					<a href="/">Home</a> › <a href={catHref}>{post.data.category}</a> › <span aria-current="page">{post.data.seoTitle ?? post.data.title}</span>
 				</nav>
 				<p class="meta-line">
-					<span class="badge">{post.data.category}</span>
+					<a class="badge" href={catHref}>{post.data.category}</a>
 					<time datetime={post.data.pubDate.toISOString()}>{formattedDate}</time>
 					{updatedDate && <span class="meta-updated">· Updated <time datetime={post.data.updatedDate!.toISOString()}>{updatedDate}</time></span>}
 					<span>{readingMinutes} min read</span>

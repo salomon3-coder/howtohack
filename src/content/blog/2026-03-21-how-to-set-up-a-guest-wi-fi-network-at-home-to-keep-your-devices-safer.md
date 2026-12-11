@@ -1,8 +1,9 @@
 ---
 title: "How to Set Up a Guest Wi-Fi Network at Home to Keep Your Devices Safer"
+seoTitle: "Guest Wi-Fi Network at Home: How to Set It Up Safely"
 description: "Learn how to create a guest Wi-Fi network at home to protect your main devices and improve your overall home network security."
 pubDate: "2026-03-21T09:59:54.831Z"
-category: "Home"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=1200"
   alt: "Wireless router on a desk in a home setting"

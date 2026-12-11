@@ -1,8 +1,9 @@
 ---
 title: "Switch to a Password Manager and Import All Your Logins in One Evening"
+seoTitle: "How to Switch to a Password Manager (Import All Logins)"
 description: "Stop reusing weak passwords. Pick the right password manager, export your browser logins, and finish migrating every account before bedtime."
 pubDate: "2026-04-05T10:02:17.783Z"
-category: "Software"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?auto=format&fit=crop&w=1200&q=80"
   alt: "Laptop screen showing a lock icon representing digital security and password management"

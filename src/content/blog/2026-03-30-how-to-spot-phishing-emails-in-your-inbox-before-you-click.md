@@ -2,7 +2,7 @@
 title: "How to Spot Phishing Emails in Your Inbox Before You Click"
 description: "Learn the exact warning signs that reveal phishing emails before you click a single link — protect your accounts and data today."
 pubDate: "2026-03-30T10:45:06.516Z"
-category: "Online"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200"
   alt: "Person looking suspiciously at a laptop screen showing an email inbox"

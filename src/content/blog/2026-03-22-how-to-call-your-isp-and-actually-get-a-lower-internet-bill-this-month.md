@@ -1,8 +1,9 @@
 ---
 title: "How to Call Your ISP and Actually Get a Lower Internet Bill This Month"
+seoTitle: "How to Negotiate a Lower Internet Bill With Your ISP"
 description: "Use these proven scripts and tactics to negotiate a cheaper internet rate with your provider without switching services."
 pubDate: "2026-03-22T10:02:51.902Z"
-category: "Home"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&auto=format&fit=crop"
   alt: "Person talking on phone while reviewing a bill at a desk"

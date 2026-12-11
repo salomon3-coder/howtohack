@@ -2,7 +2,7 @@
 title: "How to Run Focused Online Meetings That Actually End on Time"
 description: "Cut meeting bloat with proven techniques: structured agendas, role assignments, and async follow-ups that keep remote teams aligned."
 pubDate: "2026-03-22T10:04:15.961Z"
-category: "Business"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200"
   alt: "Team members participating in a video call on a laptop screen in a modern office"

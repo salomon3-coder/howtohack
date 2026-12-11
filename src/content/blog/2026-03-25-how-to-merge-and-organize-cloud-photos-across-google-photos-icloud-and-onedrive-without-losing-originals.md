@@ -1,8 +1,9 @@
 ---
 title: "How to Merge and Organize Cloud Photos Across Google Photos, iCloud, and OneDrive Without Losing Originals"
+seoTitle: "Merge Google Photos, iCloud & OneDrive Without Losing Files"
 description: "Stop juggling three photo libraries. Learn how to consolidate, deduplicate, and organize your cloud photos across Google, Apple, and Microsoft."
 pubDate: "2026-03-25T11:33:44.417Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=80"
   alt: "Colorful abstract digital cloud storage concept with overlapping circles"

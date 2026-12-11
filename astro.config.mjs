@@ -19,6 +19,16 @@ function loadPostDates() {
 }
 
 const postDates = loadPostDates();
+
+/** category slug -> newest lastmod among its posts (slugs mirror src/data/categories.ts). */
+const CATEGORY_SLUGS = { "Home & DIY": "home-diy", "Save Money & Energy": "save-money-energy", "Work From Home & Productivity": "work-from-home", "Tech Fixes": "tech-fixes", "Online Security": "online-security" };
+const categoryDates = new Map();
+for (const file of readdirSync(BLOG_DIR).filter((f) => f.endsWith(".md"))) {
+	const cat = readFileSync(new URL(file, BLOG_DIR), "utf8").match(/^category:\s*"?([^"\r\n]+)/m)?.[1];
+	const slug = CATEGORY_SLUGS[cat];
+	const d = postDates.get(file.replace(/\.md$/, ""));
+	if (slug && d && (!categoryDates.has(slug) || d > categoryDates.get(slug))) categoryDates.set(slug, d);
+}
 const latestPost = [...postDates.values()].sort().at(-1);
 
 // https://astro.build/config
@@ -39,6 +49,8 @@ export default defineConfig({
 				const slug = pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 				if (slug && postDates.has(slug)) {
 					item.lastmod = postDates.get(slug);
+				} else if (pathname.match(/^\/category\/([^/]+)\/?$/) && categoryDates.has(pathname.split("/")[2])) {
+					item.lastmod = categoryDates.get(pathname.split("/")[2]);
 				} else if ((pathname === '/' || pathname === '/blog/') && latestPost) {
 					item.lastmod = latestPost;
 				}

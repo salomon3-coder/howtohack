@@ -1,8 +1,9 @@
 ---
 title: "How to Clean and Maintain Your Robot Vacuum Every Month for a Longer Lifespan"
+seoTitle: "Robot Vacuum Maintenance: Monthly Cleaning for Longer Life"
 description: "Keep your robot vacuum running like new with this monthly cleaning and maintenance routine that extends motor life and suction power."
 pubDate: "2026-03-30T10:43:47.627Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=1200"
   alt: "Robot vacuum cleaner on a clean hardwood floor in a modern living room"

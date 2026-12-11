@@ -1,8 +1,9 @@
 ---
 title: "Fix Bluetooth Pairing Failures Between Windows 11 and Android Devices"
+seoTitle: "Fix Bluetooth Pairing Between Windows 11 and Android"
 description: "Step-by-step fixes for Bluetooth pairing errors between Windows 11 PCs and Android phones, covering driver resets, stack conflicts, and PIN mismatches."
 pubDate: "2026-04-02T10:14:23.945Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1608613304810-2d4dd52511a2?w=1200&auto=format&fit=crop"
   alt: "Smartphone and laptop placed side by side on a desk representing Bluetooth device pairing"

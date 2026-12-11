@@ -1,8 +1,9 @@
 ---
 title: "How to Declutter Digital Files and Find Any Document in Seconds"
+seoTitle: "Declutter Digital Files and Find Any Document in Seconds"
 description: "Stop wasting time hunting for files. Learn a simple folder system, naming rules, and search tricks to organize your digital documents fast."
 pubDate: "2026-04-04T09:58:37.821Z"
-category: "Software"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&auto=format&fit=crop"
   alt: "Person organizing files on a laptop at a clean desk"

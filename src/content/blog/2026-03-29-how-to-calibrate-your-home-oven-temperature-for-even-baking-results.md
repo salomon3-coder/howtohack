@@ -1,8 +1,9 @@
 ---
 title: "How to Calibrate Your Home Oven Temperature for Even Baking Results"
+seoTitle: "How to Calibrate Your Oven Temperature for Even Baking"
 description: "Fix hot spots and temperature drift in your home oven using a simple thermometer test and built-in calibration settings."
 pubDate: "2026-03-29T09:57:49.100Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200"
   alt: "Close-up of a home oven interior with baking trays inside"

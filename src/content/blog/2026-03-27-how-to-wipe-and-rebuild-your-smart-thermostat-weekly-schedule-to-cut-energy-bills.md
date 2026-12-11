@@ -1,8 +1,9 @@
 ---
 title: "How to Wipe and Rebuild Your Smart Thermostat Weekly Schedule to Cut Energy Bills"
+seoTitle: "Smart Thermostat Schedule: Rebuild It to Cut Energy Bills"
 description: "Learn how to reset your smart thermostat schedule from scratch and rebuild it strategically to reduce heating and cooling costs year-round."
 pubDate: "2026-03-27T10:11:15.406Z"
-category: "Home"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200"
   alt: "Smart thermostat mounted on a white wall showing temperature settings"

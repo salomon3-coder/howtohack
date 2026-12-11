@@ -1,8 +1,9 @@
 ---
 title: "How to Hack Your Home's Electricity Bill: Smart Ways to Reduce Household Energy Usage"
+seoTitle: "Lower Your Electricity Bill: Smart Ways to Cut Energy Use"
 description: "Discover practical hacks to cut your household electricity usage, lower your energy bill, and live more sustainably."
 pubDate: "2026-03-20T20:10:55.484Z"
-category: "Home"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
   alt: "Energy efficient light bulbs and electrical outlet in a modern home"

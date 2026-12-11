@@ -1,8 +1,9 @@
 ---
 title: "How to Clean and Recalibrate a Clogged Inkjet Print Head Without Buying a New Cartridge"
+seoTitle: "Clean a Clogged Inkjet Print Head Without a New Cartridge"
 description: "Fix blurry or streaky prints by manually cleaning and recalibrating your inkjet print head using household items — no new cartridge needed."
 pubDate: "2026-03-28T09:55:31.085Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=1200"
   alt: "Close-up of an inkjet printer printing a colorful document on a desk"

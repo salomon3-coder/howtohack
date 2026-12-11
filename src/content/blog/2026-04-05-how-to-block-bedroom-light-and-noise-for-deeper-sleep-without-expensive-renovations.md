@@ -1,8 +1,9 @@
 ---
 title: "How to Block Bedroom Light and Noise for Deeper Sleep Without Expensive Renovations"
+seoTitle: "Block Bedroom Light and Noise for Deeper Sleep"
 description: "Cut light leaks and noise in your bedroom using low-cost DIY fixes to fall asleep faster and wake up less often."
 pubDate: "2026-04-05T10:03:43.261Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80"
   alt: "Peaceful dark bedroom with blackout curtains and tidy bedside setup"

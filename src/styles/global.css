@@ -1309,3 +1309,72 @@ code {
 .ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
 	min-height: 0;
 }
+
+/* ----- Topic (category) navigation ----- */
+.topic-nav {
+	border-bottom: 1px solid var(--line);
+	background: var(--bg-elevated);
+}
+
+.topic-nav__wrap {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0.45rem 1.25rem;
+	display: flex;
+	gap: 1.25rem;
+	overflow-x: auto;
+	white-space: nowrap;
+	scrollbar-width: none;
+}
+
+.topic-nav__wrap::-webkit-scrollbar {
+	display: none;
+}
+
+.topic-nav__link {
+	font-size: 0.9rem;
+	font-weight: 600;
+	color: var(--muted);
+	padding: 0.25rem 0;
+}
+
+.topic-nav__link:hover,
+.topic-nav__link[aria-current="page"] {
+	color: var(--brand);
+}
+
+.topic-nav__link[aria-current="page"] {
+	text-decoration: underline;
+	text-underline-offset: 0.3em;
+}
+
+/* ----- Category pages ----- */
+.category-header {
+	margin: 1rem 0 2rem;
+	max-width: 70ch;
+}
+
+.category-header h1 {
+	font-family: var(--font-display);
+	margin: 0 0 0.75rem;
+}
+
+.category-intro {
+	font-size: 1.075rem;
+	margin: 0 0 0.5rem;
+}
+
+.category-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0 0 1rem;
+}
+
+.footer-nav--topics {
+	margin-top: 0.5rem;
+}
+
+a.badge {
+	text-decoration: none;
+}

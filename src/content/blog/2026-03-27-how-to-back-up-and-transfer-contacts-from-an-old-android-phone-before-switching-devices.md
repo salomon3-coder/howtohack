@@ -1,8 +1,9 @@
 ---
 title: "How to Back Up and Transfer Contacts from an Old Android Phone Before Switching Devices"
+seoTitle: "Transfer Android Contacts Before Switching Phones"
 description: "Step-by-step guide to safely back up and transfer all your Android contacts before switching to a new phone, using Google, SIM, and more."
 pubDate: "2026-03-27T10:12:34.602Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&q=80"
   alt: "Old Android smartphone lying next to a new smartphone on a wooden desk"

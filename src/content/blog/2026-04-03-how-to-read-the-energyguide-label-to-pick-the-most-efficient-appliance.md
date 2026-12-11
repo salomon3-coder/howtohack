@@ -1,8 +1,9 @@
 ---
 title: "How to Read the EnergyGuide Label to Pick the Most Efficient Appliance"
+seoTitle: "How to Read the EnergyGuide Label to Pick Appliances"
 description: "Learn to decode the EnergyGuide label step by step so you can compare appliances and cut your electricity bill confidently."
 pubDate: "2026-04-03T10:10:56.469Z"
-category: "Home"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&auto=format&fit=crop"
   alt: "Modern kitchen appliances including refrigerator and dishwasher in a bright home"

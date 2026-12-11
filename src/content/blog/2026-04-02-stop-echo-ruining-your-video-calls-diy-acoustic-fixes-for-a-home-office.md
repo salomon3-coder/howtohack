@@ -1,8 +1,9 @@
 ---
 title: "Stop Echo Ruining Your Video Calls: DIY Acoustic Fixes for a Home Office"
+seoTitle: "Fix Echo on Video Calls: DIY Home Office Acoustic Fixes"
 description: "Practical, low-cost ways to reduce echo and reverb in your home office so your voice sounds clear and professional on every video call."
 pubDate: "2026-04-02T10:15:58.315Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200&auto=format&fit=crop"
   alt: "Tidy home office desk setup with monitor, headset, and neutral walls"

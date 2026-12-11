@@ -1,8 +1,9 @@
 ---
 title: "How to Reseal and Waterproof Hiking Boot Seams Before a Wet-Weather Trip"
+seoTitle: "Reseal and Waterproof Hiking Boot Seams Before a Wet Trip"
 description: "Step-by-step guide to resealing and waterproofing hiking boot seams so your feet stay dry on rainy trails and stream crossings."
 pubDate: "2026-03-31T10:19:35.515Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1551632811-561732d1e306?w=1200"
   alt: "Close-up of worn hiking boots on a rocky trail"

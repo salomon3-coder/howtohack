@@ -1,8 +1,9 @@
 ---
 title: "How to Deep Clean a Mechanical Keyboard Without Damaging the Switches"
+seoTitle: "Deep Clean a Mechanical Keyboard Without Damaging Switches"
 description: "Step-by-step guide to safely disassemble, soak keycaps, and clean mechanical keyboard switches without voiding performance."
 pubDate: "2026-03-30T10:42:27.786Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=1200"
   alt: "Mechanical keyboard with keycaps removed on a wooden desk"

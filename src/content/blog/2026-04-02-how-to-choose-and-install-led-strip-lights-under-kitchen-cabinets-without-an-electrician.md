@@ -1,8 +1,9 @@
 ---
 title: "How to Choose and Install LED Strip Lights Under Kitchen Cabinets Without an Electrician"
+seoTitle: "Install Under-Cabinet LED Strip Lights (No Electrician)"
 description: "Pick the right LED strip lights and install them under kitchen cabinets yourself — no electrician needed. Step-by-step guide with wiring tips."
 pubDate: "2026-04-02T10:17:27.919Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200"
   alt: "Modern kitchen with under-cabinet LED strip lighting illuminating the countertop"

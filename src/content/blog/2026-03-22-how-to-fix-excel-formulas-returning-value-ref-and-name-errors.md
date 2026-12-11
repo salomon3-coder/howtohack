@@ -1,8 +1,9 @@
 ---
 title: "How to Fix Excel Formulas Returning #VALUE, #REF, and #NAME Errors"
+seoTitle: "Fix Excel #VALUE!, #REF! and #NAME? Formula Errors"
 description: "Learn how to diagnose and fix the most common Excel formula errors including #VALUE, #REF, #NAME, #DIV/0, and #NULL with step-by-step solutions."
 pubDate: "2026-03-22T10:01:30.947Z"
-category: "Software"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200"
   alt: "Person working on a spreadsheet on a laptop computer"

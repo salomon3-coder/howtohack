@@ -1,8 +1,9 @@
 ---
 title: "Budget Soundbar Placement Guide: Where to Put It for the Best TV Audio"
+seoTitle: "Soundbar Placement: Where to Put It for the Best TV Audio"
 description: "Discover exactly where to place a budget soundbar to maximize TV sound quality, with tips on height, distance, and room acoustics."
 pubDate: "2026-04-05T09:59:50.329Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200"
   alt: "Modern living room with a flat screen TV mounted on the wall above a soundbar on a media console"

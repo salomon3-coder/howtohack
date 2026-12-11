@@ -1,8 +1,9 @@
 ---
 title: "How to Cut Android Mobile Data Usage Without Disabling Apps You Actually Use"
+seoTitle: "Cut Android Mobile Data Usage Without Disabling Apps"
 description: "Slash your Android data bill by tweaking background sync, data saver modes, and per-app limits — without losing the apps you rely on."
 pubDate: "2026-03-28T09:58:08.803Z"
-category: "Software"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&auto=format&fit=crop"
   alt: "Person holding an Android smartphone displaying data usage statistics"

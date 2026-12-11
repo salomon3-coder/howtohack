@@ -2,7 +2,7 @@
 title: "How to Dry Wet Shoes and Boots Fast Without Heat Damage"
 description: "Speed up drying soaked shoes and boots after rain using safe, heat-free methods that protect glue, leather, and foam."
 pubDate: "2026-03-24T11:58:34.580Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200"
   alt: "Wet rain boots sitting on a wooden floor near a window"

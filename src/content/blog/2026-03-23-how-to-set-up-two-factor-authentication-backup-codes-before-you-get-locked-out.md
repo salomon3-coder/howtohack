@@ -1,8 +1,9 @@
 ---
 title: "How to Set Up Two-Factor Authentication Backup Codes Before You Get Locked Out"
+seoTitle: "2FA Backup Codes: Set Them Up Before You Get Locked Out"
 description: "Learn how to save 2FA backup codes, add recovery options, and avoid losing account access when your phone is lost or reset."
 pubDate: "2026-03-23T11:55:44.964Z"
-category: "Online"
+category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200"
   alt: "Smartphone displaying a lock screen with security authentication prompt"

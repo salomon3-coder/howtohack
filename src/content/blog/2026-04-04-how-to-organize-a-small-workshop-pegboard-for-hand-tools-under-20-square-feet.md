@@ -1,8 +1,9 @@
 ---
 title: "How to Organize a Small Workshop Pegboard for Hand Tools Under 20 Square Feet"
+seoTitle: "Small Workshop Pegboard: Organize Hand Tools in 20 Sq Ft"
 description: "Learn how to plan, mount, and arrange a pegboard for hand tools in a compact workshop with smart spacing and hook layouts."
 pubDate: "2026-04-04T10:00:05.164Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
   alt: "Organized workshop pegboard with hand tools hanging neatly on hooks"

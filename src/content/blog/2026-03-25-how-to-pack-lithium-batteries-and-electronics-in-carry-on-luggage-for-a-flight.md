@@ -1,8 +1,9 @@
 ---
 title: "How to Pack Lithium Batteries and Electronics in Carry-On Luggage for a Flight"
+seoTitle: "Lithium Batteries in Carry-On Luggage: How to Pack Them"
 description: "Keep your devices and batteries safe during air travel with these TSA-compliant packing tips that prevent damage, swelling, and short circuits."
 pubDate: "2026-03-25T11:36:32.281Z"
-category: "Home"
+category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200"
   alt: "Open travel bag with electronics and cables packed neatly inside"

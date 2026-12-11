@@ -1,8 +1,9 @@
 ---
 title: "How to Silence a Squeaky Door Hinge Using Household Oils Without Drips or Stains"
+seoTitle: "Squeaky Door Hinge: Fix It With Olive Oil (No Drips)"
 description: "Stop door hinge squeaks fast using common household oils. Learn mess-free application tricks that keep floors and paint spotless."
 pubDate: "2026-03-25T11:35:10.587Z"
-category: "Home"
+category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
   alt: "Close-up of a brass door hinge on a white interior door"

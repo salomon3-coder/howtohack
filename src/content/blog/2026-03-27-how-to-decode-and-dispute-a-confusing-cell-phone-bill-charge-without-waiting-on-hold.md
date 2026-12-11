@@ -1,8 +1,9 @@
 ---
 title: "How to Decode and Dispute a Confusing Cell Phone Bill Charge Without Waiting on Hold"
+seoTitle: "Dispute a Cell Phone Bill Charge Without Waiting on Hold"
 description: "Learn how to read your cell phone bill line by line, identify mystery charges, and file a dispute fast — no hour-long hold music required."
 pubDate: "2026-03-27T10:14:01.247Z"
-category: "Home"
+category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200"
   alt: "Person reviewing a paper bill next to a smartphone on a desk"

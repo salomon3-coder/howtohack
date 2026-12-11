@@ -1,8 +1,9 @@
 ---
 title: "Fix Laptop Posture Without a Desk Setup: 7 Adjustments That Actually Work"
+seoTitle: "Fix Laptop Posture Without a Desk: 7 Adjustments That Work"
 description: "Stop slouching on your laptop. These 7 practical posture fixes work whether you're on a couch, bed, or makeshift desk."
 pubDate: "2026-03-26T12:04:22.998Z"
-category: "Home"
+category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200"
   alt: "Person working on a laptop at a home desk with good posture"
