@@ -66,13 +66,9 @@ Still required on your side: Cloudflare → Security → Bots → relax "Block A
 robots.txt", otherwise Cloudflare keeps blocking the search bots the file now allows.
 
 ## Pending technical work
-- [ ] **2–3 contextual links inside each article body: PARTIAL.** 39 in-body links across 25 of 57
-      articles (`scripts/add-contextual-links.mjs` + `scripts/link-keywords.mjs`). The other 32 share no
-      natural anchor with another article; add links by hand when you revise them. Every article
-      already gets ≥2 inbound links from the auto "Related guides" block.
-- [x] Self-hosted fonts (`@fontsource-variable`) and images (`src/assets/heroes`, WebP srcset, local OG crop).
-      Local Lighthouse mobile: article perf 100 / LCP 1.7 s, home 98 / 2.3 s, category 100 / 1.7 s; CLS 0;
-      a11y 100. Measured without AdSense/GA, which only load in production.
+- [x] In-body links: all 54 articles link to related guides inside the text (2026-12-11).
+- [x] Rewrote the 2 placeholder guides (keyboard shortcuts, automatic backups); 27 mismatched/duplicate hero
+      images replaced and 23 alt texts corrected.
 - [ ] New posts: `generate-posts.mjs` downloads the hero via `scripts/fetch-hero-images.mjs`. If a post
       ever has no local image, run `node scripts/fetch-hero-images.mjs` (Unsplash remains the fallback).
       The generator invents Unsplash ids/descriptions; check each new post's image matches its `alt`.
@@ -93,10 +89,13 @@ robots.txt", otherwise Cloudflare keeps blocking the search bots the file now al
 - [x] Merged 3 near-duplicates with 301s (Bitwarden → password manager, folder structure → declutter,
       sounding hollow → echo). 54 articles remain.
 
-## Post-deploy checks (owner)
-- [ ] `curl -s -o /dev/null -w "%{http_code}" https://howtohack.net/nonexistent-xyz/` → `404`
-- [ ] `curl -sI https://howtohack.net/sitemap.xml` → `301` to `/sitemap-index.xml`
-- [ ] `curl -sI https://howtohack.net/_astro/<any-file>` → `cache-control: public, max-age=31536000, immutable`
-- [ ] Rich Results Test on one article (Article, FAQPage, BreadcrumbList; no HowTo)
-- [ ] PageSpeed mobile on the password manager article: target CLS < 0.1, LCP < 2.5 s
-- [ ] Search Console: resubmit the sitemap and request indexing for the 10 priority articles
+## Post-deploy checks
+- [x] 404 status, sitemap 301, immutable `/_astro/` cache, merged-article 301s, robots.txt (verified 2026-12-11)
+- [x] Rich Results Test (password manager article): Article + Breadcrumb valid, no errors. FAQ rich results
+      are limited by Google to health/government sites, so FAQPage is not reported.
+- [x] Cloudflare Pages build command is `npm run build` on `main`; AI Crawl Control: search allowed, training blocked.
+- [x] Search Console: sitemap resubmitted; indexing requested for Raspberry Pi, home, squeaky hinge, bedroom,
+      2FA, keyboard shortcuts (and probably cloud photos) before the daily quota ran out.
+- [ ] Next day: request indexing for automatic backups, Wi-Fi speed, password manager (and cloud photos if
+      it shows no recent request).
+- [ ] In 2–4 weeks: Search Console → Pages: check whether "Crawled – currently not indexed" drops.
