@@ -4,10 +4,10 @@ description: "Cut meeting bloat with proven techniques: structured agendas, role
 pubDate: "2026-03-22T10:04:15.961Z"
 category: "Work From Home & Productivity"
 image:
-  url: "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=1200"
-  alt: "Team members participating in a video call on a laptop screen in a modern office"
-  license: "Unsplash License (free to use)"
-  source: "https://unsplash.com/photos/person-using-macbook-pro-on-white-table-QckxruozjRg"
+  url: "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=1200&q=80"
+  alt: "Laptop screen showing a group video call"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/macbook-pro-displaying-group-of-people-smgTvepind4"
 tags:
   - "online meetings"
   - "remote work"
@@ -142,6 +142,8 @@ The most common reason meeting decisions don't translate into results is that ac
 | **Recorded Loom/video update** | Status updates, walkthroughs, announcements | 5–10 min | Always async |
 | **Shared doc with comments** | Brainstorming, feedback, non-urgent decisions | Ongoing | Always async |
 | **Chat thread (Slack/Teams)** | Quick questions, lightweight coordination | Real-time or async | Default for most updates |
+
+Good meetings also depend on sound: [a $20 lavalier mic](/blog/2026-04-03-how-to-get-clear-audio-on-video-calls-using-a-20-lavalier-mic-and-free-software/) and [a few acoustic fixes for echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/) make you much easier to follow.
 
 ---
 

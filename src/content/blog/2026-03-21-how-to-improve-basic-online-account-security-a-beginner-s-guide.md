@@ -6,7 +6,7 @@ pubDate: "2026-03-21T01:31:16.761Z"
 category: "Online Security"
 image:
   url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200"
-  alt: "Person typing on a laptop with a digital lock icon representing online security"
+  alt: "Red padlock on a backlit laptop keyboard"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/a-person-typing-on-a-laptop-computer-on-a-table-aJeH0KcFkuc"
 tags:

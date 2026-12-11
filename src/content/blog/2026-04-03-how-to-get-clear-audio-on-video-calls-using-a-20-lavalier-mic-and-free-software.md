@@ -6,7 +6,7 @@ pubDate: "2026-04-03T10:08:01.927Z"
 category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1200"
-  alt: "Person wearing a small lavalier microphone clipped to their shirt during a video call"
+  alt: "Microphone on a stand against a dark background"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/person-in-white-shirt-with-microphone-clip-bGdiuIyN3Rs"
 tags:

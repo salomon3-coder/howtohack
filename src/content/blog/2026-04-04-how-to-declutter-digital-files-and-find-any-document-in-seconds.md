@@ -7,7 +7,7 @@ updatedDate: "2026-12-11"
 category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&auto=format&fit=crop"
-  alt: "Person organizing files on a laptop at a clean desk"
+  alt: "Clipboard with a blank checklist next to a laptop"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/person-using-macbook-pro-on-white-table-photo-1586281380349"
 tags:

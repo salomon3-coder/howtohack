@@ -5,10 +5,10 @@ description: "Learn how to reset your smart thermostat schedule from scratch and
 pubDate: "2026-03-27T10:11:15.406Z"
 category: "Save Money & Energy"
 image:
-  url: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200"
-  alt: "Smart thermostat mounted on a white wall showing temperature settings"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/white-round-thermostat-on-wall-uq5RMAZdZG4"
+  url: "https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?auto=format&fit=crop&w=1200&q=80"
+  alt: "Smart thermostat on a wall showing 63 degrees"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/gray-nest-thermostat-displaying-at-63-RFAHj4tI37Y"
 tags:
   - "smart thermostat"
   - "energy savings"
@@ -164,6 +164,8 @@ After two to four weeks on your new schedule, check the energy history section o
 | Hold / Manual Override | Simple for short-term changes | No long-term savings without a base schedule |
 
 For most households, a **manual weekly schedule combined with geofencing** offers the best balance of savings and convenience.
+
+The thermostat is the biggest lever, but [these other household energy savings](/blog/2026-03-20-how-to-hack-your-home-s-electricity-bill-smart-ways-to-reduce-household-energy-usage/) add up, and [the EnergyGuide label](/blog/2026-04-03-how-to-read-the-energyguide-label-to-pick-the-most-efficient-appliance/) helps when it is time to replace an appliance.
 
 ---
 

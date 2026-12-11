@@ -5,10 +5,10 @@ description: "Use these proven scripts and tactics to negotiate a cheaper intern
 pubDate: "2026-03-22T10:02:51.902Z"
 category: "Save Money & Energy"
 image:
-  url: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&auto=format&fit=crop"
-  alt: "Person talking on phone while reviewing a bill at a desk"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/person-holding-black-smartphone-near-laptop-computer-ZVprbBmT8QA"
+  url: "https://images.unsplash.com/photo-1758611974917-f7f7a58b74b0?auto=format&fit=crop&w=1200&q=80"
+  alt: "Woman talking on the phone while working on a laptop at a desk"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/woman-talking-on-phone-while-working-on-laptop-at-desk-vbd1ONgbZlY"
 tags:
   - "internet bill"
   - "ISP negotiation"
@@ -46,6 +46,8 @@ This guide walks you through exactly what to say, when to call, and how to handl
 - **Use a calm, friendly script** that mentions loyalty, competitor offers, and your willingness to cancel.
 - **Ask specifically for a promotional rate, loyalty discount, or plan downgrade** rather than just asking for "a lower bill."
 - **Be prepared to follow through** — if they won't budge, escalating to a supervisor or actually initiating a cancel often unlocks better offers.
+
+Before you call, check whether a faster plan is really needed: [these Wi-Fi fixes](/blog/2026-03-20-how-to-improve-wi-fi-speed-without-upgrading-your-plan/) often solve slow internet for free. And while you are cutting bills, [review your monthly subscriptions](/blog/2026-03-21-how-to-cut-your-monthly-subscriptions-without-losing-the-services-you-actually-use/) too.
 
 ---
 

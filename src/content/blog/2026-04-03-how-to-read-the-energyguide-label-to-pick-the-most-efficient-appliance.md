@@ -5,10 +5,10 @@ description: "Learn to decode the EnergyGuide label step by step so you can comp
 pubDate: "2026-04-03T10:10:56.469Z"
 category: "Save Money & Energy"
 image:
-  url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&auto=format&fit=crop"
-  alt: "Modern kitchen appliances including refrigerator and dishwasher in a bright home"
-  license: "Unsplash License (free to use)"
-  source: "https://unsplash.com/photos/white-and-black-refrigerator-beside-white-wooden-cabinet-Jup7QMdZ3Oo"
+  url: "https://images.unsplash.com/photo-1721613877687-c9099b698faa?auto=format&fit=crop&w=1200&q=80"
+  alt: "Refrigerator in a kitchen next to a window"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/a-refrigerator-in-a-kitchen-next-to-a-window-ZkWMfHPNWpw"
 tags:
   - "energy efficiency"
   - "EnergyGuide label"
@@ -48,6 +48,8 @@ This guide walks you through every section of the label, explains what the numbe
 - Look for the **ENERGY STAR logo** on the label — it signals the appliance meets stricter efficiency standards set by the EPA.
 - Lower kWh and lower estimated cost = less electricity used = lower utility bills over time.
 - Always compare labels within the **same appliance category and size class** for a fair comparison.
+
+After choosing an efficient appliance, [tune your thermostat schedule](/blog/2026-03-27-how-to-wipe-and-rebuild-your-smart-thermostat-weekly-schedule-to-cut-energy-bills/) and see [other ways to cut household energy use](/blog/2026-03-20-how-to-hack-your-home-s-electricity-bill-smart-ways-to-reduce-household-energy-usage/).
 
 ---
 

@@ -5,7 +5,7 @@ pubDate: "2026-04-01T10:20:29.473Z"
 category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200&auto=format&fit=crop"
-  alt: "Clean home office desk setup with monitor, keyboard, and chair for productive workdays"
+  alt: "Bright home office desk with a monitor and laptop"
   license: "Unsplash License (free to use)"
   source: "https://unsplash.com/photos/person-sitting-at-desk-with-computer-DryvAMDQSzg"
 tags:

@@ -5,10 +5,10 @@ description: "Learn how to wire a DHT22 sensor to a Raspberry Pi, install the so
 pubDate: "2026-04-04T10:01:30.081Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1487611459768-bd414656ea10?auto=format&fit=crop&w=1200&q=80"
-  alt: "Hands typing on a laptop on a white desk next to a potted plant"
-  license: "Unsplash License (free for commercial and personal use)"
-  source: "https://unsplash.com/photos/time-lapse-photography-of-brown-clouds-tMI2_-r5Nfo"
+  url: "https://images.unsplash.com/photo-1631553127988-36343ac5bb0c?auto=format&fit=crop&w=1200&q=80"
+  alt: "Close-up of a Raspberry Pi board on a table"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/a-close-up-of-a-raspberry-board-on-a-table-jvHymbpto1E"
 tags:
   - "Raspberry Pi"
   - "weather station"
@@ -145,6 +145,8 @@ The `libgpiod2` package is a system dependency that the CircuitPython DHT librar
 ---
 
 ## Writing the Data Logging Script
+
+If you use the sensors outdoors, [a balcony container garden](/blog/2026-04-01-balcony-vegetable-container-garden-for-beginners-with-limited-space/) is a fun place to put the data to use. Back up your SD card and logs with [automatic backups](/blog/2026-03-20-how-to-set-up-automatic-backups-for-personal-files-step-by-step-guide/).
 
 ## Pro Tip
 

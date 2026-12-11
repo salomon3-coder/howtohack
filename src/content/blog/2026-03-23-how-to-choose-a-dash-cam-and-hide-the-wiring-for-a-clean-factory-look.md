@@ -5,10 +5,10 @@ description: "Pick the right dash cam for your needs and route the power cable n
 pubDate: "2026-03-23T11:57:20.411Z"
 category: "Home & DIY"
 image:
-  url: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
-  alt: "Car dashboard interior with steering wheel and windshield view"
-  license: "Unsplash License (free to use)"
-  source: "https://unsplash.com/photos/black-steering-wheel-pK-HCsGSMkI"
+  url: "https://images.unsplash.com/photo-1643686978109-499f1e9d4bd1?auto=format&fit=crop&w=1200&q=80"
+  alt: "View from inside a car driving on a highway"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/a-person-driving-a-car-on-a-highway-UkPxN57vaDc"
 tags:
   - "dash cam"
   - "car wiring"
@@ -50,6 +50,8 @@ This guide walks you through every step — from understanding what features act
 - **Route the cable** along the A-pillar trim, under the headliner, and down behind the door seal to reach the fuse box under the dashboard.
 - **Tools needed:** a trim removal tool, add-a-fuse kit, multimeter, and electrical tape or cable clips.
 - The whole job typically takes **1–3 hours** depending on your vehicle and experience level.
+
+Planning a road trip with the new camera? Check [this travel electronics checklist](/blog/2026-04-01-international-travel-electronics-checklist-voltage-adapters-and-data-safety/), and see [the rules for lithium batteries](/blog/2026-03-25-how-to-pack-lithium-batteries-and-electronics-in-carry-on-luggage-for-a-flight/) if you are flying with spare power banks.
 
 ---
 

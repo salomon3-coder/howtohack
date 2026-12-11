@@ -183,6 +183,8 @@ When scheduling a meeting with multiple people, use the **"Find a Time"** tab in
 
 Google Calendar's **Appointment Schedule** feature (available to Google Workspace users) lets you create a booking page where others can schedule time with you during slots you define. This is ideal for managers, coaches, or anyone who holds regular office hours.
 
+A well-planned calendar works best alongside [meetings that actually end on time](/blog/2026-03-22-how-to-run-focused-online-meetings-that-actually-end-on-time/) and [an inbox that stays under control](/blog/2026-03-20-how-to-organize-gmail-for-better-work-productivity/).
+
 ---
 
 ## Pro Tip

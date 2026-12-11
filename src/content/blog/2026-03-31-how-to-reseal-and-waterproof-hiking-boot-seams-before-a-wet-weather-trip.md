@@ -6,7 +6,7 @@ pubDate: "2026-03-31T10:19:35.515Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1551632811-561732d1e306?w=1200"
-  alt: "Close-up of worn hiking boots on a rocky trail"
+  alt: "Two hikers walking on a mountain trail"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/person-wearing-brown-hiking-boots-on-rocky-ground-hIgeoQjS_iE"
 tags:
@@ -70,6 +70,8 @@ Before you start, gather your supplies. Having everything ready saves time and e
 | Clean rags or paper towels | Wiping excess product | $0–$2 |
 | Rubbing alcohol (optional) | Degreasing seams before sealing | $2–$4 |
 | Toothpicks or fine applicator | Precise sealer application | $0–$1 |
+
+If your boots still get soaked, [dry them fast without heat damage](/blog/2026-03-24-how-to-dry-wet-shoes-and-boots-fast-without-heat-damage/). Heading abroad? See [the travel electronics checklist](/blog/2026-04-01-international-travel-electronics-checklist-voltage-adapters-and-data-safety/) as well.
 
 ---
 

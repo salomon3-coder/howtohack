@@ -5,10 +5,10 @@ description: "Learn how to safely reset and reprogram your garage door opener wh
 pubDate: "2026-03-31T10:16:42.530Z"
 category: "Home & DIY"
 image:
-  url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
-  alt: "White residential garage door on a suburban home"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/white-garage-door-suburban-home-ueJ2oJeEK-U"
+  url: "https://images.unsplash.com/photo-1770756051811-1612ac8bedfa?auto=format&fit=crop&w=1200&q=80"
+  alt: "Modern garage doors on a white house"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/modern-garage-doors-on-a-white-house-3qRx6B4cT6g"
 tags:
   - "garage door opener"
   - "home security"

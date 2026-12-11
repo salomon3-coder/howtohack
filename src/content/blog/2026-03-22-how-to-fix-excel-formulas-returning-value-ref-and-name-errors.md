@@ -5,10 +5,10 @@ description: "Learn how to diagnose and fix the most common Excel formula errors
 pubDate: "2026-03-22T10:01:30.947Z"
 category: "Work From Home & Productivity"
 image:
-  url: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1200"
-  alt: "Person working on a spreadsheet on a laptop computer"
-  license: "Unsplash License (free to use)"
-  source: "https://unsplash.com/photos/person-using-macbook-pro-on-white-table-qWwpHwip31M"
+  url: "https://images.unsplash.com/photo-1529078155058-5d716f45d604?auto=format&fit=crop&w=1200&q=80"
+  alt: "Printed spreadsheet with columns of numbers"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/white-printing-paper-with-numbers-Wpnoqo2plFA"
 tags:
   - "Excel"
   - "spreadsheet formulas"
@@ -48,6 +48,8 @@ This guide walks you through the most common Excel formula errors, explains exac
 - **#NAME?** means Excel does not recognize a word in your formula — often a misspelled function name or undefined named range.
 - **#DIV/0!** means your formula is trying to divide a number by zero or by an empty cell.
 - **#NULL!** means your formula uses an incorrect range operator, resulting in two ranges that do not intersect.
+
+If spreadsheets are a daily part of your work, [a handful of keyboard shortcuts](/blog/2026-03-20-save-time-every-day-with-practical-keyboard-shortcuts/) will save more time than any formula trick. For a hands-on spreadsheet project, see [logging sensor data to a spreadsheet with a Raspberry Pi](/blog/2026-04-04-build-a-raspberry-pi-home-weather-station-and-log-sensor-data-to-a-spreadsheet/).
 
 ---
 

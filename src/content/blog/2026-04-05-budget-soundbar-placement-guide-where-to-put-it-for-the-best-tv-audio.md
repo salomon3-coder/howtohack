@@ -6,7 +6,7 @@ pubDate: "2026-04-05T09:59:50.329Z"
 category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200"
-  alt: "Modern living room with a flat screen TV mounted on the wall above a soundbar on a media console"
+  alt: "TV menu screen above a wooden media console"
   license: "Unsplash License (free for commercial use, no attribution required)"
   source: "https://unsplash.com/photos/flat-screen-tv-turned-off-near-couch-pMW4jzELQCw"
 tags:

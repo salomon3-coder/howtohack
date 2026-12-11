@@ -5,7 +5,7 @@ pubDate: "2026-03-20T20:28:49.456Z"
 category: "Work From Home & Productivity"
 image:
   url: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?w=1200"
-  alt: "Person working on laptop managing emails at a clean desk"
+  alt: "Gmail inbox open on a laptop screen"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/person-using-macbook-pro-on-white-table-oqStl2L5oxI"
 tags:

@@ -6,7 +6,7 @@ pubDate: "2026-04-01T10:18:55.532Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200"
-  alt: "Colorful vegetable plants growing in containers on a sunny balcony"
+  alt: "Garden trowel with potting soil"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/assorted-plants-on-brown-wooden-shelf-3373a0480b5b"
 tags:
@@ -144,6 +144,8 @@ Container plants dry out much faster than in-ground plants, especially in warm w
 Avoid shallow, frequent watering that only wets the top layer of soil. Deep, thorough watering encourages roots to grow downward and makes plants more resilient. Early morning is the best time to water — it reduces evaporation and gives foliage time to dry before evening, which helps prevent fungal issues.
 
 Self-watering containers and drip irrigation systems with timers are excellent investments if you travel frequently or tend to forget.
+
+Want data on your balcony's conditions? [A Raspberry Pi weather station](/blog/2026-04-04-build-a-raspberry-pi-home-weather-station-and-log-sensor-data-to-a-spreadsheet/) can log temperature and humidity for your plants. For tools, see [how to organise a small pegboard](/blog/2026-04-04-how-to-organize-a-small-workshop-pegboard-for-hand-tools-under-20-square-feet/).
 
 ---
 

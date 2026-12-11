@@ -4,10 +4,10 @@ description: "Learn the exact warning signs that reveal phishing emails before y
 pubDate: "2026-03-30T10:45:06.516Z"
 category: "Online Security"
 image:
-  url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200"
-  alt: "Person looking suspiciously at a laptop screen showing an email inbox"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/person-using-laptop-computer-during-daytime-aJeH0KcFkuc"
+  url: "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?auto=format&fit=crop&w=1200&q=80"
+  alt: "Close-up of a mail app icon on a phone screen"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/closeup-of-mail-app-icon-on-phone-LPZy4da9aRo"
 tags:
   - "phishing"
   - "email security"
@@ -153,6 +153,8 @@ Many modern email clients (Gmail, Outlook) show authentication indicators. Look 
 - A verified checkmark or blue badge next to the sender's name
 - "via" labels that indicate the email was sent through a third-party service
 - Warnings your email client may already display about suspicious messages
+
+If you do click something suspicious, a [password manager](/blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/) and [two-factor authentication with saved backup codes](/blog/2026-03-23-how-to-set-up-two-factor-authentication-backup-codes-before-you-get-locked-out/) limit the damage.
 
 ---
 

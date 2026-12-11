@@ -43,6 +43,8 @@ The good news is that keeping your robot vacuum in top shape doesn't require spe
 - **Wipe sensors and charging contacts regularly** to prevent navigation errors and charging failures.
 - **Inspect wheels, side brushes, and the body monthly** for wear, cracks, or lodged debris.
 
+If the vacuum loses its connection to the app, [improving Wi-Fi coverage](/blog/2026-03-20-how-to-improve-wi-fi-speed-without-upgrading-your-plan/) helps, and putting smart devices on [a separate guest network](/blog/2026-03-21-how-to-set-up-a-guest-wi-fi-network-at-home-to-keep-your-devices-safer/) keeps them away from your computers.
+
 ---
 
 ## Pro Tip

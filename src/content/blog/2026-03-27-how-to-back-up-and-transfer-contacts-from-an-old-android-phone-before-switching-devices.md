@@ -6,7 +6,7 @@ pubDate: "2026-03-27T10:12:34.602Z"
 category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&q=80"
-  alt: "Old Android smartphone lying next to a new smartphone on a wooden desk"
+  alt: "Smartphone showing app icons on its home screen"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/black-android-smartphone-on-brown-wooden-table-GX8KBbVmC6c"
 tags:

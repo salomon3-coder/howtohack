@@ -5,10 +5,10 @@ description: "Turn your smartphone into a receipt scanner using free apps. Captu
 pubDate: "2026-03-26T12:00:59.842Z"
 category: "Save Money & Energy"
 image:
-  url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200"
-  alt: "Person holding a smartphone over a paper receipt on a desk"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/person-holding-white-android-smartphone-Wpnoqo2plFA"
+  url: "https://images.unsplash.com/photo-1545941962-1b6654eb8072?auto=format&fit=crop&w=1200&q=80"
+  alt: "Paper receipt on a white surface"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/official-receipt-on-white-surface-iJMitgqRaZ8"
 tags:
   - "receipt scanning"
   - "expense tracking"
@@ -153,6 +153,8 @@ Once scanned and organized, you have several export paths depending on your work
 - **CSV export**: Apps like Expensify and Wave can export a spreadsheet of all receipts with extracted data (date, merchant, amount) — ideal for accountants.
 - **Direct integration**: If your scanning app connects to QuickBooks, Xero, or FreshBooks, receipts can be matched to transactions automatically.
 - **Google Sheets**: If you use Google Drive scanning, you can pull OCR data into a Sheets template for a lightweight expense tracker.
+
+Scanned receipts are most useful when they land in an organised place: see [a folder system for finding any document](/blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/). Freelancers can attach them to [invoices in PayPal and Wave](/blog/2026-03-31-how-to-read-your-freelance-invoice-settings-in-paypal-and-wave-to-get-paid-faster/).
 
 ---
 

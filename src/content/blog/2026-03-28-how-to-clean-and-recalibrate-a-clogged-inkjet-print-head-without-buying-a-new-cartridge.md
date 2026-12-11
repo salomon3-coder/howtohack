@@ -5,10 +5,10 @@ description: "Fix blurry or streaky prints by manually cleaning and recalibratin
 pubDate: "2026-03-28T09:55:31.085Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=1200"
-  alt: "Close-up of an inkjet printer printing a colorful document on a desk"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/white-and-black-printer-on-white-table-hRkTGBDMbgY"
+  url: "https://images.unsplash.com/photo-1706895040634-62055892cbbb?auto=format&fit=crop&w=1200&q=80"
+  alt: "Close-up of an inkjet printer on a table"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/a-close-up-of-a-printer-on-a-table-Da9qsu-0a00"
 tags:
   - "inkjet printer"
   - "print head cleaning"
@@ -49,6 +49,8 @@ This guide walks you through every step of the process, from the software tools 
 - If software cleaning doesn't work, manually soak the print head with distilled water or isopropyl alcohol using a lint-free cloth or syringe.
 - After cleaning, run a nozzle check and alignment/calibration print from your printer settings.
 - Most clogged print heads can be fully restored without buying a new cartridge or print head.
+
+If the printer will not print at all, the cause may be the connection rather than the ink: see [how to fix common printer connection problems](/blog/2026-03-20-how-to-fix-common-printer-connection-problems/). For a slow PC driving the printer, try [these Windows speed fixes](/blog/2026-03-20-how-to-speed-up-a-slow-windows-laptop-10-proven-fixes/).
 
 ---
 

@@ -5,10 +5,10 @@ description: "Protect your devices abroad with the right voltage converters, plu
 pubDate: "2026-04-01T10:21:49.473Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1553532434-5ab5b6b84993?w=1200&auto=format&fit=crop"
-  alt: "Travel plug adapters and electronics laid out on a wooden surface"
-  license: "Unsplash License (free for commercial use, no attribution required)"
-  source: "https://unsplash.com/photos/assorted-color-cables-on-brown-wooden-surface-5ab5b6b84993"
+  url: "https://images.unsplash.com/photo-1564517945244-d371c925640b?auto=format&fit=crop&w=1200&q=80"
+  alt: "Two white power adapters"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/two-white-power-adapters-on-white-background-nBfTARHPxiU"
 tags:
   - "travel tech"
   - "voltage adapters"

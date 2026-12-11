@@ -5,10 +5,10 @@ description: "Step-by-step fixes for Bluetooth pairing errors between Windows 11
 pubDate: "2026-04-02T10:14:23.945Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1608613304810-2d4dd52511a2?w=1200&auto=format&fit=crop"
-  alt: "Smartphone and laptop placed side by side on a desk representing Bluetooth device pairing"
-  license: "Unsplash License (free to use)"
-  source: "https://unsplash.com/photos/smartphone-and-laptop-on-desk-608613304810"
+  url: "https://images.unsplash.com/photo-1505236273191-1dce886b01e9?auto=format&fit=crop&w=1200&q=80"
+  alt: "Wireless earbuds with their charging case"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/apple-airpods-with-charging-case-rI2MXeP6sss"
 tags:
   - "Bluetooth"
   - "Windows 11"
