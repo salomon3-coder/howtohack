@@ -1,0 +1,53 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import { AUTHORS, getAuthor, authorUrl, authorSchema, type Author } from "../../data/authors";
+
+export function getStaticPaths() {
+	return Object.values(AUTHORS).map((author) => ({ params: { slug: author.slug }, props: { author } }));
+}
+
+const { author } = Astro.props as { author: Author };
+const posts = (await getCollection("blog", ({ data }) => !data.draft))
+	.filter((p) => getAuthor(p.data.author).slug === author.slug)
+	.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+
+const schema = {
+	"@context": "https://schema.org",
+	"@type": "ProfilePage",
+	url: authorUrl(author),
+	mainEntity: { ...authorSchema(author), description: author.bio },
+};
+---
+
+<Layout title={`${author.name} | HowToHack`} description={author.bio} schema={schema}>
+	<main>
+		<article class="post">
+			<p class="eyebrow">Author</p>
+			<h1>{author.name}</h1>
+			{author.jobTitle && <p class="muted">{author.jobTitle}</p>}
+			<p>{author.bio}</p>
+
+			{author.expertise.length > 0 && (
+				<>
+					<h2>Topics covered</h2>
+					<ul>{author.expertise.map((e) => <li>{e}</li>)}</ul>
+				</>
+			)}
+
+			{author.email && (
+				<p>Corrections and feedback: <a href={`mailto:${author.email}`}>{author.email}</a></p>
+			)}
+			<p>Read how guides are produced and corrected in our <a href="/editorial-policy/">editorial policy</a>.</p>
+
+			<h2>Guides ({posts.length})</h2>
+			<ul>
+				{posts.map((p) => (
+					<li>
+						<a href={`/blog/${(p.slug ?? p.id).replace(/\.md$/, "")}/`}>{p.data.title}</a>
+					</li>
+				))}
+			</ul>
+		</article>
+	</main>
+</Layout>

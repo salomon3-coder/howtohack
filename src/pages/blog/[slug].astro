@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
+import { getAuthor, authorSchema } from "../../data/authors";
 
 export async function getStaticPaths() {
 	const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -38,8 +39,15 @@ const updatedDate = post.data.updatedDate
 	? new Intl.DateTimeFormat("en-US", { day: "2-digit", month: "short", year: "numeric" }).format(post.data.updatedDate)
 	: null;
 
-const authorName = post.data.author ?? "HowToHack Editorial Team";
-const authorBio = post.data.authorBio ?? "Practical guide writer at HowToHack covering home, tech, and productivity topics.";
+const author = getAuthor(post.data.author);
+const authorName = author.name;
+const authorBio = post.data.authorBio ?? author.bio;
+const authorPath = `/author/${author.slug}/`;
+
+// 1200x630 crop for social cards
+const ogImage = imageUrl && isUnsplash
+	? (() => { const u = new URL(imageUrl); u.searchParams.set("w", "1200"); u.searchParams.set("h", "630"); u.searchParams.set("fit", "crop"); return u.toString(); })()
+	: imageUrl;
 
 // Related guides: same category first, then same tags, up to 4, excluding current post
 const allPosts = await getCollection("blog", ({ data }) => !data.draft);
@@ -65,13 +73,8 @@ const articleSchema = {
 	datePublished: post.data.pubDate.toISOString(),
 	dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),
 	mainEntityOfPage: postUrl,
-	image: imageUrl ? [imageUrl] : undefined,
-	author: {
-		"@type": "Person",
-		name: authorName,
-		description: authorBio,
-		url: "https://howtohack.net/about/",
-	},
+	image: ogImage ? [ogImage] : undefined,
+	author: authorSchema(author),
 	publisher: {
 		"@type": "Organization",
 		name: "HowToHack",
@@ -105,15 +108,14 @@ const breadcrumbSchema = {
 	itemListElement: [
 		{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
 		{ "@type": "ListItem", position: 2, name: "Blog", item: "https://howtohack.net/blog/" },
-		{ "@type": "ListItem", position: 3, name: post.data.category, item: `https://howtohack.net/blog/?category=${encodeURIComponent(post.data.category)}` },
-		{ "@type": "ListItem", position: 4, name: post.data.title, item: postUrl },
+		{ "@type": "ListItem", position: 3, name: post.data.title, item: postUrl },
 	],
 };
 
 const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 ---
 
-<Layout title={post.data.title} seoTitle={post.data.seoTitle} description={post.data.description} schema={schema} image={imageUrl} type="article">
+<Layout title={post.data.title} seoTitle={post.data.seoTitle} description={post.data.description} schema={schema} image={ogImage} type="article" publishedTime={post.data.pubDate} modifiedTime={post.data.updatedDate}>
 	<main>
 		<div class="post-layout">
 			{
@@ -140,7 +142,7 @@ const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 				<p class="muted">{post.data.description}</p>
 				<div class="author-byline">
 					<span class="author-byline__label">By</span>
-					<a class="author-byline__name" href="/about/">{authorName}</a>
+					<a class="author-byline__name" href={authorPath} rel="author">{authorName}</a>
 					<span class="author-byline__sep">·</span>
 					<span class="author-byline__bio">{authorBio}</span>
 				</div>

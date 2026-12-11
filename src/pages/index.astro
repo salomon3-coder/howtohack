@@ -50,11 +50,36 @@ const categories = [
 	{ label: "Business", blurb: "Workflows & teamwork", href: "/blog/" },
 	{ label: "Online", blurb: "Security & accounts", href: "/blog/" },
 ];
+
+// No on-site search exists, so no SearchAction is declared.
+const homeSchema = [
+	{
+		"@context": "https://schema.org",
+		"@type": "WebSite",
+		"@id": "https://howtohack.net/#website",
+		name: "HowToHack",
+		url: "https://howtohack.net/",
+		inLanguage: "en",
+		publisher: { "@id": "https://howtohack.net/#organization" },
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "Organization",
+		"@id": "https://howtohack.net/#organization",
+		name: "HowToHack",
+		url: "https://howtohack.net/",
+		logo: {
+			"@type": "ImageObject",
+			url: "https://howtohack.net/brand/logo-mark.svg",
+		},
+	},
+];
 ---
 
 <Layout
 	title="HowToHack | Practical step-by-step solutions"
 	description="Ethical hacks and easy guides for home, work, and software problems."
+	schema={homeSchema}
 >
 	<main class="home">
 		<section class="home-hero" aria-labelledby="home-hero-title">
