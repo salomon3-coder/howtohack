@@ -1,6 +1,6 @@
 :root {
-	--font-display: "Fraunces", Georgia, "Times New Roman", serif;
-	--font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+	--font-display: "Fraunces Variable", "Fraunces", Georgia, "Times New Roman", serif;
+	--font-body: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 	--bg: #f4f1ec;
 	--bg-elevated: #faf8f5;
 	--surface: #ffffff;
