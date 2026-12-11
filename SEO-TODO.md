@@ -97,8 +97,10 @@ Sitemap: https://howtohack.net/sitemap-index.xml
 ```
 
 ## Pending technical work
-- [ ] **2–3 contextual links inside each article body.** Only 2 in-body links remain (most old links
-      lived in the removed "Internal Links" sections). The auto "Related guides" block now gives every
+- [ ] **2–3 contextual links inside each article body: PARTIAL.** 22 in-body links now exist (20 added
+      by `scripts/add-contextual-links.mjs`), but 40 of 57 articles still have none. The old 172 links
+      lived in the removed "Internal Links" sections. They weren't repaired; they were replaced by the
+      auto "Related guides" block. Add the rest by hand while improving each article. The block gives every
       article ≥2 inbound links (most get 4), but hand-placed contextual links still need editorial judgment.
 - [ ] **Self-host hero images** (`src/assets` + `<Image>` from `astro:assets`). Today they're served
       from Unsplash with a responsive srcset and WebP/AVIF; self-hosting removes the extra origin.
