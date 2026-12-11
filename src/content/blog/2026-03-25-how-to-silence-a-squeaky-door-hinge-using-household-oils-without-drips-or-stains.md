@@ -5,10 +5,10 @@ description: "Stop door hinge squeaks fast using common household oils. Learn me
 pubDate: "2026-03-25T11:35:10.587Z"
 category: "Home & DIY"
 image:
-  url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
-  alt: "Close-up of a brass door hinge on a white interior door"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/brown-wooden-door-with-silver-door-knob-_HqHX3LBN-8"
+  url: "https://images.unsplash.com/photo-1744329630135-06bb9d5e02a0?auto=format&fit=crop&w=1200&q=80"
+  alt: "Wooden door with a metal hinge"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/wooden-cabinet-door-with-a-hinge-5dDAPxU-E_4"
 tags:
   - "door hinge"
   - "squeaky door fix"
@@ -85,6 +85,8 @@ Not all household lubricants perform equally on door hinges. The table below com
 | WD-40 (for reference) | Good short-term | Medium | 1–3 months | Displaces moisture but evaporates; not a long-term fix |
 
 **Pro tip on vegetable oils:** Because they can eventually oxidize and become slightly sticky, they are best used as a short-term solution or on hinges you plan to clean and re-lubricate annually.
+
+Other quick home fixes that take less than an hour: [a running toilet flapper](/blog/2026-03-24-how-to-fix-a-running-toilet-with-a-faulty-flapper-in-30-minutes/) and [resetting a garage door opener](/blog/2026-03-31-how-to-reset-and-reprogram-a-garage-door-opener-after-moving-into-a-new-home/).
 
 ---
 

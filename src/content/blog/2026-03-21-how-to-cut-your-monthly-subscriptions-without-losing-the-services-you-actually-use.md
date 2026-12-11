@@ -6,7 +6,7 @@ pubDate: "2026-03-21T10:01:12.164Z"
 category: "Save Money & Energy"
 image:
   url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200"
-  alt: "Person reviewing monthly budget and subscription bills on a laptop"
+  alt: "Person reviewing bills and paperwork with a calculator"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/person-holding-pencil-near-laptop-computer-gMsnXqILjp4"
 tags:
@@ -152,6 +152,8 @@ For services in the "rarely used" or "nice to have" category, there's often a fr
 ## How Often Should You Review Your Subscriptions?
 
 A subscription audit isn't a one-time event. Set a recurring reminder — quarterly works well for most people — to review your list and check for new charges. Life changes: your needs in January may be completely different by July. A regular review keeps subscription creep from coming back.
+
+Once subscriptions are trimmed, the next recurring bills to tackle are [your internet plan](/blog/2026-03-22-how-to-call-your-isp-and-actually-get-a-lower-internet-bill-this-month/) and [unexpected charges on your phone bill](/blog/2026-03-27-how-to-decode-and-dispute-a-confusing-cell-phone-bill-charge-without-waiting-on-hold/).
 
 ---
 

@@ -5,10 +5,10 @@ description: "Learn how to create a guest Wi-Fi network at home to protect your 
 pubDate: "2026-03-21T09:59:54.831Z"
 category: "Online Security"
 image:
-  url: "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=1200"
-  alt: "Wireless router on a desk in a home setting"
-  license: "Unsplash License (free to use)"
-  source: "https://unsplash.com/photos/white-and-black-router-on-brown-wooden-table-jXd2FSvcRr8"
+  url: "https://images.unsplash.com/photo-1645725677294-ed0843b97d5c?auto=format&fit=crop&w=1200&q=80"
+  alt: "Close-up of a Wi-Fi symbol"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/a-close-up-of-the-wifi-logo-on-the-side-of-a-bus-sOdVYQQo4UU"
 tags:
   - "guest network"
   - "Wi-Fi security"
@@ -149,6 +149,8 @@ The app-based approach is often faster and more user-friendly, especially for th
 Yes — this is actually one of the best uses for a guest network. Smart home devices like thermostats, light bulbs, robot vacuums, and security cameras are convenient, but they often have weaker security than your laptop or smartphone. If a hacker were to compromise one of these devices, having it on a separate network limits what they can access.
 
 By placing your IoT devices on the guest network (with isolation enabled), you contain any potential breach to that segment. Your computers, phones, and sensitive data remain on the main network, safely out of reach.
+
+A guest network is one layer; the accounts behind your devices matter just as much. Start with [basic online account security](/blog/2026-03-21-how-to-improve-basic-online-account-security-a-beginner-s-guide/) and [saving your two-factor backup codes](/blog/2026-03-23-how-to-set-up-two-factor-authentication-backup-codes-before-you-get-locked-out/).
 
 ---
 

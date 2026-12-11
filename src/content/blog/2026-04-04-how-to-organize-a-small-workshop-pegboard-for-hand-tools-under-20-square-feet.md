@@ -5,10 +5,10 @@ description: "Learn how to plan, mount, and arrange a pegboard for hand tools in
 pubDate: "2026-04-04T10:00:05.164Z"
 category: "Home & DIY"
 image:
-  url: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200"
-  alt: "Organized workshop pegboard with hand tools hanging neatly on hooks"
-  license: "Unsplash License (free for commercial use, no attribution required)"
-  source: "https://unsplash.com/photos/brown-and-black-hand-tool-on-white-surface-26MJGnCM0Wc"
+  url: "https://images.unsplash.com/photo-1499744349893-0c6de53516e6?auto=format&fit=crop&w=1200&q=80"
+  alt: "Assorted hand tools on a wooden shelf"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/assorted-hand-tool-lot-on-brown-wooden-shelf-4dVDBMAho8c"
 tags:
   - "pegboard organization"
   - "hand tools"
@@ -151,6 +151,8 @@ For a cleaner look, you can use a small foam brush and paint to create silhouett
 ### Leave Intentional Empty Space
 
 One of the biggest mistakes in small workshop organization is filling every single hook. Leave **15–20% of your pegboard empty**. This gives you room to add new tools without reorganizing everything, and it prevents the board from looking cluttered and overwhelming.
+
+Put the organised tools to use: [installing under-cabinet LED strips](/blog/2026-04-02-how-to-choose-and-install-led-strip-lights-under-kitchen-cabinets-without-an-electrician/) and [fixing squeaky door hinges](/blog/2026-03-25-how-to-silence-a-squeaky-door-hinge-using-household-oils-without-drips-or-stains/) are good first projects.
 
 ---
 

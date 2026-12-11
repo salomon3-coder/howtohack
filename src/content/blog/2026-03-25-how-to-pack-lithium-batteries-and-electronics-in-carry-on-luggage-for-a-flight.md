@@ -6,7 +6,7 @@ pubDate: "2026-03-25T11:36:32.281Z"
 category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=1200"
-  alt: "Open travel bag with electronics and cables packed neatly inside"
+  alt: "Dark blue backpack against a white wall"
   license: "Unsplash License (free to use)"
   source: "https://unsplash.com/photos/brown-and-black-backpack-on-white-surface-1553062407"
 tags:
@@ -130,6 +130,8 @@ Tangled cables are not just annoying — they can stress connectors and damage p
 - Keep screens facing inward or toward soft fabric surfaces, not hard plastic.
 - Avoid placing heavy items on top of devices in your bag.
 - A tempered glass screen protector adds a meaningful layer of protection against scratches and minor impacts.
+
+For the rest of your bag, use [this international travel electronics checklist](/blog/2026-04-01-international-travel-electronics-checklist-voltage-adapters-and-data-safety/), and before a long trip [cut your mobile data usage](/blog/2026-03-28-how-to-cut-android-mobile-data-usage-without-disabling-apps-you-actually-use/) to avoid roaming surprises.
 
 ---
 

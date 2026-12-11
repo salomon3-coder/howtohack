@@ -6,7 +6,7 @@ pubDate: "2026-03-29T09:57:49.100Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200"
-  alt: "Close-up of a home oven interior with baking trays inside"
+  alt: "Couple cooking together in a home kitchen"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/person-holding-black-and-silver-camera-f6e7ad7d3136"
 tags:
@@ -150,6 +150,8 @@ There's no universal rule, but a practical schedule looks like this:
 - **Every 6–12 months** — A good routine check, especially if you bake frequently.
 - **After a power surge or outage** — Some digital ovens reset calibration offsets.
 - **After a self-cleaning cycle** — The extreme heat of a self-clean cycle can occasionally affect the temperature sensor.
+
+Once the oven is accurate, put it to work with [a 5-day dinner meal prep under $40](/blog/2026-03-26-5-day-dinner-meal-prep-under-40-for-busy-weeknights/). For lighting the counter while you cook, see [under-cabinet LED strips](/blog/2026-04-02-how-to-choose-and-install-led-strip-lights-under-kitchen-cabinets-without-an-electrician/).
 
 ---
 

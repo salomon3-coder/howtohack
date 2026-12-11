@@ -49,6 +49,8 @@ This guide walks you through everything you need to know: how to diagnose the pr
 - After installing the new flapper, adjust the chain length so it has about half an inch of slack.
 - If the toilet still runs after replacing the flapper, the fill valve or float may also need adjustment or replacement.
 
+If this fix went well, other small repairs are just as approachable: [silencing a squeaky door hinge](/blog/2026-03-25-how-to-silence-a-squeaky-door-hinge-using-household-oils-without-drips-or-stains/) or [reprogramming a garage door opener](/blog/2026-03-31-how-to-reset-and-reprogram-a-garage-door-opener-after-moving-into-a-new-home/).
+
 ---
 
 ## Pro Tip

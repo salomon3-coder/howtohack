@@ -5,10 +5,10 @@ description: "Stop juggling three photo libraries. Learn how to consolidate, ded
 pubDate: "2026-03-25T11:33:44.417Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&q=80"
-  alt: "Colorful abstract digital cloud storage concept with overlapping circles"
-  license: "Unsplash License (free for commercial use, no attribution required)"
-  source: "https://unsplash.com/photos/blue-and-purple-abstract-painting-8kdA2usseHc"
+  url: "https://images.unsplash.com/photo-1588058365548-9efe5acb8077?auto=format&fit=crop&w=1200&q=80"
+  alt: "Person holding an Android smartphone"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/person-holding-white-samsung-android-smartphone-8IhVh0xU2Hc"
 tags:
   - "cloud storage"
   - "photo organization"

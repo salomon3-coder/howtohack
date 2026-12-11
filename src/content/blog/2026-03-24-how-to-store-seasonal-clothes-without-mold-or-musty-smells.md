@@ -5,7 +5,7 @@ pubDate: "2026-03-24T11:57:10.188Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=80"
-  alt: "Neatly folded seasonal clothes stored in a wooden drawer with lavender sachets"
+  alt: "Knitted sweaters hanging on a clothes rail"
   license: "Unsplash License (free to use)"
   source: "https://unsplash.com/photos/assorted-clothes-in-wooden-cabinet-Bkp3gLygyeA"
 tags:
@@ -164,6 +164,8 @@ Wrap delicate items in acid-free tissue paper before folding to prevent yellowin
 ## How Often Should You Check on Stored Clothes?
 
 Ideally, check your stored seasonal clothing every two to three months. Open the bins, allow items to air out for 30–60 minutes, and check for any signs of moisture, mold, or pest activity. This brief airing-out prevents stale smells from building up and gives you an early warning if something is going wrong.
+
+Damp is the common enemy: [drying wet shoes and boots](/blog/2026-03-24-how-to-dry-wet-shoes-and-boots-fast-without-heat-damage/) uses the same airflow principles, and [making your bedroom darker and quieter](/blog/2026-04-05-how-to-block-bedroom-light-and-noise-for-deeper-sleep-without-expensive-renovations/) is a good project while you are rearranging closets.
 
 ---
 

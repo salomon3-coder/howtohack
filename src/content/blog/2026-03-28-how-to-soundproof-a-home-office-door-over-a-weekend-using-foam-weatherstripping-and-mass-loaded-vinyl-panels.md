@@ -5,10 +5,10 @@ description: "Block noise from your home office door in one weekend using afford
 pubDate: "2026-03-28T09:56:54.061Z"
 category: "Work From Home & Productivity"
 image:
-  url: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1200"
-  alt: "Wooden interior door in a home office with natural light"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/brown-wooden-door-near-white-wall-38269d6639fd"
+  url: "https://images.unsplash.com/photo-1544641724-73f0d1bee38b?auto=format&fit=crop&w=1200&q=80"
+  alt: "Closed interior door"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/closed-door-7uPzmidQ4jI"
 tags:
   - "soundproofing"
   - "home office"

@@ -6,7 +6,7 @@ pubDate: "2026-04-05T10:03:43.261Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80"
-  alt: "Peaceful dark bedroom with blackout curtains and tidy bedside setup"
+  alt: "Tidy bedroom with curtains and a bedside lamp"
   license: "Unsplash License (free for commercial use, no attribution required)"
   source: "https://unsplash.com/photos/white-bed-linen-near-window-with-blackout-curtains-631049307264"
 tags:

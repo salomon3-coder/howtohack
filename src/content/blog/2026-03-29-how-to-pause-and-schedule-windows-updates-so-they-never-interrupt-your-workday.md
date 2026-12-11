@@ -6,7 +6,7 @@ pubDate: "2026-03-29T10:00:30.504Z"
 category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?auto=format&fit=crop&w=1200&q=80"
-  alt: "Person working focused at a desktop computer with multiple windows open"
+  alt: "Laptop on a round table with a notebook and coffee"
   license: "Unsplash License (free to use)"
   source: "https://unsplash.com/photos/person-using-computer-eveI7MOcSmw"
 tags:

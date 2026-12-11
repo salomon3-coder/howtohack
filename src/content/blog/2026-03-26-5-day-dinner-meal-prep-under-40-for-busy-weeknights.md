@@ -5,7 +5,7 @@ pubDate: "2026-03-26T12:02:54.608Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1547592180-85f173990554?w=1200&auto=format&fit=crop"
-  alt: "Colorful meal prep containers filled with vegetables, grains, and protein on a kitchen counter"
+  alt: "Bowl of vegetables, tomatoes and grains on a table"
   license: "Unsplash License (free to use)"
   source: "https://unsplash.com/photos/assorted-foods-in-clear-plastic-containers-08bOYnH_r_E"
 tags:
@@ -135,6 +135,8 @@ Proper storage is not just about food safety — it also affects how good your m
 - **Cooked beans and rice:** Refrigerate for up to five days. Store separately to prevent the rice from absorbing too much moisture.
 - **Soups and broth-based dishes:** Refrigerate for up to four days. These often taste better after a day or two.
 - **Egg dishes:** Always cook fresh. Do not pre-scramble eggs and store them cooked.
+
+Even baking and roasting depends on an accurate oven, so [calibrate your oven temperature](/blog/2026-03-29-how-to-calibrate-your-home-oven-temperature-for-even-baking-results/) first. Meal prep also pairs well with [trimming meal-kit and other subscriptions](/blog/2026-03-21-how-to-cut-your-monthly-subscriptions-without-losing-the-services-you-actually-use/).
 
 ---
 

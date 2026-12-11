@@ -5,10 +5,10 @@ description: "Stop slouching on your laptop. These 7 practical posture fixes wor
 pubDate: "2026-03-26T12:04:22.998Z"
 category: "Work From Home & Productivity"
 image:
-  url: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200"
-  alt: "Person working on a laptop at a home desk with good posture"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/person-using-macbook-pro-on-white-table-IgUR1iX0mqM"
+  url: "https://images.unsplash.com/photo-1620862657788-a403bdf6dd63?auto=format&fit=crop&w=1200&q=80"
+  alt: "Woman working on a laptop while sitting on a couch"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-sitting-on-white-couch-BbQXZ7UyX0w"
 tags:
   - "posture"
   - "work from home"

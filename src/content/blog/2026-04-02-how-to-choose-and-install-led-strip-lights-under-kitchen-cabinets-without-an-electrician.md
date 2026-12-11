@@ -5,10 +5,10 @@ description: "Pick the right LED strip lights and install them under kitchen cab
 pubDate: "2026-04-02T10:17:27.919Z"
 category: "Home & DIY"
 image:
-  url: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200"
-  alt: "Modern kitchen with under-cabinet LED strip lighting illuminating the countertop"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/white-wooden-kitchen-cabinet-near-window-1556909114"
+  url: "https://images.unsplash.com/photo-1772567732993-3c546ee1a52c?auto=format&fit=crop&w=1200&q=80"
+  alt: "Modern kitchen with cabinets and built-in appliances"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/modern-kitchen-with-built-in-oven-and-microwave-_zoKw1ew0wY"
 tags:
   - "LED strip lights"
   - "under cabinet lighting"
@@ -46,6 +46,8 @@ This guide walks you through everything you need to know — from choosing the r
 - **Clean and dry your cabinet surface** before sticking strips down, and use mounting clips for long-term reliability.
 - **Connect multiple strips** using solderless connectors or pre-made corner connectors to avoid gaps.
 - **Plug into a switched outlet** or add an inline switch so you can control the lights easily without touching the plug.
+
+Planning more kitchen upgrades? [Calibrating your oven](/blog/2026-03-29-how-to-calibrate-your-home-oven-temperature-for-even-baking-results/) is a free one, and [a pegboard](/blog/2026-04-04-how-to-organize-a-small-workshop-pegboard-for-hand-tools-under-20-square-feet/) keeps your DIY tools ready for the next project.
 
 ---
 

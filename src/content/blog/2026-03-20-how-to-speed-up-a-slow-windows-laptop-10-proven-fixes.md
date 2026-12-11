@@ -5,7 +5,7 @@ pubDate: "2026-03-20T20:26:25.655Z"
 category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200&auto=format&fit=crop"
-  alt: "Person typing on a Windows laptop on a wooden desk"
+  alt: "Laptop on a wooden desk with plants"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/macbook-pro-on-brown-wooden-table-kN_kViDchA0"
 tags:

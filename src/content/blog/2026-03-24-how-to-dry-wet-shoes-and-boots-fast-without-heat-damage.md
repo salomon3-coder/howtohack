@@ -5,7 +5,7 @@ pubDate: "2026-03-24T11:58:34.580Z"
 category: "Home & DIY"
 image:
   url: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200"
-  alt: "Wet rain boots sitting on a wooden floor near a window"
+  alt: "Red running shoe against a red background"
   license: "Unsplash Free License"
   source: "https://unsplash.com/photos/red-nike-athletic-shoe-qJ1e2FHoXp8"
 tags:
@@ -140,6 +140,8 @@ Replacing newspaper stuffing every hour during the first few hours makes a signi
 Silica gel packets — those small white packets that come in shoeboxes, vitamin bottles, and electronics packaging — are excellent moisture absorbers. Save them and place several inside wet shoes along with your newspaper stuffing. They work particularly well in enclosed spaces with limited airflow.
 
 You can also purchase larger desiccant bags or silica gel canisters designed specifically for footwear. After use, you can recharge most silica gel products by placing them in a low-temperature oven (around 200°F / 93°C) for an hour — though check the product instructions first.
+
+To keep water out in the first place, [reseal and waterproof your boot seams](/blog/2026-03-31-how-to-reseal-and-waterproof-hiking-boot-seams-before-a-wet-weather-trip/). For off-season storage, the same moisture rules apply to [storing clothes without mold](/blog/2026-03-24-how-to-store-seasonal-clothes-without-mold-or-musty-smells/).
 
 ---
 

@@ -5,10 +5,10 @@ description: "Step-by-step guide to safely disassemble, soak keycaps, and clean 
 pubDate: "2026-03-30T10:42:27.786Z"
 category: "Tech Fixes"
 image:
-  url: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=1200"
-  alt: "Mechanical keyboard with keycaps removed on a wooden desk"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/black-and-white-computer-keyboard-on-brown-wooden-table-87829741301"
+  url: "https://images.unsplash.com/photo-1777259113729-9bda92fb8ce8?auto=format&fit=crop&w=1200&q=80"
+  alt: "Close-up of a white mechanical keyboard with blue switches"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/close-up-of-a-white-mechanical-keyboard-with-blue-switches-XNLdEeILUqw"
 tags:
   - "mechanical keyboard"
   - "keyboard cleaning"
@@ -42,6 +42,8 @@ The good news is that cleaning a mechanical keyboard is entirely doable at home,
 - **Isopropyl alcohol (70–90%)** is safe for cleaning switch housings and the board surface when applied carefully.
 - **Allow everything to dry completely** (at least 24 hours for keycaps) before reassembling.
 - **Regular light cleaning every 1–2 months** prevents the need for frequent deep cleans.
+
+A clean keyboard is a good moment to fix the rest of your setup: see [a budget ergonomic desk setup](/blog/2026-04-01-budget-ergonomic-desk-setup-under-300-for-8-hour-workdays/) and [keyboard shortcuts that save time every day](/blog/2026-03-20-save-time-every-day-with-practical-keyboard-shortcuts/).
 
 ---
 

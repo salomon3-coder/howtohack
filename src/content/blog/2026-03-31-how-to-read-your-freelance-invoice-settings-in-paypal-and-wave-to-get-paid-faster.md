@@ -5,10 +5,10 @@ description: "Learn to configure and understand invoice settings in PayPal and W
 pubDate: "2026-03-31T10:18:11.950Z"
 category: "Save Money & Energy"
 image:
-  url: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&auto=format&fit=crop"
-  alt: "Freelancer reviewing invoice on laptop with coffee on desk"
-  license: "Unsplash Free License"
-  source: "https://unsplash.com/photos/person-using-macbook-pro-on-brown-wooden-table-during-daytime-photo-Oalh2MojUuk"
+  url: "https://images.unsplash.com/photo-1735825764485-93a381fd5779?auto=format&fit=crop&w=1200&q=80"
+  alt: "Person at a desk with a laptop and paperwork"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/a-person-sitting-at-a-desk-with-a-laptop-and-papers-YDe0nOZyLHI"
 tags:
   - "freelance invoicing"
   - "PayPal invoices"
@@ -206,6 +206,8 @@ The invoice footer is prime real estate. Use it to include:
 ### Not Testing Your Invoice Before Sending
 
 Send yourself a test invoice before you send it to a client. Check that the payment button works, the due date is correct, and all your business details appear properly.
+
+Keep the paperwork behind each invoice tidy with [your phone as a receipt scanner](/blog/2026-03-26-how-to-use-your-phone-camera-as-a-receipt-scanner-for-expense-tracking/), and plan client work in [Google Calendar](/blog/2026-03-21-how-to-use-google-calendar-to-organize-your-work-week-like-a-pro/).
 
 ---
 

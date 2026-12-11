@@ -5,10 +5,10 @@ description: "Learn how to save 2FA backup codes, add recovery options, and avoi
 pubDate: "2026-03-23T11:55:44.964Z"
 category: "Online Security"
 image:
-  url: "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=1200"
-  alt: "Smartphone displaying a lock screen with security authentication prompt"
-  license: "Unsplash License (free for commercial use, no attribution required)"
-  source: "https://unsplash.com/photos/a-phone-with-a-lock-on-the-screen-sitting-on-a-table-oqStl2L5oxI"
+  url: "https://images.unsplash.com/photo-1762340275855-ae8f4c2c144e?auto=format&fit=crop&w=1200&q=80"
+  alt: "Account settings screen showing a verification prompt"
+  license: "Unsplash License"
+  source: "https://unsplash.com/photos/account-preferences-screen-with-verification-prompt-hvbjTynPt7A"
 tags:
   - "two-factor authentication"
   - "account security"

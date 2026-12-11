@@ -60,6 +60,8 @@ Before jumping into fixes, it helps to understand the most common root causes. P
 | Software / Driver | Outdated drivers, corrupted print spooler, wrong default printer |
 | Network (Wireless) | Wrong Wi-Fi band, IP address conflict, firewall blocking, weak signal |
 
+If the printer connects but prints streaky or blank pages, the problem is usually ink rather than the network: see [how to clean a clogged inkjet print head](/blog/2026-03-28-how-to-clean-and-recalibrate-a-clogged-inkjet-print-head-without-buying-a-new-cartridge/). And if it keeps dropping off Wi-Fi, [improving your home Wi-Fi signal](/blog/2026-03-20-how-to-improve-wi-fi-speed-without-upgrading-your-plan/) often fixes that too.
+
 ---
 
 ## Pro Tip
