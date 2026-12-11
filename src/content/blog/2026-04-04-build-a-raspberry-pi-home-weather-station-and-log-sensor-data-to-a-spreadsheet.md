@@ -6,7 +6,7 @@ pubDate: "2026-04-04T10:01:30.081Z"
 category: "Tech Fixes"
 image:
   url: "https://images.unsplash.com/photo-1487611459768-bd414656ea10?auto=format&fit=crop&w=1200&q=80"
-  alt: "Stormy sky with dark clouds representing weather monitoring"
+  alt: "Hands typing on a laptop on a white desk next to a potted plant"
   license: "Unsplash License (free for commercial and personal use)"
   source: "https://unsplash.com/photos/time-lapse-photography-of-brown-clouds-tMI2_-r5Nfo"
 tags:

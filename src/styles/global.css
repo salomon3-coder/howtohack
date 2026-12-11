@@ -1378,3 +1378,7 @@ code {
 a.badge {
 	text-decoration: none;
 }
+
+.category-list-title {
+	margin: 2rem 0 1rem;
+}
