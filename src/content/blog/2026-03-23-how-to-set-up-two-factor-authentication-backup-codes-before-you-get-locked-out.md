@@ -206,5 +206,5 @@ Two-factor authentication is one of the best security decisions you can make for
 
 The few minutes it takes to set this up properly can save you hours — or permanent loss — of access to accounts that matter. Think of it as the digital equivalent of keeping a spare key with a trusted neighbor. You hope you never need it, but you will be very glad it exists if you do.
 
-Start today with your most important accounts: your primary email, your password manager, and any financial or work accounts. Work outward from there. Security does not have to mean inconvenience — with the right preparation, it means peace of mind.
+Start today with your most important accounts: your primary email, your [password manager](/blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/), and any financial or work accounts. Work outward from there. Security does not have to mean inconvenience — with the right preparation, it means peace of mind.
 

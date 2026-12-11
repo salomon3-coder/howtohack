@@ -118,7 +118,7 @@ If you have an important call — a job interview, a client presentation, a podc
 
 ### Rearrange Your Desk Position
 
-Hard parallel walls facing each other create the worst echo. If your desk is positioned so you're facing a bare wall at close range, try turning it so you're facing into the room instead. This alone can reduce the "boxy" sound that comes from sitting in a corner or tight space.
+Hard parallel walls facing each other create the worst [echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/). If your desk is positioned so you're facing a bare wall at close range, try turning it so you're facing into the room instead. This alone can reduce the "boxy" sound that comes from sitting in a corner or tight space.
 
 ---
 

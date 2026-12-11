@@ -33,7 +33,7 @@ draft: false
 ---
 Most people spend hundreds of dollars upgrading their webcam or ring light, then completely ignore the one thing that matters most on a video call: how they sound. Poor audio is more distracting than a blurry image. If your voice sounds muffled, echoey, or full of background noise, people will tune out — no matter how sharp your video looks.
 
-The good news is that you do not need a professional podcast setup to sound dramatically better. A simple clip-on lavalier microphone that costs around $20, combined with a few free software tools and some smart room placement, can transform your audio quality almost overnight. This guide walks you through everything you need to know, from choosing the right cheap mic to configuring free software settings that eliminate echo and background noise.
+The good news is that you do not need a professional podcast setup to sound dramatically better. A simple clip-on lavalier microphone that costs around $20, combined with a few free software tools and some smart room placement, can transform your audio quality almost overnight. This guide walks you through everything you need to know, from choosing the right cheap mic to configuring free software settings that eliminate [echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/) and background noise.
 
 Whether you are working from home, teaching online classes, or joining weekly team meetings, these practical steps will help you sound clear, confident, and professional — without spending a fortune.
 

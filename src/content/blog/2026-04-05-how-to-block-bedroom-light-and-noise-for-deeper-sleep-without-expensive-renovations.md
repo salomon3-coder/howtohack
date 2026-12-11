@@ -129,7 +129,7 @@ Pink noise and brown noise are lower-frequency alternatives to white noise that 
 
 ### Does Soundproofing Actually Work Without Renovation?
 
-True soundproofing requires adding mass (drywall, acoustic panels) and decoupling surfaces — both of which typically involve construction. However, **sound reduction** through the methods above is very achievable without renovation. You are unlikely to make a noisy apartment silent, but you can meaningfully reduce the frequency and intensity of disruptions, which is what matters for sleep quality.
+True soundproofing requires adding mass (drywall, [acoustic panels](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/)) and decoupling surfaces — both of which typically involve construction. However, **sound reduction** through the methods above is very achievable without renovation. You are unlikely to make a noisy apartment silent, but you can meaningfully reduce the frequency and intensity of disruptions, which is what matters for sleep quality.
 
 ---
 

@@ -134,7 +134,7 @@ Popular affordable options include the Blue Yeti (set to cardioid mode), the Aud
 
 ## Software Solutions as a Backup
 
-Even with good room treatment, some echo may remain. Noise suppression and echo cancellation software can handle the rest.
+Even with good room treatment, some echo may remain. [Noise suppression](/blog/2026-04-03-how-to-get-clear-audio-on-video-calls-using-a-20-lavalier-mic-and-free-software/) and echo cancellation software can handle the rest.
 
 ### Built-In Platform Tools
 

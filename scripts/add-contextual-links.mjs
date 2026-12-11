@@ -4,6 +4,7 @@
 import { readdir, readFile, writeFile } from "fs/promises";
 import { join } from "path";
 import { fileURLToPath } from "url";
+import { KEYWORDS } from "./link-keywords.mjs";
 
 const DIR = join(fileURLToPath(new URL(".", import.meta.url)), "../src/content/blog");
 const DRY = process.argv.includes("--dry-run");
@@ -27,6 +28,7 @@ for (const f of files) {
 		end,
 		title: raw.match(/^title:\s*"?(.*?)"?\s*$/m)?.[1] ?? "",
 		category: raw.match(/^category:\s*"?(.*?)"?\s*$/m)?.[1] ?? "",
+		tags: (raw.slice(0, end).match(/^tags:\s*\n((?:\s+-\s+.*\n)+)/m)?.[1] ?? "").split("\n").map((l) => l.replace(/^\s+-\s+"?|"?\s*$/g, "")).filter((t) => t.includes(" ") && t.length >= 8),
 	});
 }
 
@@ -61,14 +63,19 @@ for (const post of posts) {
 		return line.trim().length > 60 && !/^(#|\||>|\s*[-*]\s|\s*\d+\.\s)/.test(line);
 	});
 
-	const targets = posts.filter((p) => p.category === post.category && p.slug !== post.slug);
+	const linkable = (p) => p.slug !== post.slug && !body.includes(`/blog/${p.slug}/`);
+	const candidates = [
+		...posts.filter((p) => p.category === post.category && linkable(p)).map((t) => ({ t, terms: [...phrases(t.title), ...t.tags.map((x) => x.toLowerCase())] })),
+		...posts.filter(linkable).map((t) => ({ t, terms: Object.entries(KEYWORDS).find(([k]) => t.slug.includes(k))?.[1] ?? [] })),
+	];
 	const used = new Set();
-	let added = 0;
-	for (const t of targets) {
+	let added = (body.match(/\]\(\/blog\//g) ?? []).length;
+	const before = added;
+	for (const { t, terms } of candidates) {
 		if (added >= MAX_LINKS) break;
-		for (const ph of phrases(t.title)) {
+		for (const ph of terms) {
 			if (used.has(t.slug)) break;
-			const re = new RegExp(`(?<![\\[\\w-])(${esc(ph)})(?![\\w-]|\\]\\()`, "i");
+			const re = new RegExp(`(?<![\\[\\w#-])(${esc(ph)})(?![\\w-]|\\]\\()`, /[A-Z]/.test(ph) ? "" : "i");
 			const idx = lines.findIndex((l, i) => eligible[i] && re.test(l.replace(/\[[^\]]*\]\([^)]*\)/g, (m) => " ".repeat(m.length))));
 			if (idx < 0) continue;
 			lines[idx] = lines[idx].replace(re, `[$1](/blog/${t.slug}/)`);
@@ -78,8 +85,8 @@ for (const post of posts) {
 			report.push({ from: post.slug.slice(11, 60), anchor: lines[idx].match(new RegExp(`\\[(${esc(ph)})\\]`, "i"))[1], to: t.slug.slice(11, 70) });
 		}
 	}
-	total += added;
-	if (!DRY && added) await writeFile(join(DIR, post.file), post.raw.slice(0, post.end) + lines.join("\n"), "utf-8");
+	total += added - before;
+	if (!DRY && added > before) await writeFile(join(DIR, post.file), post.raw.slice(0, post.end) + lines.join("\n"), "utf-8");
 }
 
 if (DRY) {

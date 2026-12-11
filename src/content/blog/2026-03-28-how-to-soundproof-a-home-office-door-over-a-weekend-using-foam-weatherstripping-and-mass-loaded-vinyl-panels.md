@@ -127,7 +127,7 @@ This is where you make the biggest acoustic improvement to the door itself. Mass
 
 ### Step 5: Place Acoustic Foam Panels Strategically
 
-Once you have sealed the gaps and added mass to the door, address the sound that still enters the room by absorbing it before it bounces around and becomes distracting. Acoustic foam panels mounted on the wall directly behind your desk and on the wall adjacent to the door will reduce echo and make the room feel quieter overall.
+Once you have sealed the gaps and added mass to the door, address the sound that still enters the room by absorbing it before it bounces around and becomes distracting. Acoustic foam panels mounted on the wall directly behind your desk and on the wall adjacent to the door will reduce [echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/) and make the room feel quieter overall.
 
 These panels do not block sound from entering, but they improve the acoustic quality of the space significantly, which makes a real difference during calls and recordings.
 

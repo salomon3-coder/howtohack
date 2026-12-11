@@ -111,7 +111,7 @@ For most people, an **authenticator app** strikes the right balance between secu
 
 ## Step 4: Recognize and Avoid Phishing Attacks
 
-Phishing is one of the most effective ways attackers steal account credentials. A phishing attack typically involves a fake email or message that looks like it's from a trusted source — your bank, Google, or even a friend — designed to trick you into clicking a malicious link or entering your login details on a fake website.
+[Phishing](/blog/2026-03-30-how-to-spot-phishing-emails-in-your-inbox-before-you-click/) is one of the most effective ways attackers steal account credentials. A phishing attack typically involves a fake email or message that looks like it's from a trusted source — your bank, Google, or even a friend — designed to trick you into clicking a malicious link or entering your login details on a fake website.
 
 ### How to Spot a Phishing Attempt
 
@@ -194,7 +194,7 @@ Browser password managers (built into Chrome, Firefox, Safari, etc.) are conveni
 
 ## Conclusion
 
-Improving your basic online account security doesn't have to be overwhelming. By taking a few deliberate steps — creating strong unique passwords, using a password manager, enabling two-factor authentication, and staying alert to phishing — you can dramatically reduce your exposure to the most common online threats.
+Improving your basic online account security doesn't have to be overwhelming. By taking a few deliberate steps — creating strong unique passwords, using a [password manager](/blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/), enabling two-factor authentication, and staying alert to phishing — you can dramatically reduce your exposure to the most common online threats.
 
 Think of it like locking your front door. You don't need a fortress; you just need to make sure the basics are in place. Start with your most important accounts today, and build from there. Security is a habit, not a one-time fix.
 

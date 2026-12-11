@@ -53,7 +53,7 @@ This guide walks you through everything you need to know — from clearing old c
 
 When you move into a previously owned home, you have no way of knowing how many remotes were programmed to that opener. The previous owners may have given codes to house sitters, dog walkers, cleaning services, or relatives. Even if they were diligent about collecting remotes, rolling-code technology aside, older systems can still be vulnerable.
 
-Beyond security, resetting the opener also gives you a clean slate. You can program your own remotes, set a new keypad PIN, and integrate the system with your smart home devices — all on your own terms.
+Beyond security, resetting the opener also gives you a clean slate. You can program your own remotes, set a new keypad PIN, and integrate the system with your [smart home devices](/blog/2026-03-21-how-to-set-up-a-guest-wi-fi-network-at-home-to-keep-your-devices-safer/) — all on your own terms.
 
 ### What Happens If You Don't Reset It?
 
@@ -172,7 +172,7 @@ Yes. If the previous owner programmed their garage code into the HomeLink system
 
 ## Pro Tip
 
-**Write down your new keypad PIN and store it somewhere secure** — not on a sticky note in the garage. Consider using a password manager or storing it with your other important home documents. Also, take a photo of your opener's model label before you put the ladder away. You'll thank yourself later when you need to order a replacement remote or look up troubleshooting steps.
+**Write down your new keypad PIN and store it somewhere secure** — not on a sticky note in the garage. Consider using a [password manager](/blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/) or storing it with your other important home documents. Also, take a photo of your opener's model label before you put the ladder away. You'll thank yourself later when you need to order a replacement remote or look up troubleshooting steps.
 
 ---
 

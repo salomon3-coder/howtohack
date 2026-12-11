@@ -79,7 +79,7 @@ Organizing clutter without deleting first is like tidying a room by pushing junk
 
 ### How to Find the Biggest Space Wasters
 
-On **Windows**, open File Explorer, right-click your main drive, and choose Properties → Disk Cleanup. On **macOS**, go to Apple Menu → About This Mac → Storage → Manage. Both tools surface large files, downloads, and duplicates without third-party software.
+On **Windows**, open File Explorer, right-click your main drive, and choose Properties → [Disk Cleanup](/blog/2026-03-20-how-to-remove-temporary-files-safely-on-windows-and-mac/). On **macOS**, go to Apple Menu → About This Mac → Storage → Manage. Both tools surface large files, downloads, and duplicates without third-party software.
 
 ---
 

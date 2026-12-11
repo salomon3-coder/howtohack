@@ -92,7 +92,7 @@ Storage Sense is a modern, automated alternative to Disk Cleanup.
 3. Click **Run Storage Sense now** to perform an immediate cleanup.
 4. You can also configure it to run daily, weekly, or monthly.
 
-Storage Sense can also be set to automatically empty the Recycle Bin and delete files from your Downloads folder that haven't been opened in a specified number of days.
+Storage Sense can also be set to automatically empty the Recycle Bin and delete files from your [Downloads folder](/blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/) that haven't been opened in a specified number of days.
 
 ### Method 3: Manually Deleting the Temp Folder
 

@@ -33,7 +33,7 @@ howToSteps:
   - "Run a brief audio test with dialogue-heavy content and adjust the soundbar angle (tilt slightly upward if your model supports it) until voices sound clear and centered at your seating position."
 draft: false
 ---
-If you've just picked up an affordable soundbar to replace your TV's built-in speakers, you're already making a smart upgrade. Even a budget-friendly soundbar can dramatically improve your listening experience — but only if you place it correctly. Poor placement can muffle dialogue, create echo, or make the audio feel disconnected from the picture on screen.
+If you've just picked up an affordable soundbar to replace your TV's built-in speakers, you're already making a smart upgrade. Even a budget-friendly soundbar can dramatically improve your listening experience — but only if you place it correctly. Poor placement can muffle dialogue, create [echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/), or make the audio feel disconnected from the picture on screen.
 
 The good news is that getting great sound from a budget soundbar doesn't require an acoustics degree or expensive equipment. A few thoughtful decisions about where and how you position your soundbar can make the difference between mediocre audio and a genuinely immersive experience. This guide walks you through everything you need to know, from basic positioning rules to room-specific tips.
 

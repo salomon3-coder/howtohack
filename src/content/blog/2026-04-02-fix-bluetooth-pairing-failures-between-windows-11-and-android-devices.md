@@ -102,7 +102,7 @@ A corrupted or outdated driver is responsible for a large share of pairing failu
 5. If Windows reports the driver is up to date but pairing still fails, choose **Uninstall device** instead, check the box to **Delete the driver software for this device**, and restart your PC.
 6. Windows 11 will reinstall a clean driver on the next boot.
 
-**Pro tip:** Visit your laptop manufacturer's support page (Dell, HP, Lenovo, ASUS, etc.) and download the Bluetooth driver directly. Manufacturer-supplied drivers are often newer and better tested than what Windows Update provides.
+**Pro tip:** Visit your laptop manufacturer's support page (Dell, HP, Lenovo, ASUS, etc.) and download the Bluetooth driver directly. Manufacturer-supplied drivers are often newer and better tested than what [Windows Update](/blog/2026-03-29-how-to-pause-and-schedule-windows-updates-so-they-never-interrupt-your-workday/) provides.
 
 ---
 
