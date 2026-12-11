@@ -28,7 +28,7 @@ howToSteps:
   - "While traveling, use only your own wall charger or a USB data blocker when charging in public spaces, connect to hotel or airport Wi-Fi only through a trusted VPN, and keep Bluetooth disabled when not in active use."
 draft: false
 ---
-Traveling internationally is exciting, but it can quickly turn stressful the moment you realize your laptop charger is smoking because you plugged it into the wrong outlet, or your phone data was compromised on a sketchy airport Wi-Fi network. Electronics are among the most important things we pack, and yet they are often the least carefully prepared for.
+Traveling internationally is exciting, but it can quickly turn stressful the moment you realize your laptop charger is smoking because you plugged it into the wrong outlet, or your phone data was compromised on a sketchy airport [Wi-Fi network](/blog/2026-03-21-how-to-set-up-a-guest-wi-fi-network-at-home-to-keep-your-devices-safer/). Electronics are among the most important things we pack, and yet they are often the least carefully prepared for.
 
 Whether you are heading to Europe, Southeast Asia, South America, or anywhere else, understanding the basics of international voltage standards, plug adapter types, and data security practices can save you from expensive mistakes and serious privacy risks. This guide walks you through everything you need to know before you leave home and while you are on the road.
 

@@ -56,7 +56,7 @@ The good news is that consolidating your cloud photo libraries is entirely doabl
 
 Most people do not choose to spread their photos across three platforms — it just happens. Apple devices default to iCloud. Android phones push photos to Google Photos. Windows computers quietly back up to OneDrive. Each service does its job well in isolation, but none of them talk to each other natively.
 
-Add in a few phone upgrades, a shared family album, and a few years of automatic backups, and suddenly you have three overlapping libraries with no clear master copy. Before you can organize anything, you need to understand exactly what you are working with.
+Add in a few phone upgrades, a shared family album, and a few years of [automatic backups](/blog/2026-03-20-how-to-set-up-automatic-backups-for-personal-files-step-by-step-guide/), and suddenly you have three overlapping libraries with no clear master copy. Before you can organize anything, you need to understand exactly what you are working with.
 
 ### Taking Stock of What You Have
 
@@ -116,7 +116,7 @@ Once everything is downloaded, you have a single opportunity to clean house befo
 
 ### Folder Naming Conventions That Actually Work
 
-A consistent folder structure saves enormous headaches later. A widely recommended approach is:
+A consistent [folder structure](/blog/2026-03-29-stop-losing-files-a-folder-structure-system-that-actually-sticks/) saves enormous headaches later. A widely recommended approach is:
 
 ```
 Photos/

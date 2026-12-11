@@ -191,7 +191,7 @@ Upgrade your router first. Most ISPs provide basic, older router hardware, and a
 
 ## Conclusion
 
-Before you call your ISP to upgrade your plan, work through these seven fixes. In most homes, simply moving the router to a better location, switching to the 5 GHz band, and changing the Wi-Fi channel will produce a dramatic improvement — often rivaling a plan upgrade at zero cost. Start with the easiest steps (restart, reposition) and work toward the more technical ones (QoS, channel selection) only if the simpler fixes are not enough.
+Before you [call your ISP](/blog/2026-03-22-how-to-call-your-isp-and-actually-get-a-lower-internet-bill-this-month/) to upgrade your plan, work through these seven fixes. In most homes, simply moving the router to a better location, switching to the 5 GHz band, and changing the Wi-Fi channel will produce a dramatic improvement — often rivaling a plan upgrade at zero cost. Start with the easiest steps (restart, reposition) and work toward the more technical ones (QoS, channel selection) only if the simpler fixes are not enough.
 
 ---
 

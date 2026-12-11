@@ -79,7 +79,7 @@ Windows are the primary source of unwanted light in most bedrooms. Here is a tie
 
 ### Seal the Gaps Around Your Door
 
-A bedroom door with a gap at the bottom can let in hallway light (and noise). A simple **door draft stopper** — either a fabric tube you slide under the door or an adhesive door sweep — costs under $15 and takes five minutes to install. For light coming through the sides of the door frame, self-adhesive foam weatherstripping fills the gap and is completely removable.
+A bedroom door with a gap at the bottom can let in hallway light (and noise). A simple **door draft stopper** — either a fabric tube you slide under the door or an adhesive door sweep — costs under $15 and takes five minutes to install. For light coming through the sides of the door frame, self-adhesive [foam weatherstripping](/blog/2026-03-28-how-to-soundproof-a-home-office-door-over-a-weekend-using-foam-weatherstripping-and-mass-loaded-vinyl-panels/) fills the gap and is completely removable.
 
 ### Deal With Internal Light Sources
 

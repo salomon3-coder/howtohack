@@ -135,7 +135,7 @@ const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 			}
 			<article class="post">
 				<nav class="breadcrumb" aria-label="Breadcrumb">
-					<a href="/">Home</a> › <a href="/blog/">Blog</a> › <span>{post.data.category}</span>
+					<a href="/">Home</a> › <a href="/blog/">Blog</a> › <span aria-current="page">{post.data.seoTitle ?? post.data.title}</span>
 				</nav>
 				<p class="meta-line">
 					<span class="badge">{post.data.category}</span>

@@ -168,7 +168,7 @@ This verification step takes about 10–15 minutes and is the most important par
 
 ## Step 5: Secure Your New Bitwarden Vault
 
-Before you retire your old password manager, lock down your Bitwarden account properly.
+Before you retire your old [password manager](/blog/2026-04-05-switch-to-a-password-manager-and-import-all-your-logins-in-one-evening/), lock down your Bitwarden account properly.
 
 ### Set a Strong Master Password
 

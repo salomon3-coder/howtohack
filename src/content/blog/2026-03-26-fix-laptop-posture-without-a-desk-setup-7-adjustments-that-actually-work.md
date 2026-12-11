@@ -36,7 +36,7 @@ draft: false
 ---
 Working from a laptop has become the norm for millions of people, whether you're a remote employee, a freelancer, or a student. The freedom to work from anywhere sounds great in theory — until your neck starts aching, your shoulders creep up toward your ears, and you realize you've been hunched over a screen for three hours straight.
 
-The problem is that most posture advice assumes you have a proper ergonomic desk setup: a monitor at eye level, a separate keyboard, an adjustable chair. But what if you're working from a couch, a kitchen table, or even your bed? The good news is that you don't need expensive equipment to make meaningful improvements. Small, practical adjustments can dramatically reduce strain and help you feel better at the end of a long work session.
+The problem is that most posture advice assumes you have a proper [ergonomic desk setup](/blog/2026-04-01-budget-ergonomic-desk-setup-under-300-for-8-hour-workdays/): a monitor at eye level, a separate keyboard, an adjustable chair. But what if you're working from a couch, a kitchen table, or even your bed? The good news is that you don't need expensive equipment to make meaningful improvements. Small, practical adjustments can dramatically reduce strain and help you feel better at the end of a long work session.
 
 This guide walks you through seven adjustments that actually work in real-world, non-ideal environments — no standing desk required.
 

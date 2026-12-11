@@ -77,7 +77,7 @@ Windows performance degrades noticeably when your drive is nearly full. As a gen
 3. Check boxes for Temporary files, Recycle Bin, Thumbnails, and Delivery Optimization Files.
 4. Click **Clean up system files** for even more space.
 
-You can also go to **Settings > System > Storage** and enable **Storage Sense**, which automatically removes temporary files and empties the Recycle Bin on a schedule.
+You can also go to **Settings > System > Storage** and enable **Storage Sense**, which automatically removes [temporary files](/blog/2026-03-20-how-to-remove-temporary-files-safely-on-windows-and-mac/) and empties the Recycle Bin on a schedule.
 
 ---
 
@@ -120,7 +120,7 @@ If your laptop has limited RAM (4 GB or less), Windows uses a portion of your ha
 
 ## Fix 6: Update Windows and Drivers
 
-Outdated drivers — especially graphics and chipset drivers — can cause significant performance issues. Windows updates also include stability and performance patches.
+Outdated drivers — especially graphics and chipset drivers — can cause significant performance issues. [Windows updates](/blog/2026-03-29-how-to-pause-and-schedule-windows-updates-so-they-never-interrupt-your-workday/) also include stability and performance patches.
 
 **How to do it:**
 1. Go to **Settings > Windows Update** and install all pending updates.

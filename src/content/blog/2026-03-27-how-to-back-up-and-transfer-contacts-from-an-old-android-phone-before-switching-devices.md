@@ -58,7 +58,7 @@ Taking 10–15 minutes to properly back up your contacts before switching device
 
 ## Method 1: Back Up Contacts Using Your Google Account
 
-This is the most seamless method and works across virtually all Android devices.
+This is the most seamless method and works across virtually all [Android devices](/blog/2026-04-02-fix-bluetooth-pairing-failures-between-windows-11-and-android-devices/).
 
 ### Step 1: Make Sure Contacts Are Syncing to Google
 

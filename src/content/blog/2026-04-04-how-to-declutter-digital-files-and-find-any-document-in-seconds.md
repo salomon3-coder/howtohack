@@ -30,7 +30,7 @@ draft: false
 ---
 If you have ever spent ten frustrating minutes hunting for a single PDF — a tax return, a signed contract, a photo from last year's trip — you already know the cost of a disorganized digital life. The problem is not that you have too many files. The problem is that those files were never given a home. Without a consistent system, every saved document becomes a tiny gamble: will you find it when you need it, or will it vanish into the abyss of a Downloads folder that hasn't been touched since 2019?
 
-The good news is that fixing this does not require expensive software, a weekend retreat, or a computer science degree. A few deliberate decisions about folder structure, file naming, and search habits can transform the way you interact with your computer. Once the system is in place, maintaining it takes almost no effort at all.
+The good news is that fixing this does not require expensive software, a weekend retreat, or a computer science degree. A few deliberate decisions about [folder structure](/blog/2026-03-29-stop-losing-files-a-folder-structure-system-that-actually-sticks/), file naming, and search habits can transform the way you interact with your computer. Once the system is in place, maintaining it takes almost no effort at all.
 
 This guide walks you through every practical step — from deleting the obvious junk to building a folder hierarchy that actually matches how your brain works, to using built-in search tools so powerfully that you can surface any document in under five seconds.
 
@@ -235,7 +235,7 @@ It depends on the service and your settings. For highly sensitive documents (pas
 
 ## Conclusion
 
-Decluttering your digital files is not a one-time event — it is a small set of habits applied consistently. Start by deleting the obvious waste, then build a simple three-level folder structure that reflects how you actually think about your life and work. Name every file with a date prefix and a clear description so search tools can surface it instantly. Learn two or three keyboard shortcuts for your OS's built-in search, and set a 15-minute monthly appointment to process your Inbox folder.
+Decluttering your digital files is not a one-time event — it is a small set of habits applied consistently. Start by deleting the obvious waste, then build a simple three-level folder structure that reflects how you actually think about your life and work. Name every file with a date prefix and a clear description so search tools can surface it instantly. Learn two or three [keyboard shortcuts](/blog/2026-03-20-save-time-every-day-with-practical-keyboard-shortcuts/) for your OS's built-in search, and set a 15-minute monthly appointment to process your Inbox folder.
 
 The payoff is disproportionate to the effort. Once the system is running, you will spend less time searching, feel less mental friction when saving new files, and have genuine confidence that important documents are exactly where you expect them to be. That is a small but meaningful upgrade to your daily life — and it starts with a single folder rename.
 

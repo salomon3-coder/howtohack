@@ -131,7 +131,7 @@ This won't reduce your usage on its own, but it prevents the unpleasant surprise
 
 ### Google Photos and Cloud Backup
 
-By default, Google Photos may back up over mobile data. To restrict it:
+By default, [Google Photos](/blog/2026-03-25-how-to-merge-and-organize-cloud-photos-across-google-photos-icloud-and-onedrive-without-losing-originals/) may back up over mobile data. To restrict it:
 
 1. Open Google Photos > tap your profile picture > **Photos settings**.
 2. Tap **Backup**.

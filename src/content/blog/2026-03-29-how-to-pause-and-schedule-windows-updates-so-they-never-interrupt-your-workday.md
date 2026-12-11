@@ -132,7 +132,7 @@ After making changes, run `gpupdate /force` in Command Prompt to apply them imme
 
 ## Method 5: Metered Connection (Use With Caution)
 
-Marking your network connection as **metered** tells Windows to limit background data usage, which includes pausing automatic update downloads.
+Marking your network connection as **metered** tells Windows to limit background [data usage](/blog/2026-03-28-how-to-cut-android-mobile-data-usage-without-disabling-apps-you-actually-use/), which includes pausing automatic update downloads.
 
 1. Go to **Settings → Network & Internet → Wi-Fi** (or Ethernet).
 2. Click your connection name → **Properties**.

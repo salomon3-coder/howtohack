@@ -32,7 +32,7 @@ If you have ever spent ten frustrating minutes hunting for a file you *know* you
 
 The good news is that you do not need a complicated app, a premium subscription, or a weekend-long reorganization project to fix this. What you need is a simple, repeatable folder structure that works with the way your brain already thinks. Once it is in place, finding any document in under 30 seconds becomes completely realistic — not a productivity-guru fantasy.
 
-This guide will walk you through exactly how to build that system, how to declutter the digital files you already have, and how to maintain the whole thing without it falling apart after two weeks.
+This guide will walk you through exactly how to build that system, how to declutter the [digital files](/blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/) you already have, and how to maintain the whole thing without it falling apart after two weeks.
 
 ---
 

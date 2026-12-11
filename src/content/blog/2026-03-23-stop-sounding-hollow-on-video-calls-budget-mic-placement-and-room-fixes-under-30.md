@@ -123,7 +123,7 @@ Hard parallel walls facing each other create the worst echo. If your desk is pos
 
 ## Software Fixes to Use Alongside Cheap Gear
 
-Hardware and room treatment do the heavy lifting, but free software tools can clean up what remains:
+Hardware and room treatment do the heavy lifting, but [free software](/blog/2026-04-03-how-to-get-clear-audio-on-video-calls-using-a-20-lavalier-mic-and-free-software/) tools can clean up what remains:
 
 - **Krisp** (free tier available) uses AI to remove background noise and some reverb in real time.
 - **NVIDIA RTX Voice** (free, requires NVIDIA GPU) does similar noise suppression.

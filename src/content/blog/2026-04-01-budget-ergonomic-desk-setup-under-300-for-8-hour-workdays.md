@@ -32,7 +32,7 @@ draft: false
 ---
 Spending eight or more hours at a desk every day takes a real toll on your body — especially when your workspace wasn't designed with comfort in mind. Back pain, wrist strain, neck stiffness, and eye fatigue are all common complaints among remote workers, students, and office professionals who haven't invested in proper ergonomic equipment. The good news is that you don't need to spend thousands of dollars to build a workspace that actually supports your body.
 
-Many people assume that ergonomic furniture and accessories are luxury items reserved for corporate offices or high-budget home setups. That's simply not true. With a thoughtful approach and a budget of around $300, you can assemble a desk setup that dramatically reduces physical discomfort and helps you stay focused and productive throughout the entire workday. This guide walks you through every component you need, what to prioritize, and how to make smart trade-offs without sacrificing your health.
+Many people assume that ergonomic furniture and accessories are luxury items reserved for corporate offices or high-budget home setups. That's simply not true. With a thoughtful approach and a budget of around $300, you can assemble a [desk setup](/blog/2026-03-26-fix-laptop-posture-without-a-desk-setup-7-adjustments-that-actually-work/) that dramatically reduces physical discomfort and helps you stay focused and productive throughout the entire workday. This guide walks you through every component you need, what to prioritize, and how to make smart trade-offs without sacrificing your health.
 
 ---
 

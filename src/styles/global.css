@@ -1213,7 +1213,7 @@ code {
 }
 
 .author-byline__sep {
-	color: var(--line);
+	color: var(--muted);
 }
 
 .author-byline__bio {
@@ -1294,18 +1294,18 @@ code {
 	color: var(--muted);
 }
 
-/* ----- AdSense: reserve space so late-loading ads don't shift content ----- */
+/* ----- AdSense: reserve space only inside manual .ad-slot containers (Auto ads/anchors untouched) ----- */
 .ad-slot {
 	display: block;
 	min-height: 280px;
 	margin: 1.5rem 0;
 }
 
-ins.adsbygoogle {
+.ad-slot ins.adsbygoogle {
 	display: block;
 	min-height: 280px;
 }
 
-ins.adsbygoogle[data-ad-status="unfilled"] {
+.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
 	min-height: 0;
 }
