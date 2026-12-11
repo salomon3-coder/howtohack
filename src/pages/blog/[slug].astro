@@ -49,20 +49,25 @@ const ogImage = imageUrl && isUnsplash
 	? (() => { const u = new URL(imageUrl); u.searchParams.set("w", "1200"); u.searchParams.set("h", "630"); u.searchParams.set("fit", "crop"); return u.toString(); })()
 	: imageUrl;
 
-// Related guides: same category first, then same tags, up to 4, excluding current post
-const allPosts = await getCollection("blog", ({ data }) => !data.draft);
-const currentTags = new Set(post.data.tags);
-const related = allPosts
-	.filter((p) => (p.slug ?? p.id).replace(/\.md$/, "") !== postSlug)
-	.map((p) => {
-		const tagOverlap = p.data.tags.filter((t) => currentTags.has(t)).length;
-		const sameCategory = p.data.category === post.data.category ? 2 : 0;
-		return { post: p, score: sameCategory + tagOverlap };
-	})
-	.filter((x) => x.score > 0)
-	.sort((a, b) => b.score - a.score)
-	.slice(0, 4)
-	.map((x) => x.post);
+// Related guides: same-category posts that follow this one (circularly, by date) so every post
+// receives inbound links; then fill from other categories by tag overlap.
+const slugOf = (p: { slug?: string; id: string }) => (p.slug ?? p.id).replace(/\.md$/, "");
+const allPosts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
+	(a, b) => a.data.pubDate.getTime() - b.data.pubDate.getTime() || slugOf(a).localeCompare(slugOf(b)),
+);
+const sameCat = allPosts.filter((p) => p.data.category === post.data.category);
+const myIndex = sameCat.findIndex((p) => slugOf(p) === postSlug);
+const related = Array.from({ length: Math.min(4, sameCat.length - 1) }, (_, k) => sameCat[(myIndex + k + 1) % sameCat.length]);
+if (related.length < 4) {
+	const currentTags = new Set(post.data.tags);
+	const fill = allPosts
+		.filter((p) => p.data.category !== post.data.category)
+		.map((p) => ({ p, overlap: p.data.tags.filter((t) => currentTags.has(t)).length }))
+		.sort((a, b) => b.overlap - a.overlap)
+		.slice(0, 4 - related.length)
+		.map((x) => x.p);
+	related.push(...fill);
+}
 
 // Article structured data (HowTo removed — no longer shown as rich result)
 const articleSchema = {
