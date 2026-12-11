@@ -113,7 +113,7 @@ const breadcrumbSchema = {
 const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 ---
 
-<Layout title={post.data.title} description={post.data.description} schema={schema} image={imageUrl} type="article">
+<Layout title={post.data.title} seoTitle={post.data.seoTitle} description={post.data.description} schema={schema} image={imageUrl} type="article">
 	<main>
 		<div class="post-layout">
 			{
