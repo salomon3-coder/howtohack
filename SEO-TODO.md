@@ -96,6 +96,5 @@ robots.txt", otherwise Cloudflare keeps blocking the search bots the file now al
 - [x] Cloudflare Pages build command is `npm run build` on `main`; AI Crawl Control: search allowed, training blocked.
 - [x] Search Console: sitemap resubmitted; indexing requested for Raspberry Pi, home, squeaky hinge, bedroom,
       2FA, keyboard shortcuts (and probably cloud photos) before the daily quota ran out.
-- [ ] Next day: request indexing for automatic backups, Wi-Fi speed, password manager (and cloud photos if
-      it shows no recent request).
+- [x] 2026-12-12: indexing requested for automatic backups, Wi-Fi speed, password manager and cloud photos.
 - [ ] In 2–4 weeks: Search Console → Pages: check whether "Crawled – currently not indexed" drops.
