@@ -2,20 +2,16 @@
 /**
  * AdSense — set PUBLIC_ADSENSE_CLIENT in Cloudflare Pages (e.g. ca-pub-1234567890123456).
  * Omit to disable. Pair with public/ads.txt (same publisher ID).
- * Auto ads: this script alone can let Google place units; you can also add <ins> units later.
+ * Manual units live in AdSlot.astro; in-page Auto ads are controlled from the AdSense console.
  */
-let client = import.meta.env.PUBLIC_ADSENSE_CLIENT?.trim() ?? "";
-if (client.startsWith("pub-") && !client.startsWith("ca-pub-")) {
-	client = `ca-${client}`;
-}
-const enabled = client.startsWith("ca-pub-") && client.length > 10;
+import { ADSENSE_CLIENT } from "../data/adsense";
 ---
 
 {
-	enabled && (
+	ADSENSE_CLIENT && (
 		<script
 			async
-			src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`}
+			src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(ADSENSE_CLIENT)}`}
 			crossorigin="anonymous"
 		/>
 	)

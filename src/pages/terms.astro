@@ -1,16 +1,18 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
+// Sitemap lastmod (astro.config.mjs). Change it whenever the text of this page changes.
+const updatedDate = "2026-03-23";
 const pageTitle = "Terms of Use | HowToHack";
 const pageDescription = "Terms and conditions for using howtohack.net content.";
 ---
 
-<Layout title={pageTitle} description={pageDescription}>
+<Layout title={pageTitle} description={pageDescription} thirdParty={false}>
 	<main>
 		<article class="post">
 			<p class="eyebrow">Legal</p>
 			<h1>Terms of Use</h1>
-			<p class="muted">Last updated: 2026-03-23</p>
+			<p class="muted">Last updated: {updatedDate}</p>
 
 			<h2>Use of content</h2>
 			<p>

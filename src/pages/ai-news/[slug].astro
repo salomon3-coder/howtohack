@@ -1,0 +1,71 @@
+---
+import { render } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import AiDisclosure from "../../components/AiDisclosure.astro";
+import { editionDate, formatNewsDate, getNews, newsPath, type Edition } from "../../utils/news";
+
+export async function getStaticPaths() {
+	return (await getNews()).map((edition) => ({ params: { slug: edition.id }, props: { edition } }));
+}
+
+const { edition } = Astro.props as { edition: Edition };
+const { title, seoTitle, description, pubDate, updatedDate, model, aiGenerated, sources } = edition.data;
+const { Content } = await render(edition);
+const url = `https://howtohack.net${newsPath(edition)}`;
+const dateLabel = editionDate(edition);
+
+const schema = [
+	{
+		"@context": "https://schema.org",
+		"@type": "NewsArticle",
+		headline: title,
+		description,
+		datePublished: pubDate.toISOString(),
+		dateModified: (updatedDate ?? pubDate).toISOString(),
+		mainEntityOfPage: url,
+		author: { "@type": "Organization", name: "HowToHack AI News Desk", url: "https://howtohack.net/ai-news/" },
+		publisher: {
+			"@type": "Organization",
+			name: "HowToHack",
+			url: "https://howtohack.net",
+			logo: { "@type": "ImageObject", url: "https://howtohack.net/brand/logo-mark.svg" },
+		},
+		isBasedOn: sources.map((s) => s.url),
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "BreadcrumbList",
+		itemListElement: [
+			{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
+			{ "@type": "ListItem", position: 2, name: "AI News", item: "https://howtohack.net/ai-news/" },
+			{ "@type": "ListItem", position: 3, name: dateLabel, item: url },
+		],
+	},
+];
+---
+
+<Layout title={title} seoTitle={seoTitle} description={description} schema={schema} type="article" publishedTime={pubDate} modifiedTime={updatedDate}>
+	<main>
+		<article class="post">
+			<nav class="breadcrumb" aria-label="Breadcrumb">
+				<a href="/">Home</a> › <a href="/ai-news/">AI News</a> › <span aria-current="page">{dateLabel}</span>
+			</nav>
+			<p class="meta-line">
+				<a class="badge" href="/ai-news/">AI News</a>
+				<time datetime={pubDate.toISOString()}>{dateLabel}</time>
+				{updatedDate && <span class="meta-updated">· Updated <time datetime={updatedDate.toISOString()}>{formatNewsDate(updatedDate)}</time></span>}
+				<span>By HowToHack AI News Desk</span>
+			</p>
+			<h1>{title}</h1>
+			{aiGenerated && <AiDisclosure date={dateLabel} model={model} />}
+			<Content />
+			<section aria-labelledby="sources">
+				<h2 id="sources">Sources</h2>
+				<ul>
+					{sources.map((s) => <li><a href={s.url} rel="noopener">{s.name}</a></li>)}
+				</ul>
+			</section>
+			<p><a href="/ai-news/">← All AI news</a></p>
+		</article>
+	</main>
+</Layout>

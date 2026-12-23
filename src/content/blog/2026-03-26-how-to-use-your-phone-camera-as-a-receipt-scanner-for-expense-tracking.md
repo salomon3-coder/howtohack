@@ -154,7 +154,7 @@ Once scanned and organized, you have several export paths depending on your work
 - **Direct integration**: If your scanning app connects to QuickBooks, Xero, or FreshBooks, receipts can be matched to transactions automatically.
 - **Google Sheets**: If you use Google Drive scanning, you can pull OCR data into a Sheets template for a lightweight expense tracker.
 
-Scanned receipts are most useful when they land in an organised place: see [a folder system for finding any document](/blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/). Freelancers can attach them to [invoices in PayPal and Wave](/blog/2026-03-31-how-to-read-your-freelance-invoice-settings-in-paypal-and-wave-to-get-paid-faster/).
+Scanned receipts are most useful when they land in an organised place: see [a folder system for finding any document](/blog/2026-04-04-how-to-declutter-digital-files-and-find-any-document-in-seconds/). Freelancers can attach them to invoices in PayPal and Wave.
 
 ---
 

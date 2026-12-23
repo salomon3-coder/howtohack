@@ -1,0 +1,43 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import NewsList from "../../components/NewsList.astro";
+import { getNews } from "../../utils/news";
+
+// Sitemap lastmod while there are no editions (astro.config.mjs); afterwards the newest edition sets it.
+const updatedDate = "2026-12-23";
+const news = await getNews();
+const description =
+	"A daily digest of the most relevant AI news, written by an AI model from linked sources and labelled as such.";
+const schema = [
+	{
+		"@context": "https://schema.org",
+		"@type": "CollectionPage",
+		name: "AI News",
+		description,
+		url: "https://howtohack.net/ai-news/",
+		dateModified: (news[0]?.data.updatedDate ?? news[0]?.data.pubDate ?? new Date(updatedDate)).toISOString(),
+	},
+	{
+		"@context": "https://schema.org",
+		"@type": "BreadcrumbList",
+		itemListElement: [
+			{ "@type": "ListItem", position: 1, name: "Home", item: "https://howtohack.net/" },
+			{ "@type": "ListItem", position: 2, name: "AI News", item: "https://howtohack.net/ai-news/" },
+		],
+	},
+];
+---
+
+<Layout title="AI News: Daily Digest | HowToHack" description={description} schema={schema}>
+	<main>
+		<header class="category-header">
+			<h1>AI News</h1>
+			<p class="category-intro">
+				The day's AI news in one short read. Every edition is written by an AI model, links its sources and is
+				published automatically, without human review.
+			</p>
+			<p><a href="/ai-news/rss.xml">RSS feed</a></p>
+		</header>
+		<NewsList news={news} page={1} />
+	</main>
+</Layout>

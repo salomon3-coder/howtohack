@@ -146,7 +146,7 @@ The `libgpiod2` package is a system dependency that the CircuitPython DHT librar
 
 ## Writing the Data Logging Script
 
-If you use the sensors outdoors, [a balcony container garden](/blog/2026-04-01-balcony-vegetable-container-garden-for-beginners-with-limited-space/) is a fun place to put the data to use. Back up your SD card and logs with [automatic backups](/blog/2026-03-20-how-to-set-up-automatic-backups-for-personal-files-step-by-step-guide/).
+If you use the sensors outdoors, a balcony container garden is a fun place to put the data to use. Back up your SD card and logs with [automatic backups](/blog/2026-03-20-how-to-set-up-automatic-backups-for-personal-files-step-by-step-guide/).
 
 ## Pro Tip
 

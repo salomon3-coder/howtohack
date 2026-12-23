@@ -9,6 +9,7 @@
 	--line: #e4dfd6;
 	--brand: #0f766e;
 	--brand-hover: #115e59;
+	--on-brand: #ffffff;
 	--accent-warm: #ea580c;
 	--accent-soft: #ccfbf1;
 	--radius: 18px;
@@ -27,6 +28,7 @@
 	--line: #1f2937;
 	--brand: #2dd4bf;
 	--brand-hover: #5eead4;
+	--on-brand: #042f2e;
 	--accent-warm: #fb923c;
 	--accent-soft: rgba(45, 212, 191, 0.12);
 	--shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
@@ -212,12 +214,6 @@ a:hover {
 	color: var(--muted);
 }
 
-.grid {
-	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-	gap: 1.1rem;
-}
-
 .card h3 {
 	margin: 0.3rem 0 0.6rem;
 	line-height: 1.3;
@@ -240,7 +236,7 @@ a:hover {
 	justify-content: center;
 	gap: 0.35rem;
 	background: var(--brand);
-	color: #fff;
+	color: var(--on-brand);
 	border-radius: 999px;
 	padding: 0.65rem 1.25rem;
 	font-weight: 700;
@@ -251,7 +247,7 @@ a:hover {
 
 .btn:hover {
 	background: var(--brand-hover);
-	color: #fff;
+	color: var(--on-brand);
 	text-decoration: none;
 	transform: translateY(-1px);
 	box-shadow: 0 8px 24px rgba(13, 148, 136, 0.35);
@@ -273,7 +269,7 @@ a:hover {
 
 .btn--light {
 	background: #fff;
-	color: var(--text);
+	color: #0c1222;
 	border-color: transparent;
 }
 
@@ -391,83 +387,11 @@ a:hover {
 	border-color: rgba(45, 212, 191, 0.35);
 }
 
-.featured {
-	background: linear-gradient(130deg, #0f172a, #1e293b 55%, #334155);
-	color: #f8fafc;
-	padding: 1.55rem;
-	border-radius: var(--radius);
-	margin: 1rem 0 1.2rem;
-	box-shadow: 0 16px 36px rgba(15, 23, 42, 0.25);
-}
-
-.featured .muted {
-	color: #cbd5e1;
-}
-
-.featured a {
-	color: #f8fafc;
-}
-
-.featured .badge {
-	background: rgba(94, 234, 212, 0.18);
-	color: #99f6e4;
-	border-color: rgba(94, 234, 212, 0.3);
-}
-
 .hero-actions {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 0.65rem;
 	margin-top: 1rem;
-}
-
-.btn.secondary {
-	background: #ffffff;
-	color: var(--text);
-	border: 1px solid #cbd5e1;
-}
-
-.btn.secondary:hover {
-	background: #f8fafc;
-	color: var(--text);
-}
-
-.split {
-	display: grid;
-	grid-template-columns: 1.2fr 0.8fr;
-	gap: 1rem;
-	align-items: stretch;
-	margin-bottom: 1rem;
-}
-
-.panel {
-	background: var(--surface);
-	border: 1px solid var(--line);
-	border-radius: var(--radius);
-	padding: 1rem 1.1rem;
-	box-shadow: var(--shadow);
-}
-
-.panel h3 {
-	margin-top: 0;
-}
-
-.mini-list {
-	list-style: none;
-	padding: 0;
-	margin: 0;
-	display: grid;
-	gap: 0.6rem;
-}
-
-.mini-list li {
-	padding-bottom: 0.55rem;
-	border-bottom: 1px dashed #e2e8f0;
-}
-
-.mini-list li:last-child {
-	border-bottom: 0;
-	padding-bottom: 0;
 }
 
 blockquote {
@@ -484,12 +408,19 @@ code {
 	border-radius: 6px;
 }
 
-:root[data-theme="dark"] .featured {
-	background: linear-gradient(140deg, #0f172a, #1f2937 55%, #111827);
+/* Code blocks bring their own dark theme (shikiConfig in astro.config.mjs). */
+pre code {
+	background: transparent;
+	padding: 0;
+}
+
+pre.astro-code {
+	padding: 1rem;
+	border-radius: var(--radius-sm);
 }
 
 :root[data-theme="dark"] blockquote,
-:root[data-theme="dark"] code {
+:root[data-theme="dark"] :not(pre) > code {
 	background: #111827;
 }
 
@@ -554,7 +485,7 @@ code {
 
 .page-pill.active {
 	background: var(--brand);
-	color: #fff;
+	color: var(--on-brand);
 	border-color: transparent;
 }
 
@@ -675,6 +606,7 @@ code {
 
 .home-collage__img {
 	position: absolute;
+	height: auto;
 	border-radius: 18px;
 	object-fit: cover;
 	box-shadow: var(--shadow-hover);
@@ -1099,8 +1031,23 @@ code {
 		display: none;
 	}
 
-	.split {
-		grid-template-columns: 1fr;
+	.nav {
+		flex-wrap: wrap;
+		gap: 0;
+	}
+
+	.nav__link {
+		padding: 0.45rem 0.4rem;
+		white-space: nowrap;
+	}
+
+	/* Icon only; the label stays available to screen readers. */
+	.theme-label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
 	}
 
 	.hero {
@@ -1292,22 +1239,6 @@ code {
 .meta-updated {
 	font-size: 0.875rem;
 	color: var(--muted);
-}
-
-/* ----- AdSense: reserve space only inside manual .ad-slot containers (Auto ads/anchors untouched) ----- */
-.ad-slot {
-	display: block;
-	min-height: 280px;
-	margin: 1.5rem 0;
-}
-
-.ad-slot ins.adsbygoogle {
-	display: block;
-	min-height: 280px;
-}
-
-.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
-	min-height: 0;
 }
 
 /* ----- Topic (category) navigation ----- */

@@ -3,12 +3,9 @@ import StructuredData from '../components/StructuredData.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import AdSenseLoader from '../components/AdSenseLoader.astro';
 import { CATEGORIES } from '../data/categories';
-import "@fontsource-variable/fraunces/wght.css";
-import "@fontsource-variable/fraunces/wght-italic.css";
-import "@fontsource-variable/source-sans-3/wght.css";
-import "@fontsource-variable/source-sans-3/wght-italic.css";
 import bodyFont from "@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url";
 import displayFont from "@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url";
+import "../styles/fonts.css";
 import "../styles/global.css";
 
 interface Props {
@@ -21,6 +18,8 @@ interface Props {
 	publishedTime?: Date;
 	modifiedTime?: Date;
 	noindex?: boolean;
+	/** Load Google Analytics and AdSense. Off on legal, contact and error pages. */
+	thirdParty?: boolean;
 }
 
 const {
@@ -33,6 +32,7 @@ const {
 	publishedTime,
 	modifiedTime,
 	noindex = false,
+	thirdParty = true,
 } = Astro.props;
 
 // seoTitle (≤60 chars, keyword-first) is used in <title> and OG/Twitter;
@@ -55,6 +55,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
+		<link rel="alternate" type="application/rss+xml" title="HowToHack AI News" href="/ai-news/rss.xml" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{metaTitle}</title>
 		<meta name="description" content={description} />
@@ -80,8 +81,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 		<meta name="twitter:image" content={image} />
 
 		<StructuredData data={schema} />
-		<GoogleAnalytics />
-		<AdSenseLoader />
+		{thirdParty && <AdSenseLoader />}
 	</head>
 	<body>
 		<header class="site-header">
@@ -92,6 +92,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 						src="/brand/logo-mark.svg"
 						width="40"
 						height="40"
+						loading="lazy"
 						alt=""
 						aria-hidden="true"
 					/>
@@ -103,9 +104,10 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				<nav class="nav" aria-label="Main">
 					<a class="nav__link" href="/">Home</a>
 					<a class="nav__link" href="/blog/">Blog</a>
+					<a class="nav__link" href="/ai-news/">AI News</a>
 					<a class="nav__link" href="/about/">About</a>
 					<a class="nav__link" href="/contact/">Contact</a>
-					<button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+					<button class="theme-toggle" id="theme-toggle" type="button">
 						<span class="theme-icon" aria-hidden="true">◐</span>
 						<span class="theme-label">Dark mode</span>
 					</button>
@@ -126,7 +128,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 		<footer class="site-footer">
 			<div class="footer-wrap">
 				<div class="footer-brand">
-					<img src="/brand/logo-mark.svg" width="36" height="36" alt="" aria-hidden="true" />
+					<img src="/brand/logo-mark.svg" width="36" height="36" loading="lazy" alt="" aria-hidden="true" />
 					<div>
 						<strong class="footer-brand__name">HowToHack</strong>
 						<p class="footer-brand__tag muted">Ethical how-tos for real life.</p>
@@ -135,6 +137,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				<nav class="footer-nav" aria-label="Footer">
 					<a href="/">Home</a>
 					<a href="/blog/">Blog</a>
+					<a href="/ai-news/">AI News</a>
 					<a href="/about/">About</a>
 					<a href="/contact/">Contact</a>
 					<a href="/privacy/">Privacy</a>
@@ -168,5 +171,6 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				localStorage.setItem(storageKey, next);
 			});
 		</script>
+		{thirdParty && <GoogleAnalytics />}
 	</body>
 </html>

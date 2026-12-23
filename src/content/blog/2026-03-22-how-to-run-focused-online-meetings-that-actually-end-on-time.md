@@ -143,7 +143,7 @@ The most common reason meeting decisions don't translate into results is that ac
 | **Shared doc with comments** | Brainstorming, feedback, non-urgent decisions | Ongoing | Always async |
 | **Chat thread (Slack/Teams)** | Quick questions, lightweight coordination | Real-time or async | Default for most updates |
 
-Good meetings also depend on sound: [a $20 lavalier mic](/blog/2026-04-03-how-to-get-clear-audio-on-video-calls-using-a-20-lavalier-mic-and-free-software/) and [a few acoustic fixes for echo](/blog/2026-04-02-stop-echo-ruining-your-video-calls-diy-acoustic-fixes-for-a-home-office/) make you much easier to follow.
+Good meetings also depend on sound: [a $20 lavalier mic](/blog/2026-04-03-how-to-get-clear-audio-on-video-calls-using-a-20-lavalier-mic-and-free-software/) and a few acoustic fixes for echo make you much easier to follow.
 
 ---
 

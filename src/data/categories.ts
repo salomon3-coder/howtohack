@@ -8,32 +8,25 @@ export interface Category {
 
 export const CATEGORIES = [
 	{
-		slug: "home-diy",
-		name: "Home & DIY",
-		description: "Practical home repair, maintenance, kitchen, garden and gear-care guides you can do yourself.",
-		intro:
-			"Small repairs and upkeep jobs that don't need a contractor: squeaky hinges, running toilets, garage door openers, under-cabinet lighting, workshop storage and more. Each guide lists the tools you need, the steps in order, and the point where it's safer to call a professional.",
-	},
-	{
 		slug: "save-money-energy",
 		name: "Save Money & Energy",
-		description: "Guides to lower household bills, cut energy use and keep freelance finances in order.",
+		description: "Guides to dispute wrong charges, track expenses and keep more of what you earn.",
 		intro:
-			"Ways to spend less on the bills that repeat every month: electricity, internet, phone plans and subscriptions. You'll also find guides on reading efficiency labels, scheduling your thermostat, and tracking receipts and invoices if you work for yourself.",
+			"Ways to stop paying for things you shouldn't: decode and dispute a confusing phone bill, and scan and track receipts with the phone you already own.",
 	},
 	{
 		slug: "work-from-home",
 		name: "Work From Home & Productivity",
-		description: "Home office audio, ergonomics and everyday productivity tools for remote work.",
+		description: "Clear call audio, focused meetings and everyday productivity tools for remote work.",
 		intro:
-			"Fixes for the problems that make a home office harder to work in: echo and hollow audio on calls, noise through the door, a desk that hurts your back. Plus practical setups for Gmail, Google Calendar, Excel and a file system you can actually find things in.",
+			"Fixes for the problems that slow down a remote workday: unclear audio on calls, meetings that run over, and formulas that break. Plus practical setups for Gmail, Google Calendar, keyboard shortcuts and a file system you can actually find things in.",
 	},
 	{
 		slug: "tech-fixes",
 		name: "Tech Fixes",
 		description: "Step-by-step fixes for computers, phones, printers, Wi-Fi and home tech projects.",
 		intro:
-			"Troubleshooting and setup guides for the devices you use every day: slow Windows laptops, Bluetooth pairing failures, clogged printers, weak Wi-Fi, Android phones and backups. This section also covers home tech projects like a Raspberry Pi weather station, and travelling with electronics.",
+			"Troubleshooting and setup guides for the devices you use every day: slow Windows laptops, Bluetooth pairing failures, offline printers, weak Wi-Fi, Android phones and backups. This section also covers home tech projects like a Raspberry Pi weather station.",
 	},
 	{
 		slug: "online-security",
@@ -48,6 +41,6 @@ export type CategoryName = (typeof CATEGORIES)[number]["name"];
 export const CATEGORY_NAMES = CATEGORIES.map((c) => c.name) as [CategoryName, ...CategoryName[]];
 
 export const categoryByName = (name: string): Category =>
-	CATEGORIES.find((c) => c.name === name) ?? CATEGORIES[3];
+	CATEGORIES.find((c) => c.name === name) ?? CATEGORIES.find((c) => c.slug === "tech-fixes")!;
 
 export const categoryPath = (name: string) => `/category/${categoryByName(name).slug}/`;
