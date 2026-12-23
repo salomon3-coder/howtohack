@@ -2,7 +2,7 @@
 import { render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
 import AiDisclosure from "../../components/AiDisclosure.astro";
-import { formatNewsDate, getNews, newsPath, type Edition } from "../../utils/news";
+import { editionDate, formatNewsDate, getNews, newsPath, type Edition } from "../../utils/news";
 
 export async function getStaticPaths() {
 	return (await getNews()).map((edition) => ({ params: { slug: edition.id }, props: { edition } }));
@@ -12,7 +12,7 @@ const { edition } = Astro.props as { edition: Edition };
 const { title, seoTitle, description, pubDate, updatedDate, model, aiGenerated, sources } = edition.data;
 const { Content } = await render(edition);
 const url = `https://howtohack.net${newsPath(edition)}`;
-const dateLabel = formatNewsDate(pubDate);
+const dateLabel = editionDate(edition);
 
 const schema = [
 	{
@@ -57,7 +57,7 @@ const schema = [
 				<span>By HowToHack AI News Desk</span>
 			</p>
 			<h1>{title}</h1>
-			{aiGenerated && <AiDisclosure date={pubDate} model={model} />}
+			{aiGenerated && <AiDisclosure date={dateLabel} model={model} />}
 			<Content />
 			<section aria-labelledby="sources">
 				<h2 id="sources">Sources</h2>

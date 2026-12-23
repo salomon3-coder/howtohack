@@ -51,7 +51,7 @@ const latestPost = [...postDates.values()].sort().at(-1);
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://howtohack.net',
-	// All CSS is about 20 KB (5 KB gzipped): inline it so no stylesheet blocks the first render.
+	// All CSS of an article is about 21 KB: inline it so no stylesheet blocks the first render.
 	build: { inlineStylesheets: 'always' },
 	// Every token colour of this theme, comments included, passes 4.5:1 on its background.
 	markdown: { shikiConfig: { theme: 'github-dark-default' } },

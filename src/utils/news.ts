@@ -11,6 +11,12 @@ export const getNews = async (): Promise<Edition[]> =>
 
 export const newsPath = (e: Edition) => `/ai-news/${e.id}/`;
 
-/** UTC, so a date-only pubDate shows the same day wherever the site is built. */
-export const formatNewsDate = (date: Date) =>
-	new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(date);
+const dayFormat = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+/**
+ * The edition's day comes from its file name (YYYY-MM-DD-topic), not from pubDate: an edition published
+ * in the evening in Chile already has the next day's date in UTC.
+ */
+export const editionDay = (e: Edition) => e.id.slice(0, 10);
+export const editionDate = (e: Edition) => dayFormat.format(new Date(editionDay(e)));
+export const formatNewsDate = (date: Date) => dayFormat.format(date);

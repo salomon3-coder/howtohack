@@ -1,5 +1,5 @@
 ---
-import { NEWS_PAGE_SIZE, formatNewsDate, newsPath, type Edition } from "../utils/news";
+import { NEWS_PAGE_SIZE, editionDate, editionDay, newsPath, type Edition } from "../utils/news";
 
 interface Props {
 	news: Edition[];
@@ -17,7 +17,7 @@ const pageHref = (n: number) => (n === 1 ? "/ai-news/" : `/ai-news/page/${n}/`);
 		<div class="home-cat-grid">
 			{shown.map((e) => (
 				<a class="home-cat-card" href={newsPath(e)}>
-					<time class="muted" datetime={e.data.pubDate.toISOString()}>{formatNewsDate(e.data.pubDate)}</time>
+					<time class="muted" datetime={editionDay(e)}>{editionDate(e)}</time>
 					<h2 class="home-cat-card__label news-card__title">{e.data.title}</h2>
 					<span class="home-cat-card__blurb">{e.data.description}</span>
 					<span class="home-cat-card__go">Read the digest →</span>

@@ -8,7 +8,7 @@ import collageDesk from "../assets/home/desk.jpg";
 import collageTeam from "../assets/home/team.jpg";
 import collageNotes from "../assets/home/notes.jpg";
 import { CATEGORIES } from "../data/categories";
-import { formatNewsDate, getNews, newsPath } from "../utils/news";
+import { editionDate, editionDay, getNews, newsPath } from "../utils/news";
 
 const latestNews = (await getNews()).slice(0, 3);
 
@@ -141,7 +141,7 @@ const homeSchema = [
 					<div class="home-cat-grid">
 						{latestNews.map((e) => (
 							<a class="home-cat-card" href={newsPath(e)}>
-								<time class="muted" datetime={e.data.pubDate.toISOString()}>{formatNewsDate(e.data.pubDate)}</time>
+								<time class="muted" datetime={editionDay(e)}>{editionDate(e)}</time>
 								<span class="home-cat-card__label">{e.data.title}</span>
 								<span class="home-cat-card__blurb">{e.data.description}</span>
 								<span class="home-cat-card__go">Read the digest →</span>

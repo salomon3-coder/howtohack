@@ -12,7 +12,7 @@ File name: `YYYY-MM-DD-<main-topic>.md` (lowercase, hyphens). The page is `/ai-n
 title: "Headline of the edition"        # rendered as the H1: no "# " heading in the body
 seoTitle: "Up to 60 characters"
 description: "120-160 characters"
-pubDate: "2026-12-23T23:00:00Z"
+pubDate: "2026-12-23T23:00:00Z"         # exact time in UTC; the visible date comes from the file name
 model: "Claude (Anthropic)"
 sources:                                # at least 3
   - { name: "Publisher", url: "https://..." }

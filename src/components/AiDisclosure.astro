@@ -1,8 +1,7 @@
 ---
-import { formatNewsDate } from "../utils/news";
-
 interface Props {
-	date: Date;
+	/** Formatted day of the edition */
+	date: string;
 	model: string;
 }
 
@@ -11,7 +10,7 @@ const { date, model } = Astro.props;
 
 <aside class="ai-disclosure" aria-label="AI disclosure">
 	<p>
-		Daily AI news for {formatNewsDate(date)}. This digest was written by an AI model ({model}) from the sources
+		Daily AI news for {date}. This digest was written by an AI model ({model}) from the sources
 		linked below and published automatically, without human review. Spotted an error? <a href="/contact/">Tell us.</a>
 	</p>
 </aside>
