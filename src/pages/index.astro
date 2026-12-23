@@ -120,8 +120,8 @@ const homeSchema = [
 				<div class="home-collage" aria-hidden="true">
 					<div class="home-collage__glow" />
 					{
-						heroCollage.map((img) => (
-							<Image class={img.class} src={img.src} alt="" width={img.width} height={Math.round(img.width / 1.5)} format="webp" quality={72} loading="eager" />
+						heroCollage.map((img, i) => (
+							<Image class={img.class} src={img.src} alt="" width={img.width} height={Math.round(img.width / 1.5)} format="webp" quality={72} loading={i === 0 ? "eager" : "lazy"} fetchpriority={i === 0 ? "high" : undefined} />
 						))
 					}
 				</div>
@@ -167,7 +167,7 @@ const homeSchema = [
 									alt={featuredAlt || featuredPost.data.title}
 									width="960"
 									height="600"
-									loading="eager"
+									loading="lazy"
 									decoding="async"
 								/>
 							) : (

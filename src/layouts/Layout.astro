@@ -3,12 +3,9 @@ import StructuredData from '../components/StructuredData.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import AdSenseLoader from '../components/AdSenseLoader.astro';
 import { CATEGORIES } from '../data/categories';
-import "@fontsource-variable/fraunces/wght.css";
-import "@fontsource-variable/fraunces/wght-italic.css";
-import "@fontsource-variable/source-sans-3/wght.css";
-import "@fontsource-variable/source-sans-3/wght-italic.css";
 import bodyFont from "@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url";
 import displayFont from "@fontsource-variable/fraunces/files/fraunces-latin-wght-normal.woff2?url";
+import "../styles/fonts.css";
 import "../styles/global.css";
 
 interface Props {
@@ -92,6 +89,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 						src="/brand/logo-mark.svg"
 						width="40"
 						height="40"
+						loading="lazy"
 						alt=""
 						aria-hidden="true"
 					/>
@@ -126,7 +124,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 		<footer class="site-footer">
 			<div class="footer-wrap">
 				<div class="footer-brand">
-					<img src="/brand/logo-mark.svg" width="36" height="36" alt="" aria-hidden="true" />
+					<img src="/brand/logo-mark.svg" width="36" height="36" loading="lazy" alt="" aria-hidden="true" />
 					<div>
 						<strong class="footer-brand__name">HowToHack</strong>
 						<p class="footer-brand__tag muted">Ethical how-tos for real life.</p>
