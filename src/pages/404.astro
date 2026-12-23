@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import Layout from "../layouts/Layout.astro";
+import { CATEGORIES } from "../data/categories";
 
 const posts = await getCollection("blog", ({ data }) => !data.draft);
 const recent = posts
@@ -27,6 +28,11 @@ const recent = posts
 					</li>
 				);
 			})}
+		</ul>
+
+		<h2>Browse by topic</h2>
+		<ul class="not-found__list">
+			{CATEGORIES.map((c) => <li><a href={`/category/${c.slug}/`}>{c.name}</a></li>)}
 		</ul>
 
 		<p><a href="/blog/" class="btn">Browse all guides →</a></p>

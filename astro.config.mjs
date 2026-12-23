@@ -29,6 +29,17 @@ for (const file of readdirSync(BLOG_DIR).filter((f) => f.endsWith(".md"))) {
 	const d = postDates.get(file.replace(/\.md$/, ""));
 	if (slug && d && (!categoryDates.has(slug) || d > categoryDates.get(slug))) categoryDates.set(slug, d);
 }
+/**
+ * Static page -> ISO lastmod from its own `updatedDate` constant. Git dates are not used: Cloudflare
+ * builds from a shallow clone, where every file would get the date of the last commit.
+ */
+const pageDates = new Map();
+for (const page of ['about', 'contact', 'editorial-policy', 'privacy', 'terms']) {
+	const source = readFileSync(new URL(`./src/pages/${page}.astro`, import.meta.url), 'utf8');
+	const date = source.match(/^const updatedDate = "([^"]+)"/m)?.[1];
+	if (!date) throw new Error(`src/pages/${page}.astro needs an updatedDate constant for the sitemap`);
+	pageDates.set(`/${page}/`, new Date(date).toISOString());
+}
 const latestPost = [...postDates.values()].sort().at(-1);
 
 // https://astro.build/config
@@ -55,7 +66,9 @@ export default defineConfig({
 					item.lastmod = postDates.get(slug);
 				} else if (pathname.match(/^\/category\/([^/]+)\/?$/) && categoryDates.has(pathname.split("/")[2])) {
 					item.lastmod = categoryDates.get(pathname.split("/")[2]);
-				} else if ((pathname === '/' || pathname === '/blog/') && latestPost) {
+				} else if (pageDates.has(pathname)) {
+					item.lastmod = pageDates.get(pathname);
+				} else if ((pathname === '/' || pathname === '/blog/' || pathname.startsWith('/author/')) && latestPost) {
 					item.lastmod = latestPost;
 				}
 				return item;

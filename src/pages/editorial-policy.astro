@@ -1,6 +1,8 @@
 ---
 import Layout from "../layouts/Layout.astro";
 
+// Sitemap lastmod (astro.config.mjs). Change it whenever the text of this page changes.
+const updatedDate = "2026-12-11";
 const pageTitle = "Editorial Policy | HowToHack";
 const pageDescription = "How HowToHack creates, reviews, and updates practical how-to content.";
 ---
@@ -10,7 +12,7 @@ const pageDescription = "How HowToHack creates, reviews, and updates practical h
 		<article class="post">
 			<p class="eyebrow">Standards</p>
 			<h1>Editorial Policy</h1>
-			<p class="muted">Last updated: 2026-12-11</p>
+			<p class="muted">Last updated: {updatedDate}</p>
 
 			<h2>Mission</h2>
 			<p>
