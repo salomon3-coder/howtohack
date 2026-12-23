@@ -4,6 +4,7 @@ import Layout from "../../layouts/Layout.astro";
 import { getAuthor, authorSchema } from "../../data/authors";
 import { categoryPath } from "../../data/categories";
 import { localHero, localOgImage } from "../../data/heroImages";
+import AdSlot from "../../components/AdSlot.astro";
 
 export async function getStaticPaths() {
 	const posts = await getCollection("blog", ({ data }) => !data.draft);
@@ -73,6 +74,19 @@ if (related.length < 4) {
 		.map((x) => x.p);
 	related.push(...fill);
 }
+
+// In-article ad: after the "Quick Answer" section, or after the second paragraph when there is none.
+const adInArticle = import.meta.env.PUBLIC_ADSENSE_SLOT_INARTICLE;
+const adBottom = import.meta.env.PUBLIC_ADSENSE_SLOT_BOTTOM;
+const html = post.rendered?.html ?? "";
+const adPosition = (() => {
+	const quickAnswer = html.search(/<h2[^>]*>\s*Quick Answer/i);
+	if (quickAnswer >= 0) {
+		const end = html.slice(quickAnswer + 3).search(/<hr\b|<h2\b/i);
+		if (end >= 0) return quickAnswer + 3 + end;
+	}
+	return [...html.matchAll(/<\/p>/g)][1]?.index + 4 || 0;
+})();
 
 // Article structured data (HowTo removed — no longer shown as rich result)
 const articleSchema = {
@@ -179,8 +193,17 @@ const schema = [articleSchema, faqSchema, breadcrumbSchema].filter(Boolean);
 					)
 				}
 				<article>
-					<Content />
+					{adInArticle && adPosition ? (
+						<Fragment>
+							<Fragment set:html={html.slice(0, adPosition)} />
+							<AdSlot slotId={adInArticle} format="in-article" />
+							<Fragment set:html={html.slice(adPosition)} />
+						</Fragment>
+					) : (
+						<Content />
+					)}
 				</article>
+				<AdSlot slotId={adBottom} format="banner" />
 				{related.length > 0 && (
 					<aside class="related-guides">
 						<h2>Related guides</h2>

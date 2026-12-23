@@ -1294,22 +1294,6 @@ code {
 	color: var(--muted);
 }
 
-/* ----- AdSense: reserve space only inside manual .ad-slot containers (Auto ads/anchors untouched) ----- */
-.ad-slot {
-	display: block;
-	min-height: 280px;
-	margin: 1.5rem 0;
-}
-
-.ad-slot ins.adsbygoogle {
-	display: block;
-	min-height: 280px;
-}
-
-.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
-	min-height: 0;
-}
-
 /* ----- Topic (category) navigation ----- */
 .topic-nav {
 	border-bottom: 1px solid var(--line);

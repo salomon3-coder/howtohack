@@ -1,0 +1,54 @@
+---
+/**
+ * Manual AdSense unit with its height reserved, so a late ad never moves the page (CLS).
+ * Renders nothing without a slot id (PUBLIC_ADSENSE_SLOT_*) or without PUBLIC_ADSENSE_CLIENT.
+ * The <ins> gets an exact height and no data-ad-format: AdSense then serves an ad that fits the box
+ * instead of resizing it. Use "Display" units in the AdSense console.
+ */
+import { ADSENSE_CLIENT } from "../data/adsense";
+
+interface Props {
+	/** data-ad-slot. Not named `slot`: Astro reserves that attribute and would drop the component. */
+	slotId?: string;
+	format?: "in-article" | "banner";
+	/** Desktop height in px (default: 250 in-article, 90 banner). Mobile is always 280. */
+	minHeight?: number;
+}
+
+const { slotId: rawSlotId, format = "in-article", minHeight = format === "banner" ? 90 : 250 } = Astro.props;
+const slotId = rawSlotId?.trim();
+---
+
+{
+	ADSENSE_CLIENT && slotId && (
+		<div class="ad-slot" style={`--ad-height: ${minHeight}px`}>
+			<ins class="adsbygoogle" style="display:block" data-ad-client={ADSENSE_CLIENT} data-ad-slot={slotId} />
+			<script is:inline>
+				(adsbygoogle = window.adsbygoogle || []).push({});
+			</script>
+		</div>
+	)
+}
+
+<style>
+	.ad-slot {
+		min-height: 280px;
+		margin: 1.5rem 0;
+		contain: layout;
+	}
+
+	.ad-slot ins {
+		width: 100%;
+		height: 280px;
+	}
+
+	@media (min-width: 721px) {
+		.ad-slot {
+			min-height: var(--ad-height);
+		}
+
+		.ad-slot ins {
+			height: var(--ad-height);
+		}
+	}
+</style>
