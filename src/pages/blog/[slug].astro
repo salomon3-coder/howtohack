@@ -4,6 +4,7 @@ import Layout from "../../layouts/Layout.astro";
 import { getAuthor, authorSchema } from "../../data/authors";
 import { categoryPath } from "../../data/categories";
 import { localHero, localOgImage } from "../../data/heroImages";
+import { getRelated } from "../../utils/related";
 import AdSlot from "../../components/AdSlot.astro";
 
 export async function getStaticPaths() {
@@ -55,25 +56,7 @@ const ogImage = localOg ? new URL(localOg, Astro.site ?? Astro.url.origin).toStr
 	? (() => { const u = new URL(imageUrl); u.searchParams.set("w", "1200"); u.searchParams.set("h", "630"); u.searchParams.set("fit", "crop"); return u.toString(); })()
 	: imageUrl;
 
-// Related guides: same-category posts that follow this one (circularly, by date) so every post
-// receives inbound links; then fill from other categories by tag overlap.
-const slugOf = (p: { slug?: string; id: string }) => (p.slug ?? p.id).replace(/\.md$/, "");
-const allPosts = (await getCollection("blog", ({ data }) => !data.draft)).sort(
-	(a, b) => a.data.pubDate.getTime() - b.data.pubDate.getTime() || slugOf(a).localeCompare(slugOf(b)),
-);
-const sameCat = allPosts.filter((p) => p.data.category === post.data.category);
-const myIndex = sameCat.findIndex((p) => slugOf(p) === postSlug);
-const related = Array.from({ length: Math.min(4, sameCat.length - 1) }, (_, k) => sameCat[(myIndex + k + 1) % sameCat.length]);
-if (related.length < 4) {
-	const currentTags = new Set(post.data.tags);
-	const fill = allPosts
-		.filter((p) => p.data.category !== post.data.category)
-		.map((p) => ({ p, overlap: p.data.tags.filter((t) => currentTags.has(t)).length }))
-		.sort((a, b) => b.overlap - a.overlap)
-		.slice(0, 4 - related.length)
-		.map((x) => x.p);
-	related.push(...fill);
-}
+const related = await getRelated(post);
 
 // In-article ad: after the "Quick Answer" section, or after the second paragraph when there is none.
 const adInArticle = import.meta.env.PUBLIC_ADSENSE_SLOT_INARTICLE;

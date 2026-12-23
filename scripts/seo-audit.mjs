@@ -131,10 +131,26 @@ const counts = [...inbound].map(([url, from]) => [url, from.size]).sort((a, b) =
 for (const [url, n] of counts) if (n < MIN_INBOUND) errors.push(`ONLY ${n} INBOUND LINKS  ${url}`);
 if (withoutLastmod.length) warnings.push(`NO LASTMOD  ${withoutLastmod.join(" ")}`);
 
+// Related guides: at least 3 of 4 should share the category (or all the category has, if it is smaller).
+const categoryOf = new Map(posts.map((p) => [p.url, p.html.match(/<a class="badge" href="([^"]+)"/)?.[1]]));
+let relatedOk = 0;
+const notes = [];
+for (const { url, html } of posts) {
+	const block = html.match(/<aside class="related-guides"[\s\S]*?<\/aside>/)?.[0] ?? "";
+	const targets = [...block.matchAll(/href="(\/blog\/[^"]+)"/g)].map((m) => m[1]);
+	const same = targets.filter((t) => categoryOf.get(t) === categoryOf.get(url)).length;
+	const available = posts.filter((p) => p.url !== url && categoryOf.get(p.url) === categoryOf.get(url)).length;
+	if (targets.length === 4 && same >= Math.min(3, available)) relatedOk++;
+	else warnings.push(`RELATED ${same} of ${targets.length} in the same category  ${url}`);
+	if (available < 3) notes.push(`    ${same} of ${targets.length} related share category (only ${available} other in it): ${url}`);
+}
+
 const fmt = (map) => [...map].map(([k, v]) => `${k} ${v}`).join(", ") || "none";
 console.log(`SEO audit: ${posts.length} articles, ${news.length} news editions, ${sitemap.size} sitemap URLs`);
 console.log(`  Internal links inside <article>: ${totals.links}; images: ${totals.images}`);
 if (counts.length) console.log(`  Inbound links per article: min ${counts[0][1]}, max ${counts.at(-1)[1]}`);
+console.log(`  Related guides by category: ${relatedOk}/${posts.length} OK`);
+for (const n of notes) console.log(n);
 console.log(`  JSON-LD: ${fmt(schemaTypes)}`);
 console.log(`  Authors: ${fmt(authorTypes)}`);
 if (process.argv.includes("--verbose")) for (const [url, n] of counts) console.log(`    ${n}  ${url}`);
