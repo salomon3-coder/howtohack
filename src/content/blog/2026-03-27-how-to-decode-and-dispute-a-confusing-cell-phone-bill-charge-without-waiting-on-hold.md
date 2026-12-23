@@ -157,7 +157,7 @@ Many states have their own consumer protection offices for telecommunications. A
 
 If you pay your bill by credit card and the charge is clearly unauthorized, you may be able to file a chargeback. Use this as a last resort, as it can complicate your account standing with the carrier.
 
-While you have the bill open, [cutting Android mobile data usage](/blog/2026-03-28-how-to-cut-android-mobile-data-usage-without-disabling-apps-you-actually-use/) can lower it further, and [the same negotiation approach](/blog/2026-03-22-how-to-call-your-isp-and-actually-get-a-lower-internet-bill-this-month/) works on your internet provider.
+While you have the bill open, [cutting Android mobile data usage](/blog/2026-03-28-how-to-cut-android-mobile-data-usage-without-disabling-apps-you-actually-use/) can lower it further, and the same negotiation approach works on your internet provider.
 
 ---
 

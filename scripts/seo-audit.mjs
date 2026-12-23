@@ -40,9 +40,14 @@ const withoutLastmod = sitemapEntries.filter((e) => !e.includes("<lastmod>")).ma
 
 const errors = [];
 const warnings = [];
-const removedFile = join(ROOT, "src/data/removed-urls.json");
-for (const url of existsSync(removedFile) ? JSON.parse(readFileSync(removedFile, "utf8")) : []) {
+// Removed URLs must not come back: not in the sitemap, not built, not linked from any page.
+const removed = JSON.parse(readFileSync(join(ROOT, "src/data/removed-urls.json"), "utf8"));
+const htmlFiles = readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith(".html"));
+const allHtml = htmlFiles.map((f) => [f, readFileSync(join(DIST, f), "utf8")]);
+for (const url of removed) {
 	if (sitemap.has(url)) errors.push(`REMOVED URL IN SITEMAP  ${url}`);
+	if (existsSync(join(DIST, url, "index.html"))) errors.push(`REMOVED URL STILL BUILT  ${url}`);
+	for (const [file, html] of allHtml) if (html.includes(url)) errors.push(`REMOVED URL LINKED FROM ${file}  ${url}`);
 }
 
 /** Every page directory directly under dist/<section>/ (pagination excluded). */

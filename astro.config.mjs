@@ -21,7 +21,7 @@ function loadPostDates() {
 const postDates = loadPostDates();
 
 /** category slug -> newest lastmod among its posts (slugs mirror src/data/categories.ts). */
-const CATEGORY_SLUGS = { "Home & DIY": "home-diy", "Save Money & Energy": "save-money-energy", "Work From Home & Productivity": "work-from-home", "Tech Fixes": "tech-fixes", "Online Security": "online-security" };
+const CATEGORY_SLUGS = { "Save Money & Energy": "save-money-energy", "Work From Home & Productivity": "work-from-home", "Tech Fixes": "tech-fixes", "Online Security": "online-security" };
 const categoryDates = new Map();
 for (const file of readdirSync(BLOG_DIR).filter((f) => f.endsWith(".md"))) {
 	const cat = readFileSync(new URL(file, BLOG_DIR), "utf8").match(/^category:\s*"?([^"\r\n]+)/m)?.[1];

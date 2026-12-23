@@ -503,7 +503,7 @@ function buildFrontmatter(post) {
 }
 
 // Must match src/data/categories.ts (content schema rejects anything else).
-const CATEGORY_NAMES = ["Home & DIY", "Save Money & Energy", "Work From Home & Productivity", "Tech Fixes", "Online Security"];
+const CATEGORY_NAMES = ["Save Money & Energy", "Work From Home & Productivity", "Tech Fixes", "Online Security"];
 
 function normalizePost(raw) {
 	const post = raw ?? {};
