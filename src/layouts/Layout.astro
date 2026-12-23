@@ -18,6 +18,8 @@ interface Props {
 	publishedTime?: Date;
 	modifiedTime?: Date;
 	noindex?: boolean;
+	/** Load Google Analytics and AdSense. Off on legal, contact and error pages. */
+	thirdParty?: boolean;
 }
 
 const {
@@ -30,6 +32,7 @@ const {
 	publishedTime,
 	modifiedTime,
 	noindex = false,
+	thirdParty = true,
 } = Astro.props;
 
 // seoTitle (≤60 chars, keyword-first) is used in <title> and OG/Twitter;
@@ -77,8 +80,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 		<meta name="twitter:image" content={image} />
 
 		<StructuredData data={schema} />
-		<GoogleAnalytics />
-		<AdSenseLoader />
+		{thirdParty && <AdSenseLoader />}
 	</head>
 	<body>
 		<header class="site-header">
@@ -166,5 +168,6 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				localStorage.setItem(storageKey, next);
 			});
 		</script>
+		{thirdParty && <GoogleAnalytics />}
 	</body>
 </html>
