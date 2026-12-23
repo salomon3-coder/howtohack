@@ -1,0 +1,9 @@
+{
+	"name": "HowToHack Editorial Team",
+	"slug": "howtohack-editorial",
+	"type": "organization",
+	"bio": "Practical guides for tech, online security, and productivity problems, written for non-technical readers. Corrections are reviewed and applied when readers report them.",
+	"expertise": ["Computers & phones", "Home networking & Wi-Fi", "Online account security", "Productivity software"],
+	"sameAs": [],
+	"email": "contact@howtohack.net"
+}

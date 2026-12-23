@@ -1,15 +1,17 @@
 ---
 import { getCollection } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
-import { AUTHORS, getAuthor, authorUrl, authorSchema, type Author } from "../../data/authors";
+import { getAuthors, getAuthor, authorUrl, authorSchema, type Author } from "../../data/authors";
 
-export function getStaticPaths() {
-	return Object.values(AUTHORS).map((author) => ({ params: { slug: author.slug }, props: { author } }));
+export async function getStaticPaths() {
+	return (await getAuthors()).map((author) => ({ params: { slug: author.slug }, props: { author } }));
 }
 
 const { author } = Astro.props as { author: Author };
-const posts = (await getCollection("blog", ({ data }) => !data.draft))
-	.filter((p) => getAuthor(p.data.author).slug === author.slug)
+const allPosts = await getCollection("blog", ({ data }) => !data.draft);
+const postAuthors = await Promise.all(allPosts.map((p) => getAuthor(p.data.author)));
+const posts = allPosts
+	.filter((_, i) => postAuthors[i].slug === author.slug)
 	.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 
 const schema = {
@@ -25,6 +27,7 @@ const schema = {
 		<article class="post">
 			<p class="eyebrow">Author</p>
 			<h1>{author.name}</h1>
+			{author.avatar && <img src={author.avatar} alt={author.name} width="96" height="96" loading="lazy" />}
 			{author.jobTitle && <p class="muted">{author.jobTitle}</p>}
 			<p>{author.bio}</p>
 

@@ -1,0 +1,11 @@
+{
+	"_TODO": "Daniel: copia este archivo como <slug>.json (sin el guion bajo), completa los datos con una persona real y borra esta línea. Luego pon author: \"<slug>\" en el frontmatter de los artículos que esa persona escribió o revisó. Los archivos que empiezan con _ no se publican.",
+	"name": "TODO Nombre Apellido",
+	"slug": "todo-nombre-apellido",
+	"type": "person",
+	"jobTitle": "TODO cargo o especialidad",
+	"bio": "TODO 1-2 frases en inglés con experiencia real y verificable.",
+	"avatar": "/authors/todo-nombre-apellido.jpg",
+	"expertise": ["TODO tema"],
+	"sameAs": ["https://www.linkedin.com/in/TODO"]
+}

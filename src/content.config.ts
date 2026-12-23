@@ -30,9 +30,27 @@ const blog = defineCollection({
 			.default([]),
 		howToSteps: z.array(z.string()).default([]),
 		draft: z.boolean().default(false),
-		author: z.string().default("HowToHack Editorial Team"),
+		/** slug (or name) of an entry in src/content/authors */
+		author: z.string().default("howtohack-editorial"),
 		authorBio: z.string().optional(),
 	}),
 });
 
-export const collections = { blog };
+const authors = defineCollection({
+	// Files starting with "_" are templates and are not published.
+	loader: glob({ pattern: "[^_]*.json", base: "./src/content/authors" }),
+	schema: z.object({
+		name: z.string(),
+		slug: z.string(),
+		type: z.enum(["person", "organization"]),
+		jobTitle: z.string().optional(),
+		bio: z.string(),
+		/** Path under public/ or absolute URL */
+		avatar: z.string().optional(),
+		sameAs: z.array(z.string().url()).default([]),
+		expertise: z.array(z.string()).default([]),
+		email: z.string().optional(),
+	}),
+});
+
+export const collections = { blog, authors };

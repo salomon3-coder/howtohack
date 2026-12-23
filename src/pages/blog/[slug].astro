@@ -45,7 +45,7 @@ const updatedDate = post.data.updatedDate
 	? new Intl.DateTimeFormat("en-US", { day: "2-digit", month: "short", year: "numeric" }).format(post.data.updatedDate)
 	: null;
 
-const author = getAuthor(post.data.author);
+const author = await getAuthor(post.data.author);
 const authorName = author.name;
 const authorBio = post.data.authorBio ?? author.bio;
 const authorPath = `/author/${author.slug}/`;
