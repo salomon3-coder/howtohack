@@ -53,4 +53,21 @@ const authors = defineCollection({
 	}),
 });
 
-export const collections = { blog, authors };
+// Daily AI digest. One file per edition: src/content/news/YYYY-MM-DD-<main-topic>.md
+const news = defineCollection({
+	loader: glob({ pattern: "**/*.md", base: "./src/content/news" }),
+	schema: z.object({
+		title: z.string(),
+		seoTitle: z.string().max(60),
+		description: z.string(),
+		pubDate: z.coerce.date(),
+		updatedDate: z.coerce.date().optional(),
+		/** e.g. "Claude (Anthropic)" */
+		model: z.string(),
+		aiGenerated: z.boolean().default(true),
+		sources: z.array(z.object({ name: z.string(), url: z.string().url() })).min(3),
+		draft: z.boolean().default(false),
+	}),
+});
+
+export const collections = { blog, authors, news };

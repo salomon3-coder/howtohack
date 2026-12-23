@@ -1,5 +1,6 @@
 /**
- * Validates internal blog links and H1 counts in all markdown content files.
+ * Validates internal links and H1 counts in all markdown content files (guides and AI news),
+ * and the YYYY-MM-DD-<topic>.md file names of the news editions.
  * Exits with code 1 if any broken links or multi-H1 articles are found.
  * Run via: npm run check-links
  */
@@ -10,7 +11,11 @@ import { fileURLToPath } from "url";
 const __dirname = fileURLToPath(new URL(".", import.meta.url));
 const CONTENT_DIR = join(__dirname, "../src/content/blog");
 
+const NEWS_DIR = join(__dirname, "../src/content/news");
+
 const files = (await readdir(CONTENT_DIR)).filter((f) => f.endsWith(".md"));
+const newsFiles = (await readdir(NEWS_DIR)).filter((f) => f.endsWith(".md"));
+const newsSlugs = new Set(newsFiles.map((f) => f.replace(/\.md$/, "")));
 
 // Build set of real slugs (filename without .md extension)
 const realSlugs = new Set(files.map((f) => f.replace(/\.md$/, "")));
@@ -26,9 +31,17 @@ let brokenLinks = 0;
 let multiH1Articles = 0;
 const errors = [];
 
-for (const file of files) {
-  const content = await readFile(join(CONTENT_DIR, file), "utf-8");
-  const slug = file.replace(/\.md$/, "");
+let badNames = 0;
+for (const file of newsFiles) {
+  if (!/^\d{4}-\d{2}-\d{2}-[a-z0-9]+(-[a-z0-9]+)*\.md$/.test(file)) {
+    errors.push(`BAD NAME  ${file}  (expected YYYY-MM-DD-main-topic.md)`);
+    badNames++;
+  }
+}
+
+const allFiles = [...files.map((f) => [CONTENT_DIR, f]), ...newsFiles.map((f) => [NEWS_DIR, f])];
+for (const [dir, file] of allFiles) {
+  const content = await readFile(join(dir, file), "utf-8");
 
   // ----- H1 check: the layout renders the only H1, so the markdown body must have none -----
   const bodyStart = content.indexOf("---", 3) + 3;
@@ -54,17 +67,24 @@ for (const file of files) {
       }
     }
   }
+
+  for (const [, newsSlug] of content.matchAll(/\]\(\/ai-news\/([^)/]+)\/?\)/g)) {
+    if (!newsSlugs.has(newsSlug)) {
+      errors.push(`BROKEN    ${file}  →  /ai-news/${newsSlug}/`);
+      brokenLinks++;
+    }
+  }
 }
 
 if (errors.length > 0) {
   console.error("\nSEO link check failed:\n");
   errors.forEach((e) => console.error(`  ✗ ${e}`));
   console.error(
-    `\n  ${brokenLinks} broken internal link(s), ${multiH1Articles} multi-H1 article(s)\n`
+    `\n  ${brokenLinks} broken internal link(s), ${multiH1Articles} multi-H1 article(s), ${badNames} bad file name(s)\n`
   );
   process.exit(1);
 }
 
 console.log(`✓ No broken internal links`);
 console.log(`✓ No articles with multiple H1 headings`);
-console.log(`  Checked ${files.length} articles.`);
+console.log(`  Checked ${files.length} articles and ${newsFiles.length} news editions.`);

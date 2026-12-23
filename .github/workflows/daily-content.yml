@@ -1,12 +1,7 @@
 name: Content Generator
 
 on:
-  # Three monthly slots; the random skip step below publishes in ~2 of them,
-  # i.e. about 2 articles per month (quality over volume while the site earns indexing).
-  schedule:
-    - cron: "47 10 4 * *"   # 4th  10:47 UTC
-    - cron: "23 14 14 * *"  # 14th 14:23 UTC
-    - cron: "11 9 24 * *"   # 24th  9:11 UTC
+  # Manual only since 2026-12-21: the daily AI news task publishes to src/content/news instead.
   workflow_dispatch:
     inputs:
       force_publish:

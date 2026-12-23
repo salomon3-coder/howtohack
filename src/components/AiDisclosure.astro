@@ -1,0 +1,36 @@
+---
+import { formatNewsDate } from "../utils/news";
+
+interface Props {
+	date: Date;
+	model: string;
+}
+
+const { date, model } = Astro.props;
+---
+
+<aside class="ai-disclosure" aria-label="AI disclosure">
+	<p>
+		Daily AI news for {formatNewsDate(date)}. This digest was written by an AI model ({model}) from the sources
+		linked below and published automatically, without human review. Spotted an error? <a href="/contact/">Tell us.</a>
+	</p>
+</aside>
+
+<style>
+	.ai-disclosure {
+		border: 1px solid var(--line);
+		border-left: 4px solid var(--brand);
+		border-radius: var(--radius-sm);
+		background: var(--bg-elevated);
+		padding: 0.85rem 1.1rem;
+		margin: 1rem 0 1.5rem;
+	}
+
+	.ai-disclosure p {
+		margin: 0;
+	}
+
+	.ai-disclosure a {
+		text-decoration: underline;
+	}
+</style>

@@ -55,6 +55,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
+		<link rel="alternate" type="application/rss+xml" title="HowToHack AI News" href="/ai-news/rss.xml" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{metaTitle}</title>
 		<meta name="description" content={description} />
@@ -103,6 +104,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				<nav class="nav" aria-label="Main">
 					<a class="nav__link" href="/">Home</a>
 					<a class="nav__link" href="/blog/">Blog</a>
+					<a class="nav__link" href="/ai-news/">AI News</a>
 					<a class="nav__link" href="/about/">About</a>
 					<a class="nav__link" href="/contact/">Contact</a>
 					<button class="theme-toggle" id="theme-toggle" type="button">
@@ -135,6 +137,7 @@ const canonicalHref = new URL(`${Astro.url.pathname}${Astro.url.search}`, Astro.
 				<nav class="footer-nav" aria-label="Footer">
 					<a href="/">Home</a>
 					<a href="/blog/">Blog</a>
+					<a href="/ai-news/">AI News</a>
 					<a href="/about/">About</a>
 					<a href="/contact/">Contact</a>
 					<a href="/privacy/">Privacy</a>

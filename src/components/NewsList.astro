@@ -1,0 +1,47 @@
+---
+import { NEWS_PAGE_SIZE, formatNewsDate, newsPath, type Edition } from "../utils/news";
+
+interface Props {
+	news: Edition[];
+	page: number;
+}
+
+const { news, page } = Astro.props;
+const totalPages = Math.max(1, Math.ceil(news.length / NEWS_PAGE_SIZE));
+const shown = news.slice((page - 1) * NEWS_PAGE_SIZE, page * NEWS_PAGE_SIZE);
+const pageHref = (n: number) => (n === 1 ? "/ai-news/" : `/ai-news/page/${n}/`);
+---
+
+{
+	shown.length > 0 ? (
+		<div class="home-cat-grid">
+			{shown.map((e) => (
+				<a class="home-cat-card" href={newsPath(e)}>
+					<time class="muted" datetime={e.data.pubDate.toISOString()}>{formatNewsDate(e.data.pubDate)}</time>
+					<h2 class="home-cat-card__label news-card__title">{e.data.title}</h2>
+					<span class="home-cat-card__blurb">{e.data.description}</span>
+					<span class="home-cat-card__go">Read the digest →</span>
+				</a>
+			))}
+		</div>
+	) : (
+		<p>The first edition is on its way. Meanwhile, browse <a href="/blog/">our guides</a>.</p>
+	)
+}
+{
+	totalPages > 1 && (
+		<nav class="pagination" aria-label="AI news pagination">
+			{Array.from({ length: totalPages }, (_, i) => i + 1).map((n) => (
+				<a class:list={["page-pill", n === page && "active"]} href={pageHref(n)} aria-current={n === page ? "page" : undefined}>
+					{n}
+				</a>
+			))}
+		</nav>
+	)
+}
+
+<style>
+	.news-card__title {
+		margin: 0;
+	}
+</style>

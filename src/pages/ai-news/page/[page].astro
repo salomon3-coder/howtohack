@@ -1,0 +1,22 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import NewsList from "../../../components/NewsList.astro";
+import { NEWS_PAGE_SIZE, getNews } from "../../../utils/news";
+
+export async function getStaticPaths() {
+	const total = Math.ceil((await getNews()).length / NEWS_PAGE_SIZE);
+	return Array.from({ length: Math.max(0, total - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+
+const page = Number(Astro.params.page);
+const news = await getNews();
+---
+
+<Layout title={`AI News, page ${page} | HowToHack`} description="Archive of the daily AI news digest from HowToHack.">
+	<main>
+		<header class="category-header">
+			<h1>AI News — page {page}</h1>
+		</header>
+		<NewsList news={news} page={page} />
+	</main>
+</Layout>
