@@ -2,13 +2,26 @@
 
 Astro site with fully automated article publishing for Cloudflare Pages.
 
-## Daily automated flow
+## Daily AI news
 
-1. GitHub Action runs daily (or manually).
-2. It executes `npm run generate:posts`.
-3. It creates markdown articles in `src/content/blog/`.
-4. It commits and pushes automatically.
-5. Cloudflare Pages detects the push and deploys.
+A scheduled Claude task adds one file per day to `src/content/news/` and pushes; Cloudflare Pages deploys it.
+File name: `YYYY-MM-DD-<main-topic>.md` (lowercase, hyphens). The page is `/ai-news/<file name>/`.
+
+```yaml
+---
+title: "Headline of the edition"        # rendered as the H1: no "# " heading in the body
+seoTitle: "Up to 60 characters"
+description: "120-160 characters"
+pubDate: "2026-12-23T23:00:00Z"
+model: "Claude (Anthropic)"
+sources:                                # at least 3
+  - { name: "Publisher", url: "https://..." }
+---
+```
+
+Before pushing, run `npm run build && npm run seo:check`.
+
+The old article generator (`npm run generate:posts`, `.github/workflows/daily-content.yml`) only runs manually.
 
 ## GitHub configuration
 
@@ -55,6 +68,8 @@ The layout loads tags **only if** you set these at **build time** (e.g. Cloudfla
 |----------|---------|---------|
 | `PUBLIC_GA_MEASUREMENT_ID` | `G-XXXXXXXXXX` | Google Analytics 4 |
 | `PUBLIC_ADSENSE_CLIENT` | `ca-pub-XXXXXXXXXXXXXXXX` | Google AdSense |
+| `PUBLIC_ADSENSE_SLOT_INARTICLE` | `1234567890` | "Display" ad unit after the Quick Answer |
+| `PUBLIC_ADSENSE_SLOT_BOTTOM` | `1234567890` | "Display" ad unit before Related guides |
 
 - Create the properties in [Google Analytics](https://analytics.google.com/) and [AdSense](https://www.google.com/adsense/).
 - Keep `public/ads.txt` in sync with your real publisher line: `google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0`.

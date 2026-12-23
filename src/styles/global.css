@@ -606,6 +606,7 @@ pre.astro-code {
 
 .home-collage__img {
 	position: absolute;
+	height: auto;
 	border-radius: 18px;
 	object-fit: cover;
 	box-shadow: var(--shadow-hover);
@@ -1028,6 +1029,25 @@ pre.astro-code {
 
 	.brand__tag {
 		display: none;
+	}
+
+	.nav {
+		flex-wrap: wrap;
+		gap: 0;
+	}
+
+	.nav__link {
+		padding: 0.45rem 0.4rem;
+		white-space: nowrap;
+	}
+
+	/* Icon only; the label stays available to screen readers. */
+	.theme-label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
 	}
 
 	.hero {
