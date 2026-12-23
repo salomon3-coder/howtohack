@@ -9,6 +9,7 @@
 	--line: #e4dfd6;
 	--brand: #0f766e;
 	--brand-hover: #115e59;
+	--on-brand: #ffffff;
 	--accent-warm: #ea580c;
 	--accent-soft: #ccfbf1;
 	--radius: 18px;
@@ -27,6 +28,7 @@
 	--line: #1f2937;
 	--brand: #2dd4bf;
 	--brand-hover: #5eead4;
+	--on-brand: #042f2e;
 	--accent-warm: #fb923c;
 	--accent-soft: rgba(45, 212, 191, 0.12);
 	--shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
@@ -234,7 +236,7 @@ a:hover {
 	justify-content: center;
 	gap: 0.35rem;
 	background: var(--brand);
-	color: #fff;
+	color: var(--on-brand);
 	border-radius: 999px;
 	padding: 0.65rem 1.25rem;
 	font-weight: 700;
@@ -245,7 +247,7 @@ a:hover {
 
 .btn:hover {
 	background: var(--brand-hover);
-	color: #fff;
+	color: var(--on-brand);
 	text-decoration: none;
 	transform: translateY(-1px);
 	box-shadow: 0 8px 24px rgba(13, 148, 136, 0.35);
@@ -267,7 +269,7 @@ a:hover {
 
 .btn--light {
 	background: #fff;
-	color: var(--text);
+	color: #0c1222;
 	border-color: transparent;
 }
 
@@ -406,8 +408,19 @@ code {
 	border-radius: 6px;
 }
 
+/* Code blocks bring their own dark theme (shikiConfig in astro.config.mjs). */
+pre code {
+	background: transparent;
+	padding: 0;
+}
+
+pre.astro-code {
+	padding: 1rem;
+	border-radius: var(--radius-sm);
+}
+
 :root[data-theme="dark"] blockquote,
-:root[data-theme="dark"] code {
+:root[data-theme="dark"] :not(pre) > code {
 	background: #111827;
 }
 
@@ -472,7 +485,7 @@ code {
 
 .page-pill.active {
 	background: var(--brand);
-	color: #fff;
+	color: var(--on-brand);
 	border-color: transparent;
 }
 

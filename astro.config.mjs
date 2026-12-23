@@ -36,6 +36,8 @@ export default defineConfig({
 	site: 'https://howtohack.net',
 	// All CSS is about 20 KB (5 KB gzipped): inline it so no stylesheet blocks the first render.
 	build: { inlineStylesheets: 'always' },
+	// Every token colour of this theme, comments included, passes 4.5:1 on its background.
+	markdown: { shikiConfig: { theme: 'github-dark-default' } },
 	integrations: [
 		sitemap({
 			filter: (page) => {
